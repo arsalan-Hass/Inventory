@@ -1,0 +1,93 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="14.0" DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{A7B2344C-0073-4F75-AC52-964049A52521}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>BusinessObject</RootNamespace>
+    <AssemblyName>BusinessObject</AssemblyName>
+    <TargetFrameworkVersion>v4.5.2</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <SccProjectName>SAK</SccProjectName>
+    <SccLocalPath>SAK</SccLocalPath>
+    <SccAuxPath>SAK</SccAuxPath>
+    <SccProvider>SAK</SccProvider>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="EntityFramework, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+    <Reference Include="System" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="CommonObjects.cs" />
+    <Compile Include="Module\Document\DocumentUpload.cs" />
+    <Compile Include="Module\ExpensePaymentType\ExpensePaymentType.cs" />
+    <Compile Include="Module\GatePassEntry\GatePassEntry.cs" />
+    <Compile Include="Module\ItemRequirementOrder\ItemRequirementOrder.cs" />
+    <Compile Include="Module\Items\Item.cs" />
+    <Compile Include="Module\PurchaseOrder\PurchaseOrder.cs" />
+    <Compile Include="Module\ReportFilters\SearchFilter.cs" />
+    <Compile Include="Module\Settings\AssetRequirementOrder.cs" />
+    <Compile Include="Module\Settings\AssetTransfer.cs" />
+    <Compile Include="Module\Settings\Employee.cs" />
+    <Compile Include="Module\Settings\GeneralSetting.cs" />
+    <Compile Include="Module\Settings\IssuanceItem.cs" />
+    <Compile Include="Module\Settings\IssuanceReturn.cs" />
+    <Compile Include="Module\Settings\JobTitle.cs" />
+    <Compile Include="Module\Settings\PaymentLoan.cs" />
+    <Compile Include="Module\Supplier\Supplier.cs" />
+    <Compile Include="Module\User\Form.cs" />
+    <Compile Include="Module\User\Menu.cs" />
+    <Compile Include="Module\User\MenuDetail.cs" />
+    <Compile Include="Module\User\Privilege.cs" />
+    <Compile Include="Module\User\Role.cs" />
+    <Compile Include="Module\User\User.cs" />
+    <Compile Include="Module\User\UserRolePrivileges.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="ApplicationInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="packages.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Entity\Entity.csproj">
+      <Project>{f1b36b5d-996b-4c4b-8dbd-fc7a40823ad6}</Project>
+      <Name>Entity</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

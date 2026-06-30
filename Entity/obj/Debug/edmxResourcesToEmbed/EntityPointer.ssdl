@@ -1,0 +1,2327 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Schema Namespace="InventoryManagementModel.Store" Provider="System.Data.SqlClient" ProviderManifestToken="2012" Alias="Self" xmlns:store="http://schemas.microsoft.com/ado/2007/12/edm/EntityStoreSchemaGenerator" xmlns:customannotation="http://schemas.microsoft.com/ado/2013/11/edm/customannotation" xmlns="http://schemas.microsoft.com/ado/2009/11/edm/ssdl">
+  <EntityType Name="ActivityLog">
+    <Key>
+      <PropertyRef Name="ActivityId" />
+    </Key>
+    <Property Name="ActivityId" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="Description" Type="nvarchar(max)" />
+    <Property Name="Section" Type="nvarchar" MaxLength="50" />
+    <Property Name="Page" Type="nvarchar" MaxLength="500" />
+    <Property Name="User" Type="int" />
+    <Property Name="Timestamp" Type="datetime" />
+  </EntityType>
+  <EntityType Name="Asset">
+    <Key>
+      <PropertyRef Name="AssetID" />
+    </Key>
+    <Property Name="AssetID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="AssetCode" Type="nvarchar" MaxLength="50" Nullable="false" />
+    <Property Name="AssetName" Type="nvarchar" MaxLength="100" Nullable="false" />
+    <Property Name="DepartmentID" Type="int" Nullable="false" />
+    <Property Name="AssetLocation" Type="nvarchar" MaxLength="200" />
+    <Property Name="AllocatedToEmployeeID" Type="int" />
+    <Property Name="Description" Type="nvarchar" MaxLength="200" />
+    <Property Name="Status" Type="nvarchar" MaxLength="50" />
+    <Property Name="CreatedBy" Type="int" />
+    <Property Name="CreatedDate" Type="datetime" />
+    <Property Name="ModifiedBy" Type="int" />
+    <Property Name="ModifiedDate" Type="datetime" />
+    <Property Name="IsDeleted" Type="bit" />
+    <Property Name="AssetMergeCode" Type="nvarchar" MaxLength="50" />
+    <Property Name="AssetType" Type="nvarchar" MaxLength="100" />
+    <Property Name="CurrentStatus" Type="nvarchar" MaxLength="50" />
+    <Property Name="DateOfPurchase" Type="datetime" />
+    <Property Name="PurchasePrice" Type="decimal" Precision="18" Scale="2" />
+    <Property Name="MachineType" Type="nvarchar" MaxLength="100" />
+    <Property Name="DivisionID" Type="int" />
+    <Property Name="AssetUsefulTimePeriod" Type="nvarchar" MaxLength="50" />
+    <Property Name="AssetQuantity" Type="decimal" Precision="18" Scale="2" />
+    <Property Name="SupplierId" Type="int" />
+    <Property Name="ReceiverBy" Type="int" />
+    <Property Name="JamiaDepartureDate" Type="datetime" />
+    <Property Name="JamiaReceiverDate" Type="datetime" />
+    <Property Name="JamiaReceiverBy" Type="int" />
+    <Property Name="TotalAmountSpent" Type="decimal" Precision="18" Scale="2" />
+    <Property Name="RepairDetails" Type="nvarchar(max)" />
+    <Property Name="ReturnDate" Type="datetime" />
+    <Property Name="ISAssetRepairReturn" Type="bit" />
+    <Property Name="SerialNumber" Type="nvarchar" MaxLength="100" />
+  </EntityType>
+  <EntityType Name="AssetClassification">
+    <Key>
+      <PropertyRef Name="AssetClassificationId" />
+    </Key>
+    <Property Name="AssetClassificationId" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="AssetClassificationCode" Type="nvarchar" MaxLength="50" Nullable="false" />
+    <Property Name="AssetClassificationTitle" Type="nvarchar" MaxLength="200" Nullable="false" />
+    <Property Name="AssetClassificationDescription" Type="nvarchar" MaxLength="500" />
+    <Property Name="CreatedBy" Type="int" />
+    <Property Name="CreatedDate" Type="datetime" />
+    <Property Name="ModifiedBy" Type="int" />
+    <Property Name="ModifiedDate" Type="datetime" />
+    <Property Name="IsDeleted" Type="bit" />
+  </EntityType>
+  <EntityType Name="AssetRequirementOrderDetail">
+    <Key>
+      <PropertyRef Name="AssetRequirementsDetailID" />
+    </Key>
+    <Property Name="AssetRequirementsDetailID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="AssetRequirementsMasterID" Type="int" Nullable="false" />
+    <Property Name="RQAssetId" Type="int" Nullable="false" />
+    <Property Name="AssetRQRate" Type="decimal" Precision="18" Scale="2" Nullable="false" />
+    <Property Name="AssetRQRequestQuantity" Type="decimal" Precision="18" Scale="2" />
+    <Property Name="AssetRQItemRecievedBy" Type="int" />
+    <Property Name="AssetRQItemRecievedDate" Type="datetime" />
+    <Property Name="AssetRQUnitMeasures" Type="nvarchar" MaxLength="200" />
+    <Property Name="AssetRQIsDeleted" Type="bit" />
+    <Property Name="AssetApprovedQuantity" Type="decimal" Precision="18" Scale="2" />
+    <Property Name="AssetRQItemDetails" Type="nvarchar(max)" />
+    <Property Name="AssetRQSupplierTypes" Type="nvarchar" MaxLength="100" />
+  </EntityType>
+  <EntityType Name="AssetRequirementOrderMaster">
+    <Key>
+      <PropertyRef Name="AssetRequirementsMasterID" />
+    </Key>
+    <Property Name="AssetRequirementsMasterID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="AssetRQRequestNumber" Type="varchar" MaxLength="50" Nullable="false" />
+    <Property Name="AssetRQDepartmentId" Type="int" Nullable="false" />
+    <Property Name="AssetRQRequestBy" Type="int" />
+    <Property Name="AssetRQReceivedBy" Type="int" />
+    <Property Name="AssetRQCreatedBy" Type="int" />
+    <Property Name="AssetRQCreatedDate" Type="datetime" />
+    <Property Name="AssetRQModifiedBy" Type="int" />
+    <Property Name="AssetRQModifiedDate" Type="datetime" />
+    <Property Name="AssetRQItemReceiptNo" Type="nvarchar" MaxLength="50" />
+    <Property Name="AssetRQExplanation" Type="nvarchar(max)" />
+    <Property Name="AssetRQEmployeeID" Type="int" />
+    <Property Name="AssetLastMergeOrderID" Type="varchar" MaxLength="50" />
+    <Property Name="AssetRQSectionID" Type="int" />
+    <Property Name="AssetRQIssuanceProcess" Type="nvarchar" MaxLength="100" />
+    <Property Name="AssetRQDivisionID" Type="int" />
+    <Property Name="AssetRQIsGenerateOrder" Type="bit" />
+  </EntityType>
+  <EntityType Name="AssetTransfer">
+    <Key>
+      <PropertyRef Name="AssetTransferID" />
+    </Key>
+    <Property Name="AssetTransferID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="AssetTransferCode" Type="nvarchar" MaxLength="50" Nullable="false" />
+    <Property Name="AssetCode" Type="nvarchar" MaxLength="50" Nullable="false" />
+    <Property Name="AssetTransDepartmentID" Type="int" />
+    <Property Name="AssetTransAssetLocation" Type="nvarchar" MaxLength="200" />
+    <Property Name="AllocatedToEmployeeID" Type="int" />
+    <Property Name="Reason" Type="nvarchar(max)" />
+    <Property Name="NatureOfTransfer" Type="nvarchar" MaxLength="100" />
+    <Property Name="Duration" Type="nvarchar" MaxLength="50" />
+    <Property Name="AssetTransferProcedure" Type="nvarchar" MaxLength="100" />
+    <Property Name="ReceiverBy" Type="int" />
+    <Property Name="SupplierBy" Type="int" />
+    <Property Name="CreatedBy" Type="int" />
+    <Property Name="CreatedDate" Type="datetime" />
+    <Property Name="ModifiedBy" Type="int" />
+    <Property Name="ModifiedDate" Type="datetime" />
+    <Property Name="IsDeleted" Type="bit" />
+  </EntityType>
+  <EntityType Name="ChartOfAccountMaster">
+    <Key>
+      <PropertyRef Name="ChartOfAccountID" />
+    </Key>
+    <Property Name="ChartOfAccountID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="ChartOfAccSystemCode" Type="nvarchar" MaxLength="50" Nullable="false" />
+    <Property Name="ChartOfAccountCode" Type="nvarchar" MaxLength="50" />
+    <Property Name="ChartOfAccountName" Type="nvarchar" MaxLength="500" />
+    <Property Name="ChartOfAccountGroup" Type="nvarchar" MaxLength="50" />
+    <Property Name="ChartOfAccountLevel" Type="nvarchar" MaxLength="50" />
+    <Property Name="CreatedBy" Type="int" />
+    <Property Name="CreatedDate" Type="datetime" />
+    <Property Name="ModifiedBy" Type="int" />
+    <Property Name="ModifiedDate" Type="datetime" />
+    <Property Name="IsDeleted" Type="bit" />
+  </EntityType>
+  <EntityType Name="Department">
+    <Key>
+      <PropertyRef Name="DepartmentId" />
+    </Key>
+    <Property Name="DepartmentId" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="DepartmentCode" Type="nvarchar" MaxLength="50" Nullable="false" />
+    <Property Name="Title" Type="nvarchar" MaxLength="200" Nullable="false" />
+    <Property Name="Description" Type="nvarchar" MaxLength="200" Nullable="false" />
+    <Property Name="UnitId" Type="int" />
+    <Property Name="DivisionId" Type="int" />
+    <Property Name="CreatedBy" Type="int" />
+    <Property Name="CreatedDate" Type="datetime" />
+    <Property Name="ModifiedBy" Type="int" />
+    <Property Name="ModifiedDate" Type="datetime" />
+    <Property Name="IsDeleted" Type="bit" />
+    <Property Name="ResponseName" Type="nvarchar" MaxLength="200" />
+  </EntityType>
+  <EntityType Name="Division">
+    <Key>
+      <PropertyRef Name="DivisionId" />
+    </Key>
+    <Property Name="DivisionId" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="DivisionCode" Type="nvarchar" MaxLength="50" Nullable="false" />
+    <Property Name="UnitId" Type="int" Nullable="false" />
+    <Property Name="Title" Type="nvarchar" MaxLength="200" Nullable="false" />
+    <Property Name="Description" Type="nvarchar" MaxLength="500" Nullable="false" />
+    <Property Name="CreatedBy" Type="int" />
+    <Property Name="CreatedDate" Type="datetime" />
+    <Property Name="ModifiedBy" Type="int" />
+    <Property Name="ModifiedDate" Type="datetime" />
+    <Property Name="IsDeleted" Type="bit" />
+  </EntityType>
+  <EntityType Name="Documents">
+    <Key>
+      <PropertyRef Name="DocumentId" />
+    </Key>
+    <Property Name="DocumentId" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="Entity" Type="nvarchar" MaxLength="50" Nullable="false" />
+    <Property Name="EntityId" Type="int" Nullable="false" />
+    <Property Name="Title" Type="nvarchar" MaxLength="150" Nullable="false" />
+    <Property Name="Description" Type="nvarchar" MaxLength="150" Nullable="false" />
+    <Property Name="Path" Type="nvarchar" MaxLength="1000" Nullable="false" />
+    <Property Name="CreatedBy" Type="int" Nullable="false" />
+    <Property Name="CreatedDate" Type="datetime" Nullable="false" />
+    <Property Name="IsDeleted" Type="bit" Nullable="false" />
+  </EntityType>
+  <EntityType Name="Employee">
+    <Key>
+      <PropertyRef Name="EmployeeId" />
+    </Key>
+    <Property Name="EmployeeId" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="EmployeeCode" Type="nvarchar" MaxLength="50" Nullable="false" />
+    <Property Name="FirstName" Type="nvarchar" MaxLength="150" Nullable="false" />
+    <Property Name="LastName" Type="nvarchar" MaxLength="150" Nullable="false" />
+    <Property Name="Email" Type="nvarchar" MaxLength="150" />
+    <Property Name="NIC" Type="nvarchar" MaxLength="50" Nullable="false" />
+    <Property Name="Phone" Type="nvarchar" MaxLength="50" Nullable="false" />
+    <Property Name="Mobile" Type="nvarchar" MaxLength="50" Nullable="false" />
+    <Property Name="Address" Type="nvarchar" MaxLength="500" Nullable="false" />
+    <Property Name="UnitId" Type="int" Nullable="false" />
+    <Property Name="DivisionId" Type="int" Nullable="false" />
+    <Property Name="DepartmentId" Type="int" Nullable="false" />
+    <Property Name="CreatedBy" Type="int" Nullable="false" />
+    <Property Name="CreatedDate" Type="datetime" Nullable="false" />
+    <Property Name="ModifiedBy" Type="int" />
+    <Property Name="ModifiedDate" Type="datetime" />
+    <Property Name="IsDeleted" Type="bit" Nullable="false" />
+    <Property Name="Status" Type="nvarchar" MaxLength="50" />
+  </EntityType>
+  <EntityType Name="EmployeeJobs">
+    <Key>
+      <PropertyRef Name="EmployeeID" />
+      <PropertyRef Name="JobTitleId" />
+    </Key>
+    <Property Name="EmployeeID" Type="int" Nullable="false" />
+    <Property Name="JobTitleId" Type="int" Nullable="false" />
+    <Property Name="CreatedDate" Type="datetime" />
+  </EntityType>
+  <!--Errors Found During Generation:
+warning 6002: The table/view 'Inventory.dbo.ErrorLog' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
+  <EntityType Name="ErrorLog">
+    <Key>
+      <PropertyRef Name="ErrorLogId" />
+    </Key>
+    <Property Name="ErrorLogId" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="ErrorTypeId" Type="int" />
+    <Property Name="UserId" Type="int" />
+    <Property Name="Source" Type="varchar" MaxLength="50" />
+    <Property Name="Method" Type="varchar" MaxLength="50" />
+    <Property Name="Messages" Type="nvarchar(max)" />
+    <Property Name="ErrorDate" Type="datetime" />
+  </EntityType>
+  <EntityType Name="EventsType">
+    <Key>
+      <PropertyRef Name="EventsID" />
+    </Key>
+    <Property Name="EventsID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="EventsCode" Type="nvarchar" MaxLength="50" Nullable="false" />
+    <Property Name="EventsName" Type="nvarchar(max)" />
+    <Property Name="EventsDate" Type="datetime" />
+    <Property Name="Remarks" Type="nvarchar(max)" />
+    <Property Name="CreatedBy" Type="int" />
+    <Property Name="CreatedDate" Type="datetime" />
+    <Property Name="ModifiedBy" Type="int" />
+    <Property Name="ModifiedDate" Type="datetime" />
+    <Property Name="IsDeleted" Type="bit" />
+  </EntityType>
+  <EntityType Name="ExpenseHeadsType">
+    <Key>
+      <PropertyRef Name="ExpenseHeadID" />
+    </Key>
+    <Property Name="ExpenseHeadID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="ExpenseHeadCode" Type="nvarchar" MaxLength="50" Nullable="false" />
+    <Property Name="ExpenseHeadTitle" Type="nvarchar" MaxLength="200" Nullable="false" />
+    <Property Name="ExpenseHeadTypes" Type="nvarchar" MaxLength="100" />
+    <Property Name="ExpenseHeadUtilityNo" Type="nvarchar" MaxLength="100" />
+    <Property Name="Description" Type="nvarchar" MaxLength="500" />
+    <Property Name="CreatedBy" Type="int" />
+    <Property Name="CreatedDate" Type="datetime" />
+    <Property Name="ModifiedBy" Type="int" />
+    <Property Name="ModifiedDate" Type="datetime" />
+    <Property Name="IsDeleted" Type="bit" />
+    <Property Name="DivisionID" Type="int" />
+  </EntityType>
+  <EntityType Name="Forms">
+    <Key>
+      <PropertyRef Name="FormID" />
+    </Key>
+    <Property Name="FormID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="FormName" Type="varchar" MaxLength="50" Nullable="false" />
+    <Property Name="Status" Type="varchar" MaxLength="20" Nullable="false" />
+    <Property Name="TargetLink" Type="varchar" MaxLength="50" />
+    <Property Name="ModuleID" Type="int" />
+  </EntityType>
+  <EntityType Name="GatePassEntryDetail">
+    <Key>
+      <PropertyRef Name="GatePassEntryDetailID" />
+    </Key>
+    <Property Name="GatePassEntryDetailID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="GatePassEntryID" Type="int" Nullable="false" />
+    <Property Name="ItemID" Type="int" />
+    <Property Name="Rate" Type="decimal" Precision="18" Scale="2" />
+    <Property Name="RequestQuantity" Type="decimal" Precision="18" Scale="2" />
+    <Property Name="GatsPassRecievedBy" Type="int" />
+    <Property Name="GatePassRecievedDate" Type="datetime" />
+    <Property Name="UnitMeasures" Type="nvarchar" MaxLength="50" />
+    <Property Name="GatePassIsDeleted" Type="bit" />
+    <Property Name="ApprovedQuantity" Type="decimal" Precision="18" Scale="2" />
+    <Property Name="DiscountRate" Type="decimal" Precision="18" Scale="2" />
+    <Property Name="ReceivedQuantity" Type="decimal" Precision="18" Scale="2" />
+    <Property Name="Quality" Type="nvarchar" MaxLength="500" />
+    <Property Name="Observation" Type="nvarchar(max)" />
+    <Property Name="PaymentPaidAmount" Type="decimal" Precision="18" Scale="2" />
+  </EntityType>
+  <EntityType Name="GatePassEntryMaster">
+    <Key>
+      <PropertyRef Name="GatePassEntryID" />
+    </Key>
+    <Property Name="GatePassEntryID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="GatePassRequestNumber" Type="nvarchar" MaxLength="50" />
+    <Property Name="GatePassSupplierID" Type="int" />
+    <Property Name="GatePassEmployeeID" Type="int" />
+    <Property Name="GatePassReceiptNo" Type="nvarchar" MaxLength="50" />
+    <Property Name="GatePassDepartmentID" Type="int" />
+    <Property Name="GatePassStore" Type="nvarchar" MaxLength="50" />
+    <Property Name="DriverName" Type="nvarchar" MaxLength="200" />
+    <Property Name="DriverNIC" Type="nvarchar" MaxLength="50" />
+    <Property Name="VehicleName" Type="nvarchar" MaxLength="100" />
+    <Property Name="VehicleNumber" Type="nvarchar" MaxLength="50" />
+    <Property Name="VehicleEntryTime" Type="datetime" />
+    <Property Name="VehicleLeaveTime" Type="datetime" />
+    <Property Name="GatePassDateTime" Type="datetime" />
+    <Property Name="GatePassDivisionID" Type="int" />
+    <Property Name="GatePassIsDeleted" Type="bit" />
+    <Property Name="CreatedBy" Type="int" />
+    <Property Name="CreatedDate" Type="datetime" />
+    <Property Name="ModifiedBy" Type="int" />
+    <Property Name="ModifiedDate" Type="datetime" />
+    <Property Name="GatePassNumber" Type="nvarchar" MaxLength="50" />
+  </EntityType>
+  <EntityType Name="InvoicePayments">
+    <Key>
+      <PropertyRef Name="InvoiceID" />
+    </Key>
+    <Property Name="InvoiceID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="InvoiceNumber" Type="nvarchar" MaxLength="50" Nullable="false" />
+    <Property Name="CreatedBy" Type="int" Nullable="false" />
+    <Property Name="CreatedDate" Type="datetime" Nullable="false" />
+  </EntityType>
+  <EntityType Name="IssuanceReturn">
+    <Key>
+      <PropertyRef Name="IssuanceReturnID" />
+    </Key>
+    <Property Name="IssuanceReturnID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="ItemId" Type="int" Nullable="false" />
+    <Property Name="DepartmentId" Type="int" Nullable="false" />
+    <Property Name="ReturnBy" Type="int" Nullable="false" />
+    <Property Name="ReturnQuantity" Type="decimal" Precision="18" Scale="2" />
+    <Property Name="IssuanceCode" Type="nvarchar" MaxLength="100" />
+    <Property Name="CreatedBy" Type="int" Nullable="false" />
+    <Property Name="CreatedDate" Type="date" Nullable="false" />
+    <Property Name="IssuanceReturnNumber" Type="nvarchar" MaxLength="100" />
+    <Property Name="IsCompletedReturn" Type="bit" />
+    <Property Name="DivisionID" Type="int" />
+  </EntityType>
+  <EntityType Name="ItemIssuance">
+    <Key>
+      <PropertyRef Name="ItemIssuanceID" />
+    </Key>
+    <Property Name="ItemIssuanceID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="ItemIssuanceMasterId" Type="int" />
+    <Property Name="ItemID" Type="int" />
+    <Property Name="Quantity" Type="decimal" Precision="18" Scale="2" />
+    <Property Name="UnitMeasures" Type="nvarchar" MaxLength="100" />
+    <Property Name="IssueBy" Type="int" Nullable="false" />
+    <Property Name="IssuedTo" Type="int" Nullable="false" />
+    <Property Name="IssueDate" Type="datetime" Nullable="false" />
+    <Property Name="TotalAmount" Type="decimal" Precision="18" Scale="2" />
+    <Property Name="IssuanceProcess" Type="nvarchar" MaxLength="100" />
+    <Property Name="ReturnQuantity" Type="decimal" Precision="18" Scale="2" />
+    <Property Name="IssuanceStockDate" Type="datetime" />
+    <Property Name="IssuanceQuantity" Type="decimal" Precision="18" Scale="2" />
+    <Property Name="DiscountRate" Type="int" />
+    <Property Name="IsDiscount" Type="bit" />
+    <Property Name="IssuancePrice" Type="decimal" Precision="18" Scale="2" />
+    <Property Name="DiscountPrRate" Type="decimal" Precision="18" Scale="2" />
+    <Property Name="IssuanceAmountReceived" Type="decimal" Precision="18" Scale="2" />
+    <Property Name="IsDeleted" Type="bit" />
+    <Property Name="AssetID" Type="int" />
+  </EntityType>
+  <EntityType Name="ItemIssuanceMaster">
+    <Key>
+      <PropertyRef Name="ItemIssuanceMasterId" />
+    </Key>
+    <Property Name="ItemIssuanceMasterId" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="RequestNumber" Type="nvarchar" MaxLength="50" Nullable="false" />
+    <Property Name="CreatedDate" Type="datetime" Nullable="false" />
+    <Property Name="CreatedBy" Type="int" Nullable="false" />
+    <Property Name="IssueTo" Type="int" />
+    <Property Name="DepartmentID" Type="int" />
+    <Property Name="Explanation" Type="nvarchar(max)" />
+    <Property Name="IssuanceReceiptNo" Type="nvarchar" MaxLength="50" />
+    <Property Name="ApprovedBy" Type="int" />
+    <Property Name="IssuanceCollectiveNo" Type="nvarchar" MaxLength="50" />
+    <Property Name="SerialNo" Type="nvarchar" MaxLength="50" />
+    <Property Name="IssuanceRqNumber" Type="nvarchar" MaxLength="50" />
+    <Property Name="DivisionID" Type="int" />
+    <Property Name="IsItemAssetCheck" Type="nvarchar" MaxLength="50" />
+    <Property Name="ConstructionDepartmentID" Type="int" />
+  </EntityType>
+  <EntityType Name="Items">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="ItemName_en" Type="nvarchar" MaxLength="200" Nullable="false" />
+    <Property Name="ItemName_ur" Type="nvarchar" MaxLength="200" Nullable="false" />
+    <Property Name="ItemCode" Type="nvarchar" MaxLength="200" Nullable="false" />
+    <Property Name="CreatedBy" Type="int" />
+    <Property Name="CreatedDate" Type="datetime" />
+    <Property Name="ModifiedBy" Type="int" />
+    <Property Name="ModifiedDate" Type="datetime" />
+    <Property Name="Price" Type="decimal" Precision="18" Scale="2" />
+    <Property Name="UnitMeasures" Type="nvarchar" MaxLength="200" />
+    <Property Name="UnitQuantity" Type="int" />
+    <Property Name="ProjectID" Type="int" />
+    <Property Name="Status" Type="nvarchar" MaxLength="50" />
+    <Property Name="IsDeleted" Type="bit" />
+    <Property Name="ItemTypeId" Type="int" />
+    <Property Name="ItemSubTypeId" Type="int" />
+    <Property Name="ItemInStock" Type="decimal" Precision="18" Scale="2" />
+    <Property Name="LastUpdateUnitPrice" Type="decimal" Precision="18" Scale="2" />
+    <Property Name="LastReceivedDate" Type="datetime" />
+    <Property Name="DepartmentID" Type="int" />
+    <Property Name="PointOfPurchase" Type="nvarchar" MaxLength="50" />
+    <Property Name="LocationInStoreId" Type="int" />
+    <Property Name="LocationInStoreDetail" Type="nvarchar" MaxLength="100" />
+    <Property Name="ItemInStoreType" Type="nvarchar" MaxLength="50" />
+    <Property Name="IsFastMovingItem" Type="nvarchar" MaxLength="50" />
+    <Property Name="JamiaLocation" Type="nvarchar" MaxLength="100" />
+    <Property Name="ItemInConsumable" Type="nvarchar" MaxLength="50" />
+    <Property Name="DivisionID" Type="int" />
+    <Property Name="AccountTypeCode" Type="nvarchar" MaxLength="50" />
+    <Property Name="AccountGroupCode" Type="nvarchar" MaxLength="50" />
+    <Property Name="AccountSubGroupCode" Type="nvarchar" MaxLength="50" />
+    <Property Name="IndividualAccountCode" Type="nvarchar" MaxLength="500" />
+    <Property Name="Class" Type="nvarchar" MaxLength="50" />
+    <Property Name="GroupClass" Type="nvarchar" MaxLength="50" />
+    <Property Name="ItemSerialNo" Type="nvarchar" MaxLength="50" />
+    <Property Name="ItemGrade" Type="nvarchar" MaxLength="50" />
+    <Property Name="Category" Type="nvarchar" MaxLength="50" />
+    <Property Name="ItemBarCode" Type="nvarchar(max)" />
+  </EntityType>
+  <EntityType Name="ItemSubType">
+    <Key>
+      <PropertyRef Name="ItemSubTypeId" />
+    </Key>
+    <Property Name="ItemSubTypeId" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="ItemTypeId" Type="int" Nullable="false" />
+    <Property Name="ItemSubTypeCode" Type="nvarchar" MaxLength="50" Nullable="false" />
+    <Property Name="Title" Type="nvarchar" MaxLength="200" />
+    <Property Name="Description" Type="nvarchar" MaxLength="500" />
+    <Property Name="CreatedBy" Type="int" />
+    <Property Name="CreatedDate" Type="datetime" />
+    <Property Name="ModifiedBy" Type="int" />
+    <Property Name="ModifiedDate" Type="datetime" />
+    <Property Name="IsDeleted" Type="bit" />
+    <Property Name="DepartmentID" Type="int" />
+    <Property Name="DivisionID" Type="int" />
+  </EntityType>
+  <EntityType Name="ItemType">
+    <Key>
+      <PropertyRef Name="ItemTypeId" />
+    </Key>
+    <Property Name="ItemTypeId" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="ItemTypeCode" Type="nvarchar" MaxLength="50" Nullable="false" />
+    <Property Name="Title" Type="nvarchar" MaxLength="200" Nullable="false" />
+    <Property Name="Description" Type="nvarchar" MaxLength="500" />
+    <Property Name="CreatedBy" Type="int" />
+    <Property Name="CreatedDate" Type="datetime" />
+    <Property Name="ModifiedBy" Type="int" />
+    <Property Name="ModifiedDate" Type="datetime" />
+    <Property Name="IsDeleted" Type="bit" />
+    <Property Name="DepartmentId" Type="int" />
+    <Property Name="DivisionID" Type="int" />
+  </EntityType>
+  <EntityType Name="JobTitle">
+    <Key>
+      <PropertyRef Name="JobTitleId" />
+    </Key>
+    <Property Name="JobTitleId" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="DepartmentId" Type="int" Nullable="false" />
+    <Property Name="JobCode" Type="nvarchar" MaxLength="50" Nullable="false" />
+    <Property Name="Title" Type="nvarchar" MaxLength="150" Nullable="false" />
+    <Property Name="Description" Type="nvarchar" MaxLength="150" Nullable="false" />
+    <Property Name="CreatedBy" Type="int" Nullable="false" />
+    <Property Name="CreatedDate" Type="datetime" Nullable="false" />
+    <Property Name="ModifiedBy" Type="int" />
+    <Property Name="ModifiedDate" Type="datetime" />
+    <Property Name="IsDeleted" Type="bit" Nullable="false" />
+    <Property Name="DivisionID" Type="int" />
+  </EntityType>
+  <!--Errors Found During Generation:
+warning 6002: The table/view 'Inventory.dbo.LookupType' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
+  <EntityType Name="LookupType">
+    <Key>
+      <PropertyRef Name="LookupTypeId" />
+      <PropertyRef Name="LookupValueId" />
+      <PropertyRef Name="Type" />
+      <PropertyRef Name="Values" />
+      <PropertyRef Name="Text" />
+      <PropertyRef Name="IsActive" />
+      <PropertyRef Name="Fixed" />
+    </Key>
+    <Property Name="LookupTypeId" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="LookupValueId" Type="int" Nullable="false" />
+    <Property Name="Type" Type="varchar" MaxLength="50" Nullable="false" />
+    <Property Name="Values" Type="varchar" MaxLength="250" Nullable="false" />
+    <Property Name="Text" Type="varchar" MaxLength="100" Nullable="false" />
+    <Property Name="IsActive" Type="bit" Nullable="false" />
+    <Property Name="CreatedDate" Type="datetime" />
+    <Property Name="CreatedBy" Type="int" />
+    <Property Name="ModifiedBy" Type="int" />
+    <Property Name="ModifiedDate" Type="datetime" />
+    <Property Name="Fixed" Type="bit" Nullable="false" />
+    <Property Name="RefLookupType" Type="varchar" MaxLength="50" />
+    <Property Name="Format" Type="varchar" MaxLength="10" />
+    <Property Name="Symbol" Type="varchar" MaxLength="10" />
+    <Property Name="SymbolSide" Type="varchar" MaxLength="10" />
+  </EntityType>
+  <EntityType Name="Menu">
+    <Key>
+      <PropertyRef Name="MenuID" />
+    </Key>
+    <Property Name="MenuID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="MenuTitle" Type="varchar" MaxLength="50" Nullable="false" />
+    <Property Name="Description" Type="varchar" MaxLength="150" />
+    <Property Name="Status" Type="varchar" MaxLength="50" Nullable="false" />
+    <Property Name="SortOrder" Type="int" />
+    <Property Name="UMenuTitle" Type="nvarchar" MaxLength="150" />
+    <Property Name="ModuleID" Type="int" />
+  </EntityType>
+  <EntityType Name="MenuDetail">
+    <Key>
+      <PropertyRef Name="DetailID" />
+    </Key>
+    <Property Name="DetailID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="MenuID" Type="int" Nullable="false" />
+    <Property Name="Title" Type="varchar" MaxLength="50" Nullable="false" />
+    <Property Name="Description" Type="varchar" MaxLength="150" />
+    <Property Name="FormID" Type="int" />
+    <Property Name="SortOrder" Type="int" />
+    <Property Name="MenuType" Type="int" />
+    <Property Name="MenuRef" Type="int" />
+    <Property Name="UTitle" Type="nvarchar" MaxLength="150" />
+  </EntityType>
+  <EntityType Name="MilkSaleConsumption">
+    <Key>
+      <PropertyRef Name="MilkSaleConsumptionID" />
+    </Key>
+    <Property Name="MilkSaleConsumptionID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="MilkSaleConsumptionCode" Type="nvarchar" MaxLength="50" Nullable="false" />
+    <Property Name="MilkSaleConsumptionDateTime" Type="datetime" />
+    <Property Name="MilkSaleConsumptionTime" Type="nvarchar" MaxLength="50" />
+    <Property Name="MilkSaleConsumptionUser" Type="nvarchar" MaxLength="50" />
+    <Property Name="MilkSaleConsumptionStaffName" Type="nvarchar" MaxLength="100" />
+    <Property Name="MilkSaleConsumptionQty" Type="decimal" Precision="18" Scale="2" />
+    <Property Name="CreatedBy" Type="int" />
+    <Property Name="CreatedDate" Type="datetime" />
+    <Property Name="ModifiedBy" Type="int" />
+    <Property Name="ModifiedDate" Type="datetime" />
+    <Property Name="IsDeleted" Type="bit" />
+  </EntityType>
+  <EntityType Name="Notification">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="AlertTypeID" Type="int" Nullable="false" />
+    <Property Name="AlertStatusID" Type="int" Nullable="false" />
+    <Property Name="Message" Type="varchar" MaxLength="1000" Nullable="false" />
+    <Property Name="IsViewed" Type="bit" />
+    <Property Name="RefId" Type="int" />
+    <Property Name="CreatedBy" Type="int" />
+    <Property Name="CreatedTimeStamp" Type="datetime" Nullable="false" />
+    <Property Name="DeletedBy" Type="int" />
+    <Property Name="DeletedTimeStamp" Type="datetime" Nullable="false" />
+  </EntityType>
+  <EntityType Name="PartialPurchaseOrderDetail">
+    <Key>
+      <PropertyRef Name="PartialPurchaseOrderDetailId" />
+    </Key>
+    <Property Name="PartialPurchaseOrderDetailId" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="PartialPurchaseOrderMasterID" Type="int" Nullable="false" />
+    <Property Name="ItemId" Type="int" Nullable="false" />
+    <Property Name="Rate" Type="decimal" Precision="18" Scale="2" Nullable="false" />
+    <Property Name="RequestQuantity" Type="decimal" Precision="18" Scale="2" />
+    <Property Name="AcceptedQuantity" Type="decimal" Precision="18" Scale="2" />
+    <Property Name="ItemStatus" Type="varchar" MaxLength="50" />
+    <Property Name="ApprovedQuantity" Type="decimal" Precision="18" Scale="2" />
+    <Property Name="RecievedQuantity" Type="decimal" Precision="18" Scale="2" />
+    <Property Name="ActualRateByUnit" Type="decimal" Precision="18" Scale="2" />
+    <Property Name="ItemPayableAmount" Type="decimal" Precision="18" Scale="2" />
+    <Property Name="ItemRecievedBy" Type="int" />
+    <Property Name="ItemRecievedDate" Type="datetime" />
+    <Property Name="UnitMeasures" Type="nvarchar" MaxLength="200" />
+    <Property Name="ServicesId" Type="int" />
+    <Property Name="AssetId" Type="int" />
+    <Property Name="AdjustmentQuantity" Type="decimal" Precision="18" Scale="2" />
+    <Property Name="IsDeleted" Type="bit" />
+    <Property Name="ItemWiseComment" Type="nvarchar" MaxLength="200" />
+    <Property Name="OldRate" Type="decimal" Precision="18" Scale="2" />
+    <Property Name="ItemWiseRemarks" Type="nvarchar(max)" />
+    <Property Name="ISPartialOrderReceiptDetail" Type="bit" />
+    <Property Name="ISPartialOrderReceiptChecked" Type="bit" />
+    <Property Name="ISRateChecked" Type="bit" />
+    <Property Name="DiscountRate" Type="decimal" Precision="18" Scale="2" />
+  </EntityType>
+  <EntityType Name="PartialPurchaseOrderMaster">
+    <Key>
+      <PropertyRef Name="PartialPurchaseOrderMasterID" />
+    </Key>
+    <Property Name="PartialPurchaseOrderMasterID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="RequestNumber" Type="varchar" MaxLength="50" Nullable="false" />
+    <Property Name="DepartmentId" Type="int" />
+    <Property Name="Status" Type="int" Nullable="false" />
+    <Property Name="RequestBy" Type="int" Nullable="false" />
+    <Property Name="VerifiedBy" Type="int" />
+    <Property Name="ApprovedBy" Type="int" />
+    <Property Name="ReceivedBy" Type="int" />
+    <Property Name="MergeOrderID" Type="varchar" MaxLength="50" />
+    <Property Name="CreatedBy" Type="int" Nullable="false" />
+    <Property Name="MergeOrderUser" Type="nvarchar(max)" />
+    <Property Name="CreatedDate" Type="datetime" Nullable="false" />
+    <Property Name="ModifiedBy" Type="int" />
+    <Property Name="ModifiedDate" Type="datetime" />
+    <Property Name="SupplierId" Type="int" />
+    <Property Name="PaymentMode" Type="nvarchar(max)" />
+    <Property Name="IsDeleted" Type="bit" />
+    <Property Name="AdvPaymentAmount" Type="decimal" Precision="18" Scale="2" />
+    <Property Name="SupplierTypes" Type="nvarchar" MaxLength="50" />
+    <Property Name="ItemReceiptNo" Type="nvarchar" MaxLength="50" />
+    <Property Name="Explanation" Type="nvarchar(max)" />
+    <Property Name="EmployeeID" Type="int" />
+    <Property Name="IsAnonymous" Type="bit" />
+    <Property Name="AdjustmentOrderNo" Type="varchar" MaxLength="50" />
+    <Property Name="AdjustmentBy" Type="int" />
+    <Property Name="Observation" Type="nvarchar" MaxLength="200" />
+    <Property Name="IsCompleteIssuance" Type="bit" />
+    <Property Name="ShortDescription" Type="nvarchar" MaxLength="200" />
+    <Property Name="InvoiceMergeNumber" Type="nvarchar" MaxLength="50" />
+    <Property Name="SectionID" Type="int" />
+    <Property Name="Commission" Type="decimal" Precision="18" Scale="2" />
+    <Property Name="Labor" Type="decimal" Precision="18" Scale="2" />
+    <Property Name="Fare" Type="decimal" Precision="18" Scale="2" />
+    <Property Name="Miscellaneous" Type="decimal" Precision="18" Scale="2" />
+    <Property Name="RepairReturnDate" Type="datetime" />
+    <Property Name="TotalDiscount" Type="decimal" Precision="18" Scale="2" />
+    <Property Name="DivisionID" Type="int" />
+    <Property Name="ISPartialOrderReceiptMaster" Type="bit" />
+    <Property Name="EventName" Type="nvarchar(max)" />
+    <Property Name="FinanceDiscount" Type="decimal" Precision="18" Scale="2" />
+  </EntityType>
+  <!--Errors Found During Generation:
+warning 6002: The table/view 'Inventory.dbo.PastSearch' does not have a primary key defined. The key has been inferred and the definition was created as a read-only table/view.-->
+  <EntityType Name="PastSearch">
+    <Key>
+      <PropertyRef Name="PastSearchID" />
+    </Key>
+    <Property Name="PastSearchID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="Entity" Type="nvarchar" MaxLength="100" />
+    <Property Name="Keyword" Type="nvarchar" MaxLength="100" />
+    <Property Name="SearchedBy" Type="varchar" MaxLength="100" />
+    <Property Name="SearchedDate" Type="datetime" />
+  </EntityType>
+  <EntityType Name="PaymentLoan">
+    <Key>
+      <PropertyRef Name="PaymentLoanId" />
+    </Key>
+    <Property Name="PaymentLoanId" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="PaymentLoanCode" Type="nvarchar" MaxLength="50" Nullable="false" />
+    <Property Name="PaymentIssuanceNo" Type="nvarchar" MaxLength="50" Nullable="false" />
+    <Property Name="PaymentIssuanceProcess" Type="nvarchar" MaxLength="100" Nullable="false" />
+    <Property Name="PaymentTotalIssuance" Type="decimal" Precision="18" Scale="2" />
+    <Property Name="PaymentPaidAmount" Type="decimal" Precision="18" Scale="2" />
+    <Property Name="PaymentCurrentAmount" Type="decimal" Precision="18" Scale="2" />
+    <Property Name="PaymentTotalReceivedAmount" Type="decimal" Precision="18" Scale="2" />
+    <Property Name="PaymentBalanceAmount" Type="decimal" Precision="18" Scale="2" />
+    <Property Name="PaymentReceivedDate" Type="datetime" />
+    <Property Name="PaymentPayerName" Type="nvarchar" MaxLength="200" />
+    <Property Name="CreatedDate" Type="datetime" Nullable="false" />
+    <Property Name="CreatedBy" Type="int" Nullable="false" />
+    <Property Name="IsPaymentLoan" Type="bit" />
+    <Property Name="DivisionID" Type="int" />
+  </EntityType>
+  <EntityType Name="PaymentLoanTransaction">
+    <Key>
+      <PropertyRef Name="PaymentLoanTransactionId" />
+    </Key>
+    <Property Name="PaymentLoanTransactionId" Type="bigint" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="PaymentLoanId" Type="int" Nullable="false" />
+    <Property Name="PaymentLoanCode" Type="nvarchar" MaxLength="50" Nullable="false" />
+    <Property Name="PaymentIssuanceNo" Type="nvarchar" MaxLength="50" Nullable="false" />
+    <Property Name="PaymentIssuanceProcess" Type="nvarchar" MaxLength="100" Nullable="false" />
+    <Property Name="PaymentTotalIssuance" Type="decimal" Precision="18" Scale="2" />
+    <Property Name="PaymentPaidAmount" Type="decimal" Precision="18" Scale="2" />
+    <Property Name="PaymentCurrentAmount" Type="decimal" Precision="18" Scale="2" />
+    <Property Name="PaymentTotalReceivedAmount" Type="decimal" Precision="18" Scale="2" />
+    <Property Name="PaymentBalanceAmount" Type="decimal" Precision="18" Scale="2" />
+    <Property Name="PaymentReceivedDate" Type="datetime" />
+    <Property Name="PaymentPayerName" Type="nvarchar" MaxLength="200" />
+    <Property Name="CreatedDate" Type="datetime" Nullable="false" />
+    <Property Name="CreatedBy" Type="int" Nullable="false" />
+    <Property Name="IsPaymentLoan" Type="bit" />
+  </EntityType>
+  <EntityType Name="PaymentsAmountByInvoice">
+    <Key>
+      <PropertyRef Name="PaymentAmountID" />
+    </Key>
+    <Property Name="PaymentAmountID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="InvoiceNumber" Type="nvarchar" MaxLength="50" Nullable="false" />
+    <Property Name="PaymentsAmountDate" Type="datetime" Nullable="false" />
+    <Property Name="PaymentCurrentAmount" Type="decimal" Precision="18" Scale="2" />
+    <Property Name="PaymentAmountRemarks" Type="nvarchar(max)" />
+    <Property Name="CreatedBy" Type="int" Nullable="false" />
+    <Property Name="CreatedDate" Type="datetime" Nullable="false" />
+  </EntityType>
+  <EntityType Name="Privileges">
+    <Key>
+      <PropertyRef Name="PrivilegeID" />
+    </Key>
+    <Property Name="PrivilegeID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="Type" Type="varchar" MaxLength="50" Nullable="false" />
+    <Property Name="ReferenceID" Type="int" Nullable="false" />
+    <Property Name="DetailID" Type="int" />
+    <Property Name="ViewPermission" Type="bit" />
+    <Property Name="WritePermission" Type="bit" />
+    <Property Name="DeletePermission" Type="bit" />
+    <Property Name="CreatedBy" Type="int" />
+    <Property Name="CreatedDate" Type="datetime" />
+    <Property Name="ModifiedBy" Type="int" />
+    <Property Name="ModifiedDate" Type="datetime" />
+  </EntityType>
+  <EntityType Name="Project">
+    <Key>
+      <PropertyRef Name="ProjectId" />
+    </Key>
+    <Property Name="ProjectId" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="ProjectCode" Type="nvarchar" MaxLength="50" Nullable="false" />
+    <Property Name="Title" Type="nvarchar" MaxLength="200" Nullable="false" />
+    <Property Name="Descriptions" Type="nvarchar" MaxLength="500" Nullable="false" />
+    <Property Name="StartDate" Type="date" Nullable="false" />
+    <Property Name="TentativeDate" Type="date" />
+    <Property Name="CreatedBy" Type="int" Nullable="false" />
+    <Property Name="CreatedDate" Type="datetime" Nullable="false" />
+    <Property Name="ModifiedBy" Type="int" />
+    <Property Name="ModifiedDate" Type="datetime" />
+    <Property Name="IsDeleted" Type="bit" Nullable="false" />
+  </EntityType>
+  <EntityType Name="PurchaseOrderDetail">
+    <Key>
+      <PropertyRef Name="PurchaseOrderDetailId" />
+    </Key>
+    <Property Name="PurchaseOrderDetailId" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="PurchaseOrderMasterID" Type="int" Nullable="false" />
+    <Property Name="ItemId" Type="int" Nullable="false" />
+    <Property Name="Rate" Type="decimal" Precision="18" Scale="2" Nullable="false" />
+    <Property Name="RequestQuantity" Type="decimal" Precision="18" Scale="2" />
+    <Property Name="AcceptedQuantity" Type="decimal" Precision="18" Scale="2" />
+    <Property Name="ItemStatus" Type="varchar" MaxLength="50" />
+    <Property Name="ApprovedQuantity" Type="decimal" Precision="18" Scale="2" />
+    <Property Name="RecievedQuantity" Type="decimal" Precision="18" Scale="2" />
+    <Property Name="ActualRateByUnit" Type="decimal" Precision="18" Scale="2" />
+    <Property Name="ItemPayableAmount" Type="decimal" Precision="18" Scale="2" />
+    <Property Name="ItemRecievedBy" Type="int" />
+    <Property Name="ItemRecievedDate" Type="datetime" />
+    <Property Name="UnitMeasures" Type="nvarchar" MaxLength="200" />
+    <Property Name="ServicesId" Type="int" />
+    <Property Name="AssetId" Type="int" />
+    <Property Name="AdjustmentQuantity" Type="decimal" Precision="18" Scale="2" />
+    <Property Name="IsDeleted" Type="bit" />
+    <Property Name="ItemWiseComment" Type="nvarchar" MaxLength="200" />
+    <Property Name="OldRate" Type="decimal" Precision="18" Scale="2" />
+    <Property Name="ItemWiseRemarks" Type="nvarchar(max)" />
+    <Property Name="ISPartialOrderReceiptDetail" Type="bit" />
+    <Property Name="ISPartialOrderReceiptChecked" Type="bit" />
+    <Property Name="ISRateChecked" Type="bit" />
+    <Property Name="DiscountRate" Type="decimal" Precision="18" Scale="2" />
+    <Property Name="ISFinalPartialItemChecked" Type="bit" />
+  </EntityType>
+  <EntityType Name="PurchaseOrderMaster">
+    <Key>
+      <PropertyRef Name="PurchaseOrderMasterID" />
+    </Key>
+    <Property Name="PurchaseOrderMasterID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="RequestNumber" Type="varchar" MaxLength="50" Nullable="false" />
+    <Property Name="DepartmentId" Type="int" />
+    <Property Name="Status" Type="int" Nullable="false" />
+    <Property Name="RequestBy" Type="int" Nullable="false" />
+    <Property Name="VerifiedBy" Type="int" />
+    <Property Name="ApprovedBy" Type="int" />
+    <Property Name="ReceivedBy" Type="int" />
+    <Property Name="MergeOrderID" Type="varchar" MaxLength="50" />
+    <Property Name="CreatedBy" Type="int" Nullable="false" />
+    <Property Name="MergeOrderUser" Type="nvarchar(max)" />
+    <Property Name="CreatedDate" Type="datetime" Nullable="false" />
+    <Property Name="ModifiedBy" Type="int" />
+    <Property Name="ModifiedDate" Type="datetime" />
+    <Property Name="SupplierId" Type="int" />
+    <Property Name="PaymentMode" Type="nvarchar(max)" />
+    <Property Name="IsDeleted" Type="bit" />
+    <Property Name="AdvPaymentAmount" Type="decimal" Precision="18" Scale="2" />
+    <Property Name="SupplierTypes" Type="nvarchar" MaxLength="50" />
+    <Property Name="ItemReceiptNo" Type="nvarchar" MaxLength="50" />
+    <Property Name="Explanation" Type="nvarchar(max)" />
+    <Property Name="EmployeeID" Type="int" />
+    <Property Name="IsAnonymous" Type="bit" />
+    <Property Name="AdjustmentOrderNo" Type="varchar" MaxLength="50" />
+    <Property Name="AdjustmentBy" Type="int" />
+    <Property Name="Observation" Type="nvarchar" MaxLength="200" />
+    <Property Name="IsCompleteIssuance" Type="bit" />
+    <Property Name="ShortDescription" Type="nvarchar" MaxLength="200" />
+    <Property Name="InvoiceMergeNumber" Type="nvarchar" MaxLength="50" />
+    <Property Name="SectionID" Type="int" />
+    <Property Name="Commission" Type="decimal" Precision="18" Scale="2" />
+    <Property Name="Labor" Type="decimal" Precision="18" Scale="2" />
+    <Property Name="Fare" Type="decimal" Precision="18" Scale="2" />
+    <Property Name="Miscellaneous" Type="decimal" Precision="18" Scale="2" />
+    <Property Name="RepairReturnDate" Type="datetime" />
+    <Property Name="TotalDiscount" Type="decimal" Precision="18" Scale="2" />
+    <Property Name="DivisionID" Type="int" />
+    <Property Name="ISPartialOrderReceiptMaster" Type="bit" />
+    <Property Name="EventName" Type="nvarchar(max)" />
+    <Property Name="FinanceDiscount" Type="decimal" Precision="18" Scale="2" />
+    <Property Name="PartialCount" Type="int" />
+  </EntityType>
+  <EntityType Name="RequestExpensePaymentDetail">
+    <Key>
+      <PropertyRef Name="ExpensePaymentDetailID" />
+    </Key>
+    <Property Name="ExpensePaymentDetailID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="ExpensePaymentMasterID" Type="int" Nullable="false" />
+    <Property Name="ExpensePaymentTitleID" Type="int" Nullable="false" />
+    <Property Name="ExpensePaymentAmount" Type="decimal" Precision="18" Scale="2" />
+    <Property Name="ExpensePaymentUtilityNo" Type="nvarchar" MaxLength="100" />
+    <Property Name="ExpensePaymentDetail" Type="nvarchar(max)" />
+    <Property Name="EPIsDeleted" Type="bit" />
+    <Property Name="EPItemStatus" Type="int" />
+    <Property Name="EPItemRecievedBy" Type="int" />
+    <Property Name="EPItemRecievedDate" Type="datetime" />
+    <Property Name="ExpenseWiseRemarks" Type="nvarchar(max)" />
+    <Property Name="EPUnitMeasures" Type="nvarchar" MaxLength="200" />
+    <Property Name="ExpenseWiseComment" Type="nvarchar(max)" />
+    <Property Name="EPRequestQuantity" Type="decimal" Precision="18" Scale="2" />
+    <Property Name="EPApprovedQuantity" Type="decimal" Precision="18" Scale="2" />
+  </EntityType>
+  <EntityType Name="RequestExpensePaymentMaster">
+    <Key>
+      <PropertyRef Name="ExpensePaymentMasterID" />
+    </Key>
+    <Property Name="ExpensePaymentMasterID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="EPRequestNumber" Type="varchar" MaxLength="50" Nullable="false" />
+    <Property Name="EPDepartmentId" Type="int" Nullable="false" />
+    <Property Name="EPSectionId" Type="int" Nullable="false" />
+    <Property Name="EPRequestBy" Type="int" />
+    <Property Name="EPProviderBy" Type="int" />
+    <Property Name="EPCreatedBy" Type="int" />
+    <Property Name="EPCreatedDate" Type="datetime" />
+    <Property Name="EPModifiedBy" Type="int" />
+    <Property Name="EPModifiedDate" Type="datetime" />
+    <Property Name="EPExplanation" Type="nvarchar(max)" />
+    <Property Name="EPStatus" Type="int" />
+    <Property Name="EPApprovedBy" Type="int" />
+    <Property Name="EPInvoiceMergeNumber" Type="nvarchar" MaxLength="50" />
+    <Property Name="EPMergeOrderUser" Type="nvarchar(max)" />
+    <Property Name="ExpensePaymentMode" Type="nvarchar" MaxLength="100" />
+    <Property Name="EPCommission" Type="decimal" Precision="18" Scale="2" />
+    <Property Name="EPLabor" Type="decimal" Precision="18" Scale="2" />
+    <Property Name="EPFare" Type="decimal" Precision="18" Scale="2" />
+    <Property Name="EpMiscellaneous" Type="decimal" Precision="18" Scale="2" />
+    <Property Name="EPTotalDiscount" Type="decimal" Precision="18" Scale="2" />
+    <Property Name="DivisionID" Type="int" />
+    <Property Name="SupplierName" Type="nvarchar" MaxLength="500" />
+    <Property Name="EPMIsDeleted" Type="bit" />
+    <Property Name="EPVerifiedBy" Type="int" />
+    <Property Name="EPComment" Type="nvarchar(max)" />
+    <Property Name="EPAdvPaymentAmount" Type="decimal" Precision="18" Scale="2" />
+    <Property Name="EPEventName" Type="nvarchar(max)" />
+    <Property Name="EPFinanceDiscount" Type="decimal" Precision="18" Scale="2" />
+    <Property Name="EPShortDescription" Type="nvarchar" MaxLength="200" />
+  </EntityType>
+  <EntityType Name="RequirementItemOrderDetail">
+    <Key>
+      <PropertyRef Name="RequirementsitemDetailID" />
+    </Key>
+    <Property Name="RequirementsitemDetailID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="RequirementsitemMasterID" Type="int" Nullable="false" />
+    <Property Name="RQItemId" Type="int" Nullable="false" />
+    <Property Name="RQRate" Type="decimal" Precision="18" Scale="2" Nullable="false" />
+    <Property Name="RQRequestQuantity" Type="decimal" Precision="18" Scale="2" />
+    <Property Name="RQItemRecievedBy" Type="int" />
+    <Property Name="RQItemRecievedDate" Type="datetime" />
+    <Property Name="RQUnitMeasures" Type="nvarchar" MaxLength="200" />
+    <Property Name="RQIsDeleted" Type="bit" />
+    <Property Name="ApprovedQuantity" Type="decimal" Precision="18" Scale="2" />
+    <Property Name="DiscountRate" Type="decimal" Precision="18" Scale="2" />
+  </EntityType>
+  <EntityType Name="RequirementItemOrderMaster">
+    <Key>
+      <PropertyRef Name="RequirementsitemMasterID" />
+    </Key>
+    <Property Name="RequirementsitemMasterID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="RQRequestNumber" Type="varchar" MaxLength="50" Nullable="false" />
+    <Property Name="RQDepartmentId" Type="int" Nullable="false" />
+    <Property Name="RQRequestBy" Type="int" />
+    <Property Name="RQReceivedBy" Type="int" />
+    <Property Name="RQCreatedBy" Type="int" />
+    <Property Name="RQCreatedDate" Type="datetime" />
+    <Property Name="RQModifiedBy" Type="int" />
+    <Property Name="RQModifiedDate" Type="datetime" />
+    <Property Name="RQItemReceiptNo" Type="nvarchar" MaxLength="50" />
+    <Property Name="RQExplanation" Type="nvarchar(max)" />
+    <Property Name="RQEmployeeID" Type="int" />
+    <Property Name="LastMergeOrderID" Type="varchar" MaxLength="50" />
+    <Property Name="RQSectionID" Type="int" />
+    <Property Name="RQIssuanceProcess" Type="nvarchar" MaxLength="100" />
+    <Property Name="RQDivisionID" Type="int" />
+    <Property Name="RQIsGenerateOrder" Type="bit" />
+    <Property Name="RQIsDeleted" Type="bit" />
+  </EntityType>
+  <EntityType Name="Roles">
+    <Key>
+      <PropertyRef Name="RoleID" />
+    </Key>
+    <Property Name="RoleID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="RoleName" Type="nvarchar" MaxLength="50" Nullable="false" />
+    <Property Name="Status" Type="nvarchar" MaxLength="50" Nullable="false" />
+    <Property Name="CreatedBy" Type="int" />
+    <Property Name="CreatedDate" Type="datetime" />
+    <Property Name="ModifiedBy" Type="int" />
+    <Property Name="ModifiedDate" Type="datetime" />
+    <Property Name="isDeleted" Type="bit" />
+    <Property Name="isDefault" Type="bit" />
+  </EntityType>
+  <EntityType Name="Section">
+    <Key>
+      <PropertyRef Name="SectionId" />
+    </Key>
+    <Property Name="SectionId" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="SectionCode" Type="nvarchar" MaxLength="50" Nullable="false" />
+    <Property Name="DepartmentId" Type="int" Nullable="false" />
+    <Property Name="Title" Type="nvarchar" MaxLength="200" Nullable="false" />
+    <Property Name="Description" Type="nvarchar" MaxLength="500" Nullable="false" />
+    <Property Name="CreatedBy" Type="int" />
+    <Property Name="CreatedDate" Type="datetime" />
+    <Property Name="ModifiedBy" Type="int" />
+    <Property Name="ModifiedDate" Type="datetime" />
+    <Property Name="IsDeleted" Type="bit" />
+    <Property Name="DivisionID" Type="int" />
+  </EntityType>
+  <EntityType Name="ServicesType">
+    <Key>
+      <PropertyRef Name="ServicesId" />
+    </Key>
+    <Property Name="ServicesId" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="ServicesCode" Type="nvarchar" MaxLength="50" Nullable="false" />
+    <Property Name="Title" Type="nvarchar" MaxLength="200" Nullable="false" />
+    <Property Name="Description" Type="nvarchar" MaxLength="500" Nullable="false" />
+    <Property Name="CreatedBy" Type="int" Nullable="false" />
+    <Property Name="CreatedDate" Type="datetime" Nullable="false" />
+    <Property Name="ModifiedBy" Type="int" />
+    <Property Name="ModifiedDate" Type="datetime" />
+    <Property Name="IsDeleted" Type="bit" Nullable="false" />
+    <Property Name="ServiceCharges" Type="decimal" Precision="18" Scale="2" />
+    <Property Name="LastUpdateServicesCharges" Type="decimal" Precision="18" Scale="2" />
+    <Property Name="DivisionID" Type="int" />
+  </EntityType>
+  <EntityType Name="StockLedger">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="ItemId" Type="int" Nullable="false" />
+    <Property Name="OpeningStock" Type="decimal" Precision="18" Scale="2" Nullable="false" />
+    <Property Name="OpeningDate" Type="datetime" Nullable="false" />
+  </EntityType>
+  <EntityType Name="Supplier">
+    <Key>
+      <PropertyRef Name="ID" />
+    </Key>
+    <Property Name="ID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="CompanyName" Type="nvarchar" MaxLength="500" Nullable="false" />
+    <Property Name="ContactPerson" Type="nvarchar" MaxLength="500" Nullable="false" />
+    <Property Name="Address" Type="nvarchar" MaxLength="200" Nullable="false" />
+    <Property Name="ContactNumber1" Type="nvarchar" MaxLength="50" />
+    <Property Name="ContactNumber2" Type="nvarchar" MaxLength="50" />
+    <Property Name="CreatedBy" Type="int" />
+    <Property Name="CreatedDate" Type="datetime" />
+    <Property Name="ModifiedBy" Type="int" />
+    <Property Name="ModifiedDate" Type="datetime" />
+    <Property Name="Status" Type="nvarchar" MaxLength="50" />
+    <Property Name="SupplierCode" Type="nvarchar" MaxLength="200" />
+    <Property Name="IsDeleted" Type="bit" />
+    <Property Name="SupplierTypes" Type="nvarchar" MaxLength="50" />
+    <Property Name="DivisionID" Type="int" />
+    <Property Name="Speciality" Type="nvarchar" MaxLength="500" />
+    <Property Name="LedgerAccountNo" Type="nvarchar" MaxLength="50" />
+    <Property Name="Balance" Type="decimal" Precision="18" Scale="2" />
+  </EntityType>
+  <EntityType Name="Units">
+    <Key>
+      <PropertyRef Name="UnitId" />
+    </Key>
+    <Property Name="UnitId" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="UnitCode" Type="nvarchar" MaxLength="50" Nullable="false" />
+    <Property Name="Title" Type="nvarchar" MaxLength="200" />
+    <Property Name="Description" Type="nvarchar" MaxLength="500" Nullable="false" />
+    <Property Name="CreatedBy" Type="int" />
+    <Property Name="CreatedDate" Type="datetime" />
+    <Property Name="ModifiedBy" Type="int" />
+    <Property Name="ModifiedDate" Type="datetime" />
+    <Property Name="IsDeleted" Type="bit" />
+  </EntityType>
+  <EntityType Name="Users">
+    <Key>
+      <PropertyRef Name="UserID" />
+    </Key>
+    <Property Name="UserID" Type="int" StoreGeneratedPattern="Identity" Nullable="false" />
+    <Property Name="FirstName" Type="nvarchar" MaxLength="50" Nullable="false" />
+    <Property Name="MiddleName" Type="nvarchar" MaxLength="50" />
+    <Property Name="LastName" Type="nvarchar" MaxLength="50" Nullable="false" />
+    <Property Name="Email" Type="nvarchar" MaxLength="50" Nullable="false" />
+    <Property Name="UserLoginID" Type="nvarchar(max)" />
+    <Property Name="Password" Type="nvarchar" MaxLength="50" Nullable="false" />
+    <Property Name="RoleID" Type="int" Nullable="false" />
+    <Property Name="Status" Type="nvarchar" MaxLength="50" Nullable="false" />
+    <Property Name="CreatedBy" Type="int" />
+    <Property Name="CreatedDate" Type="datetime" />
+    <Property Name="ModifiedBy" Type="int" />
+    <Property Name="ModifiedDate" Type="datetime" />
+    <Property Name="isDeleted" Type="bit" />
+    <Property Name="LoginAttempts" Type="int" />
+    <Property Name="IsLocked" Type="bit" />
+    <Property Name="PhoneNo" Type="nvarchar" MaxLength="50" />
+    <Property Name="LastLogin" Type="datetime" />
+    <Property Name="ProfilePictureURL" Type="text" />
+    <Property Name="IsMaster" Type="bit" />
+    <Property Name="DepartmentId" Type="int" />
+    <Property Name="EmployeeId" Type="int" />
+    <Property Name="ModuleID" Type="int" />
+    <Property Name="DivisionID" Type="int" />
+  </EntityType>
+  <Association Name="FK_Department_Division">
+    <End Role="Division" Type="Self.Division" Multiplicity="0..1" />
+    <End Role="Department" Type="Self.Department" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Division">
+        <PropertyRef Name="DivisionId" />
+      </Principal>
+      <Dependent Role="Department">
+        <PropertyRef Name="DivisionId" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Department_Units">
+    <End Role="Units" Type="Self.Units" Multiplicity="0..1" />
+    <End Role="Department" Type="Self.Department" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Units">
+        <PropertyRef Name="UnitId" />
+      </Principal>
+      <Dependent Role="Department">
+        <PropertyRef Name="UnitId" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Division_Units">
+    <End Role="Units" Type="Self.Units" Multiplicity="1" />
+    <End Role="Division" Type="Self.Division" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Units">
+        <PropertyRef Name="UnitId" />
+      </Principal>
+      <Dependent Role="Division">
+        <PropertyRef Name="UnitId" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Employee_Department">
+    <End Role="Department" Type="Self.Department" Multiplicity="1" />
+    <End Role="Employee" Type="Self.Employee" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Department">
+        <PropertyRef Name="DepartmentId" />
+      </Principal>
+      <Dependent Role="Employee">
+        <PropertyRef Name="DepartmentId" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Employee_Division">
+    <End Role="Division" Type="Self.Division" Multiplicity="1" />
+    <End Role="Employee" Type="Self.Employee" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Division">
+        <PropertyRef Name="DivisionId" />
+      </Principal>
+      <Dependent Role="Employee">
+        <PropertyRef Name="DivisionId" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Employee_Units">
+    <End Role="Units" Type="Self.Units" Multiplicity="1" />
+    <End Role="Employee" Type="Self.Employee" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Units">
+        <PropertyRef Name="UnitId" />
+      </Principal>
+      <Dependent Role="Employee">
+        <PropertyRef Name="UnitId" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_EmployeeJobs_Employee">
+    <End Role="Employee" Type="Self.Employee" Multiplicity="1" />
+    <End Role="EmployeeJobs" Type="Self.EmployeeJobs" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Employee">
+        <PropertyRef Name="EmployeeId" />
+      </Principal>
+      <Dependent Role="EmployeeJobs">
+        <PropertyRef Name="EmployeeID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_EmployeeJobs_JobTitle">
+    <End Role="JobTitle" Type="Self.JobTitle" Multiplicity="1" />
+    <End Role="EmployeeJobs" Type="Self.EmployeeJobs" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="JobTitle">
+        <PropertyRef Name="JobTitleId" />
+      </Principal>
+      <Dependent Role="EmployeeJobs">
+        <PropertyRef Name="JobTitleId" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_IssuanceReturn_Department">
+    <End Role="Department" Type="Self.Department" Multiplicity="1" />
+    <End Role="IssuanceReturn" Type="Self.IssuanceReturn" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Department">
+        <PropertyRef Name="DepartmentId" />
+      </Principal>
+      <Dependent Role="IssuanceReturn">
+        <PropertyRef Name="DepartmentId" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_IssuanceReturn_Employee">
+    <End Role="Employee" Type="Self.Employee" Multiplicity="1" />
+    <End Role="IssuanceReturn" Type="Self.IssuanceReturn" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Employee">
+        <PropertyRef Name="EmployeeId" />
+      </Principal>
+      <Dependent Role="IssuanceReturn">
+        <PropertyRef Name="ReturnBy" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_IssuanceReturn_Items">
+    <End Role="Items" Type="Self.Items" Multiplicity="1" />
+    <End Role="IssuanceReturn" Type="Self.IssuanceReturn" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Items">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="IssuanceReturn">
+        <PropertyRef Name="ItemId" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_ItemIssuance_Employee">
+    <End Role="Employee" Type="Self.Employee" Multiplicity="1" />
+    <End Role="ItemIssuance" Type="Self.ItemIssuance" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Employee">
+        <PropertyRef Name="EmployeeId" />
+      </Principal>
+      <Dependent Role="ItemIssuance">
+        <PropertyRef Name="IssuedTo" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_ItemIssuance_ItemIssuanceMaster">
+    <End Role="ItemIssuanceMaster" Type="Self.ItemIssuanceMaster" Multiplicity="0..1" />
+    <End Role="ItemIssuance" Type="Self.ItemIssuance" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="ItemIssuanceMaster">
+        <PropertyRef Name="ItemIssuanceMasterId" />
+      </Principal>
+      <Dependent Role="ItemIssuance">
+        <PropertyRef Name="ItemIssuanceMasterId" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_ItemIssuance_Items">
+    <End Role="Items" Type="Self.Items" Multiplicity="0..1" />
+    <End Role="ItemIssuance" Type="Self.ItemIssuance" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Items">
+        <PropertyRef Name="ID" />
+      </Principal>
+      <Dependent Role="ItemIssuance">
+        <PropertyRef Name="ItemID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_ItemIssuance_Users">
+    <End Role="Users" Type="Self.Users" Multiplicity="1" />
+    <End Role="ItemIssuance" Type="Self.ItemIssuance" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Users">
+        <PropertyRef Name="UserID" />
+      </Principal>
+      <Dependent Role="ItemIssuance">
+        <PropertyRef Name="IssueBy" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_ItemIssuanceMaster_Department">
+    <End Role="Department" Type="Self.Department" Multiplicity="0..1" />
+    <End Role="ItemIssuanceMaster" Type="Self.ItemIssuanceMaster" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Department">
+        <PropertyRef Name="DepartmentId" />
+      </Principal>
+      <Dependent Role="ItemIssuanceMaster">
+        <PropertyRef Name="DepartmentID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_ItemSubType_ItemType">
+    <End Role="ItemType" Type="Self.ItemType" Multiplicity="1" />
+    <End Role="ItemSubType" Type="Self.ItemSubType" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="ItemType">
+        <PropertyRef Name="ItemTypeId" />
+      </Principal>
+      <Dependent Role="ItemSubType">
+        <PropertyRef Name="ItemTypeId" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_JobTitle_Department">
+    <End Role="Department" Type="Self.Department" Multiplicity="1" />
+    <End Role="JobTitle" Type="Self.JobTitle" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Department">
+        <PropertyRef Name="DepartmentId" />
+      </Principal>
+      <Dependent Role="JobTitle">
+        <PropertyRef Name="DepartmentId" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_MenuDetail_Forms">
+    <End Role="Forms" Type="Self.Forms" Multiplicity="0..1" />
+    <End Role="MenuDetail" Type="Self.MenuDetail" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Forms">
+        <PropertyRef Name="FormID" />
+      </Principal>
+      <Dependent Role="MenuDetail">
+        <PropertyRef Name="FormID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_MenuDetail_Menu">
+    <End Role="Menu" Type="Self.Menu" Multiplicity="1" />
+    <End Role="MenuDetail" Type="Self.MenuDetail" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Menu">
+        <PropertyRef Name="MenuID" />
+      </Principal>
+      <Dependent Role="MenuDetail">
+        <PropertyRef Name="MenuID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_PartialPurchaseOrderDetail_PartialPurchaseOrderMaster">
+    <End Role="PartialPurchaseOrderMaster" Type="Self.PartialPurchaseOrderMaster" Multiplicity="1" />
+    <End Role="PartialPurchaseOrderDetail" Type="Self.PartialPurchaseOrderDetail" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="PartialPurchaseOrderMaster">
+        <PropertyRef Name="PartialPurchaseOrderMasterID" />
+      </Principal>
+      <Dependent Role="PartialPurchaseOrderDetail">
+        <PropertyRef Name="PartialPurchaseOrderMasterID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_PartialPurchaseOrderMaster_Department">
+    <End Role="Department" Type="Self.Department" Multiplicity="0..1" />
+    <End Role="PartialPurchaseOrderMaster" Type="Self.PartialPurchaseOrderMaster" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Department">
+        <PropertyRef Name="DepartmentId" />
+      </Principal>
+      <Dependent Role="PartialPurchaseOrderMaster">
+        <PropertyRef Name="DepartmentId" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Privileges_MenuDetail">
+    <End Role="MenuDetail" Type="Self.MenuDetail" Multiplicity="0..1" />
+    <End Role="Privileges" Type="Self.Privileges" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="MenuDetail">
+        <PropertyRef Name="DetailID" />
+      </Principal>
+      <Dependent Role="Privileges">
+        <PropertyRef Name="DetailID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_PurchaseOrderDetail_PurchaseOrderMaster">
+    <End Role="PurchaseOrderMaster" Type="Self.PurchaseOrderMaster" Multiplicity="1" />
+    <End Role="PurchaseOrderDetail" Type="Self.PurchaseOrderDetail" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="PurchaseOrderMaster">
+        <PropertyRef Name="PurchaseOrderMasterID" />
+      </Principal>
+      <Dependent Role="PurchaseOrderDetail">
+        <PropertyRef Name="PurchaseOrderMasterID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_PurchaseOrderMaster_Department">
+    <End Role="Department" Type="Self.Department" Multiplicity="0..1" />
+    <End Role="PurchaseOrderMaster" Type="Self.PurchaseOrderMaster" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Department">
+        <PropertyRef Name="DepartmentId" />
+      </Principal>
+      <Dependent Role="PurchaseOrderMaster">
+        <PropertyRef Name="DepartmentId" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Section_Department">
+    <End Role="Department" Type="Self.Department" Multiplicity="1" />
+    <End Role="Section" Type="Self.Section" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Department">
+        <PropertyRef Name="DepartmentId" />
+      </Principal>
+      <Dependent Role="Section">
+        <PropertyRef Name="DepartmentId" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Association Name="FK_Users_Roles">
+    <End Role="Roles" Type="Self.Roles" Multiplicity="1" />
+    <End Role="Users" Type="Self.Users" Multiplicity="*" />
+    <ReferentialConstraint>
+      <Principal Role="Roles">
+        <PropertyRef Name="RoleID" />
+      </Principal>
+      <Dependent Role="Users">
+        <PropertyRef Name="RoleID" />
+      </Dependent>
+    </ReferentialConstraint>
+  </Association>
+  <Function Name="AddReturnItems" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="ItemId" Type="int" Mode="In" />
+    <Parameter Name="DptId" Type="int" Mode="In" />
+    <Parameter Name="DivisionID" Type="int" Mode="In" />
+    <Parameter Name="ReturnBy" Type="int" Mode="In" />
+    <Parameter Name="Quantity" Type="decimal" Mode="In" />
+    <Parameter Name="IssuanceCode" Type="nvarchar" Mode="In" />
+    <Parameter Name="UserID" Type="int" Mode="In" />
+    <Parameter Name="IssuanceReturnNumber" Type="nvarchar" Mode="In" />
+    <Parameter Name="IssuanceMasterId" Type="int" Mode="In" />
+  </Function>
+  <Function Name="DatabaseBackup_SP" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" />
+  <Function Name="Export_GetUsers" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="Userslist" Type="xml" Mode="In" />
+    <Parameter Name="Type_" Type="varchar" Mode="In" />
+    <Parameter Name="Filter" Type="nvarchar(max)" Mode="In" />
+  </Function>
+  <Function Name="ExportAlerts" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="AlertList" Type="xml" Mode="In" />
+  </Function>
+  <Function Name="ExportItems" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="Type" Type="varchar" Mode="In" />
+    <Parameter Name="Search" Type="nvarchar(max)" Mode="In" />
+  </Function>
+  <Function Name="GenerateAssetFromReceivedOrder" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="OrderNum" Type="nvarchar" Mode="In" />
+  </Function>
+  <Function Name="Get_FilterData" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="query" Type="nvarchar(max)" Mode="In" />
+  </Function>
+  <Function Name="Get_LookupValueId_Text" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="Type" Type="varchar" Mode="In" />
+  </Function>
+  <Function Name="Get_SavedSearchByEntityAndUser" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="Entity" Type="nvarchar" Mode="In" />
+    <Parameter Name="UserID" Type="nvarchar" Mode="In" />
+  </Function>
+  <Function Name="GetActivities" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="Filter" Type="nvarchar(max)" Mode="In" />
+  </Function>
+  <Function Name="GetAlerts" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" />
+  <Function Name="GetAllAllRequirementItemDetailOrder" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" />
+  <Function Name="GetAllApproveDetailOrder" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="ID" Type="varchar" Mode="In" />
+  </Function>
+  <Function Name="GetAllApprovedForFinanceDetailOrder" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="MergeID" Type="nvarchar" Mode="In" />
+  </Function>
+  <Function Name="GetAllApprovedForFinanceOrder" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" />
+  <Function Name="GetAllApproveOrder" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" />
+  <Function Name="GetAllAsset" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" />
+  <Function Name="GetAllAssetClassification" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" />
+  <Function Name="GetAllAssetRepairDetailOrder" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="MergeID" Type="nvarchar" Mode="In" />
+  </Function>
+  <Function Name="GetAllAssetRepairList" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" />
+  <Function Name="GetAllAssetRepairOrder" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" />
+  <Function Name="GetAllAssetRequirementDetailList" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" />
+  <Function Name="GetAllAssetRequirementMasterList" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="Search" Type="nvarchar(max)" Mode="In" />
+  </Function>
+  <Function Name="GetAllChartOFAccount" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" />
+  <Function Name="GetAllDepartments" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" />
+  <Function Name="GetAllDivision" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" />
+  <Function Name="GetAllDocuments" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" />
+  <Function Name="GetAllEmployees" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" />
+  <Function Name="GetAllEventsType" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" />
+  <Function Name="GetAllExpenseHeadType" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" />
+  <Function Name="GetAllGatePassEntryDetail" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" />
+  <Function Name="GetAllGatePassEntryMaster" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" />
+  <Function Name="GetAllGenerateDetailOrder" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="MergeID" Type="nvarchar" Mode="In" />
+  </Function>
+  <Function Name="GetAllGenerateMasterOrder" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" />
+  <Function Name="GetAllIssaunceAgainstRequestNo" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="RequestNumber" Type="varchar" Mode="In" />
+  </Function>
+  <Function Name="GetAllIssuanceDetailAgainstPayment" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="RequestNumber" Type="varchar" Mode="In" />
+  </Function>
+  <Function Name="GetAllIssuanceItem" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" />
+  <Function Name="GetAllIssuanceMasterDetail" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="RequestNumber" Type="varchar" Mode="In" />
+  </Function>
+  <Function Name="GetAllIssuancePaymentMaster" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" />
+  <Function Name="GetAllIssuanceRequestNum" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" />
+  <Function Name="GetAllIssuanceReturnByItem" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="ItemId" Type="int" Mode="In" />
+  </Function>
+  <Function Name="GetAllItemIssuanceMaster" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="Search" Type="nvarchar(max)" Mode="In" />
+  </Function>
+  <Function Name="GetAllItemIssuanceMasterDetail" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="Search" Type="nvarchar(max)" Mode="In" />
+  </Function>
+  <Function Name="GetAllItemRequirementDetail" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" />
+  <Function Name="GetAllItemRequirementMaster" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="Search" Type="nvarchar(max)" Mode="In" />
+  </Function>
+  <Function Name="GetAllItems" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" />
+  <Function Name="GetAllItemSubType" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" />
+  <Function Name="GetAllItemType" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" />
+  <Function Name="GetAllJobTitle" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" />
+  <Function Name="GetAllLoanPaymentTransactions" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="Type" Type="varchar" Mode="In" />
+    <Parameter Name="Search" Type="nvarchar(max)" Mode="In" />
+  </Function>
+  <Function Name="GetAllMasterPR_REEventName" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" />
+  <Function Name="GetAllMergedPaymentPrintList" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="OrderID" Type="varchar" Mode="In" />
+    <Parameter Name="OrderType" Type="varchar" Mode="In" />
+  </Function>
+  <Function Name="GetAllMilkSaleConsumption" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" />
+  <Function Name="GetAllOrdersDetailsByPaymentTypes" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="PaymentsTypes" Type="varchar" Mode="In" />
+    <Parameter Name="SupplierID" Type="int" Mode="In" />
+    <Parameter Name="ReqNumber" Type="varchar" Mode="In" />
+    <Parameter Name="EventName" Type="nvarchar(max)" Mode="In" />
+  </Function>
+  <Function Name="GetAllOrdersPrintable" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="SearchID" Type="varchar" Mode="In" />
+  </Function>
+  <Function Name="GetAllOrdersPrintableDetail" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" />
+  <Function Name="GetAllPaymentDetailOrder" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="ID" Type="varchar" Mode="In" />
+  </Function>
+  <Function Name="GetAllPaymentOrder" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="InvoiceNumber" Type="varchar" Mode="In" />
+  </Function>
+  <Function Name="GetAllPaymentOrderByInvNum" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="SearchID" Type="varchar" Mode="In" />
+  </Function>
+  <Function Name="GetAllPaymentsAmountByInvoice" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" />
+  <Function Name="GetAllPendingOrderDetail" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" />
+  <Function Name="GetAllPendingOrders" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="SearchID" Type="varchar" Mode="In" />
+    <Parameter Name="EventName" Type="nvarchar(max)" Mode="In" />
+  </Function>
+  <Function Name="GetAllProjects" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" />
+  <Function Name="GetAllPurchaseDetailAdjustmentOrder" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" />
+  <Function Name="GetAllPurchaseDetailAssetOrder" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" />
+  <Function Name="GetAllPurchaseDetailGetPass" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" />
+  <Function Name="GetAllPurchaseDetailOrder" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" />
+  <Function Name="GetAllPurchaseMasterOrder" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" />
+  <Function Name="GetAllPurchaseOrderMaster" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" />
+  <Function Name="GetAllReceivedAndPaymentDetail" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="ID" Type="varchar" Mode="In" />
+    <Parameter Name="Status" Type="varchar" Mode="In" />
+  </Function>
+  <Function Name="GetAllReceivedAndPaymentOrder" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" />
+  <Function Name="GetAllReceivedDetailOrder" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="ID" Type="varchar" Mode="In" />
+  </Function>
+  <Function Name="GetAllReceivedDetailOrderByInvNumber" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="InvoiceNumber" Type="varchar" Mode="In" />
+  </Function>
+  <Function Name="GetAllReceivedOrder" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" />
+  <Function Name="GetAllRequestExpensePaymentDetail" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" />
+  <Function Name="GetAllRequirementAssetDetailOrder" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" />
+  <Function Name="GetAllRequirementAssetOrderMaster" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" />
+  <Function Name="GetAllRequirementItemDetailOrder" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" />
+  <Function Name="GetAllRequirementItemOrderMaster" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" />
+  <Function Name="GetAllSections" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" />
+  <Function Name="GetAllServicesType" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" />
+  <Function Name="GetAllTransferOfAsset" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" />
+  <Function Name="GetAllUnits" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" />
+  <Function Name="GetAllUsers" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" />
+  <Function Name="GetApprovedFinanacePrintDetail" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="OrderID" Type="varchar" Mode="In" />
+  </Function>
+  <Function Name="GetApprovedPrintDetail" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="OrderID" Type="varchar" Mode="In" />
+  </Function>
+  <Function Name="GetAssetClassificationCount" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" />
+  <Function Name="GetAssetCount" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" />
+  <Function Name="GetAssetOrderRequirementForPrint" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="OrderID" Type="varchar" Mode="In" />
+  </Function>
+  <Function Name="GetAssetRequirementOrderCount" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" />
+  <Function Name="GetAssetTransferCount" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" />
+  <Function Name="GetAssetTransferForPrint" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="AssetTransferID" Type="varchar" Mode="In" />
+  </Function>
+  <Function Name="GetChartOfAccountCount" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" />
+  <Function Name="GetCompleteIssuanceReturnCount" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" />
+  <Function Name="GetComprehensiveReportForExpenses" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="Type" Type="varchar" Mode="In" />
+    <Parameter Name="Search" Type="nvarchar(max)" Mode="In" />
+  </Function>
+  <Function Name="GetDepartmentCount" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" />
+  <Function Name="GetDivisionCount" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" />
+  <Function Name="GetEmailTemplates" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="EmailTemplateId" Type="int" Mode="In" />
+  </Function>
+  <Function Name="GetEmployeeCount" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" />
+  <Function Name="GetEventExpensePaymentForPrint" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="RequestNumber" Type="xml" Mode="In" />
+  </Function>
+  <Function Name="GetEventOrderDetailForPrint" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="RequestNumber" Type="xml" Mode="In" />
+  </Function>
+  <Function Name="GetEventsTypeCount" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" />
+  <Function Name="GetExpenseHeadTypeCount" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" />
+  <Function Name="GetExpenseOrderDetailPrint" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="ExpenseOrderNo" Type="nvarchar" Mode="In" />
+  </Function>
+  <Function Name="GetFilterDataActivity" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" />
+  <Function Name="GetGatePassEntryCount" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" />
+  <Function Name="GetGeneralSetting" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" />
+  <Function Name="GetGeneratePrintDetail" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="OrderID" Type="varchar" Mode="In" />
+  </Function>
+  <Function Name="GetHistoricReceiptsReport" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="Type" Type="varchar" Mode="In" />
+    <Parameter Name="Search" Type="nvarchar(max)" Mode="In" />
+  </Function>
+  <Function Name="GetIssuanceCollectiveOrderCount" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" />
+  <Function Name="GetIssuanceItemPrint" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="IssuanceID" Type="int" Mode="In" />
+  </Function>
+  <Function Name="GetIssuanceLoanStatusPrint" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="Type" Type="varchar" Mode="In" />
+    <Parameter Name="Search" Type="nvarchar(max)" Mode="In" />
+  </Function>
+  <Function Name="GetIssuanceLoanStatusSummaryPrint" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="Type" Type="varchar" Mode="In" />
+    <Parameter Name="Search" Type="nvarchar(max)" Mode="In" />
+  </Function>
+  <Function Name="GetIssuanceProcess_ReceivedAmount" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="RequestNumber" Type="nvarchar" Mode="In" />
+  </Function>
+  <Function Name="GetIssuanceReceivedItem" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="Type" Type="varchar" Mode="In" />
+    <Parameter Name="Search" Type="nvarchar(max)" Mode="In" />
+  </Function>
+  <Function Name="GetIssuanceReturnItemCount" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" />
+  <Function Name="GetItemAndDepartmentAgainstIssuance" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="RequestNumber" Type="nvarchar" Mode="In" />
+  </Function>
+  <Function Name="GetitemCount" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" />
+  <Function Name="GetItemIssuanceCount" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" />
+  <Function Name="GetItemRequirementOrderCount" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" />
+  <Function Name="GetItemSubTypeCount" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" />
+  <Function Name="GetItemTypeCount" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" />
+  <Function Name="GetJobTitleCount" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" />
+  <Function Name="GetLastItemRQOrderNumDetail" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="ItemID" Type="int" Mode="In" />
+    <Parameter Name="DepartmentID" Type="int" Mode="In" />
+  </Function>
+  <Function Name="GetLastPOOrderNumDetail" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="ID" Type="int" Mode="In" />
+    <Parameter Name="DepartmentID" Type="int" Mode="In" />
+    <Parameter Name="ItemOrderType" Type="varchar" Mode="In" />
+  </Function>
+  <Function Name="GetLastPymentExpense" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="ID" Type="int" Mode="In" />
+  </Function>
+  <Function Name="GetLookupText" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="true" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" ReturnType="varchar">
+    <Parameter Name="LookUpValue" Type="nvarchar" Mode="In" />
+  </Function>
+  <Function Name="GetMenuByPrivilages" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="Type" Type="varchar" Mode="In" />
+    <Parameter Name="Reference" Type="int" Mode="In" />
+  </Function>
+  <Function Name="GetMilkSaleConsumptionCount" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" />
+  <Function Name="GetMilkSaleConsumptionMonthlyReport" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="FromDate" Type="varchar" Mode="In" />
+    <Parameter Name="ToDate" Type="varchar" Mode="In" />
+  </Function>
+  <Function Name="GetNoOfItems" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" />
+  <Function Name="GetOrderDatailForPrint" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="OrderID" Type="varchar" Mode="In" />
+    <Parameter Name="Type" Type="varchar" Mode="In" />
+  </Function>
+  <Function Name="GetOrderRequirementForPrint" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="OrderID" Type="varchar" Mode="In" />
+  </Function>
+  <Function Name="GetPaymentLoanCount" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" />
+  <Function Name="GetPaymentPrintDetail" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="InvoiceNumber" Type="varchar" Mode="In" />
+  </Function>
+  <Function Name="GetPendingApprovalPrintDetail" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="OrderID" Type="varchar" Mode="In" />
+  </Function>
+  <Function Name="GetPendingPaymentPrintDetail" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="InvoiceNumber" Type="varchar" Mode="In" />
+  </Function>
+  <Function Name="GetProjectCount" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" />
+  <Function Name="GetPurchaseOrderAdjustmentCount" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" />
+  <Function Name="GetPurchaseOrderCount" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" />
+  <Function Name="GetRecentAlerts" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" />
+  <Function Name="GetRefrenceByEmployee" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="EmpId" Type="int" Mode="In" />
+  </Function>
+  <Function Name="GetRepairOutsidePrintOrderDetail" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="OrderRequestNumber" Type="varchar" Mode="In" />
+  </Function>
+  <Function Name="GetRequestExpensePaymentCount" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" />
+  <Function Name="GetSectionCount" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" />
+  <Function Name="GetServicesTypeCount" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" />
+  <Function Name="GetStockStatusItemReport" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="FromDate" Type="varchar" Mode="In" />
+    <Parameter Name="ToDate" Type="varchar" Mode="In" />
+    <Parameter Name="ItemId" Type="int" Mode="In" />
+    <Parameter Name="DepartmentId" Type="int" Mode="In" />
+    <Parameter Name="IsFastMovingItem" Type="nvarchar" Mode="In" />
+    <Parameter Name="DivisionID" Type="int" Mode="In" />
+  </Function>
+  <Function Name="GetStockStatusSummaryReport" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="FromDate" Type="varchar" Mode="In" />
+    <Parameter Name="ToDate" Type="varchar" Mode="In" />
+    <Parameter Name="ItemId" Type="nvarchar(max)" Mode="In" />
+  </Function>
+  <Function Name="GetSupplierCount" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" />
+  <Function Name="GetTopIssuance" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" />
+  <Function Name="GetTopPendingOrders" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" />
+  <Function Name="GetTopReceipt" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" />
+  <Function Name="GetTopThreeIssuanceOrderDetail" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="ID" Type="int" Mode="In" />
+    <Parameter Name="ItemOrderType" Type="varchar" Mode="In" />
+  </Function>
+  <Function Name="GetTopThreePOAndIssuanceDetail" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="ID" Type="int" Mode="In" />
+    <Parameter Name="ItemOrderType" Type="varchar" Mode="In" />
+  </Function>
+  <Function Name="GetTotalAmountOfItems" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="UserDepartmentId" Type="int" Mode="In" />
+  </Function>
+  <Function Name="GetTotalItems" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" />
+  <Function Name="GetUnitCount" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" />
+  <Function Name="GetUtilities" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" />
+  <Function Name="IssuanceReport" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="Type" Type="varchar" Mode="In" />
+    <Parameter Name="Search" Type="nvarchar(max)" Mode="In" />
+  </Function>
+  <Function Name="ItemStockLedger" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" />
+  <Function Name="LookupTypeCheck" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" />
+  <Function Name="MergeApproveInvoiceOrderSP" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="OrderId" Type="nvarchar(max)" Mode="In" />
+    <Parameter Name="OrderType" Type="varchar" Mode="In" />
+    <Parameter Name="UserId" Type="int" Mode="In" />
+  </Function>
+  <Function Name="MergeApproveOrderSP" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="OrderId" Type="nvarchar(max)" Mode="In" />
+    <Parameter Name="UserId" Type="int" Mode="In" />
+  </Function>
+  <Function Name="OrderDetailReport" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="Type" Type="varchar" Mode="In" />
+    <Parameter Name="Search" Type="nvarchar(max)" Mode="In" />
+    <Parameter Name="Quantity" Type="nvarchar" Mode="In" />
+  </Function>
+  <Function Name="OrderSummaryReport" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="Type" Type="varchar" Mode="In" />
+    <Parameter Name="Search" Type="nvarchar(max)" Mode="In" />
+    <Parameter Name="Quantity" Type="nvarchar" Mode="In" />
+  </Function>
+  <Function Name="ProductPriceCalculate" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="true" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" ReturnType="nvarchar(max)">
+    <Parameter Name="ProductID" Type="int" Mode="In" />
+  </Function>
+  <Function Name="ProductPriceCalculatetest" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="true" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" ReturnType="nvarchar(max)">
+    <Parameter Name="ProductID" Type="int" Mode="In" />
+    <Parameter Name="AvePrice" Type="int" Mode="In" />
+  </Function>
+  <Function Name="PromoCode_Check_Unique" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="true" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" ReturnType="int">
+    <Parameter Name="PROMOCHECK" Type="nvarchar" Mode="In" />
+  </Function>
+  <Function Name="ReportEmployeer" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="Type" Type="varchar" Mode="In" />
+    <Parameter Name="Search" Type="nvarchar(max)" Mode="In" />
+  </Function>
+  <Function Name="ReportSupplier" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="Type" Type="varchar" Mode="In" />
+    <Parameter Name="Search" Type="nvarchar(max)" Mode="In" />
+  </Function>
+  <Function Name="Save_EmployeeUserPrivledges" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="FirstName" Type="nvarchar" Mode="In" />
+    <Parameter Name="LastName" Type="nvarchar" Mode="In" />
+    <Parameter Name="Email" Type="nvarchar" Mode="In" />
+    <Parameter Name="Password" Type="nvarchar" Mode="In" />
+    <Parameter Name="RoleId" Type="int" Mode="In" />
+    <Parameter Name="Status" Type="nvarchar" Mode="In" />
+    <Parameter Name="LoginID" Type="nvarchar" Mode="In" />
+    <Parameter Name="UserID" Type="int" Mode="In" />
+    <Parameter Name="PhoneNO" Type="nvarchar" Mode="In" />
+    <Parameter Name="DepartmentId" Type="int" Mode="In" />
+    <Parameter Name="EmployeeId" Type="int" Mode="In" />
+    <Parameter Name="OutputId" Type="int" Mode="InOut" />
+  </Function>
+  <Function Name="Save_PaymentLoan" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="PaymentLoanCode" Type="nvarchar" Mode="In" />
+    <Parameter Name="PaymentIssuanceNo" Type="nvarchar" Mode="In" />
+    <Parameter Name="PaymentIssuanceProcess" Type="nvarchar" Mode="In" />
+    <Parameter Name="PaymentTotalIssuance" Type="decimal" Mode="In" />
+    <Parameter Name="PaymentPaidAmount" Type="decimal" Mode="In" />
+    <Parameter Name="PaymentCurrentAmount" Type="decimal" Mode="In" />
+    <Parameter Name="PaymentTotalReceivedAmount" Type="decimal" Mode="In" />
+    <Parameter Name="PaymentBalanceAmount" Type="decimal" Mode="In" />
+    <Parameter Name="PaymentPayerName" Type="nvarchar" Mode="In" />
+    <Parameter Name="PaymentReceivedDate" Type="datetime" Mode="In" />
+    <Parameter Name="CreatedBy" Type="int" Mode="In" />
+    <Parameter Name="IsPaymentLoan" Type="bit" Mode="In" />
+    <Parameter Name="DivisionID" Type="int" Mode="In" />
+    <Parameter Name="OutputId" Type="int" Mode="InOut" />
+  </Function>
+  <Function Name="Save_UserPrivledges" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="FirstName" Type="nvarchar" Mode="In" />
+    <Parameter Name="LastName" Type="nvarchar" Mode="In" />
+    <Parameter Name="Email" Type="nvarchar" Mode="In" />
+    <Parameter Name="Password" Type="nvarchar" Mode="In" />
+    <Parameter Name="RoleId" Type="int" Mode="In" />
+    <Parameter Name="Status" Type="nvarchar" Mode="In" />
+    <Parameter Name="LoginID" Type="nvarchar" Mode="In" />
+    <Parameter Name="TypeQ" Type="varchar" Mode="In" />
+    <Parameter Name="UserID" Type="int" Mode="In" />
+    <Parameter Name="PhoneNO" Type="nvarchar" Mode="In" />
+    <Parameter Name="DepartmentId" Type="int" Mode="In" />
+    <Parameter Name="ModuleID" Type="int" Mode="In" />
+    <Parameter Name="DivisionID" Type="int" Mode="In" />
+    <Parameter Name="Privledges" Type="xml" Mode="In" />
+    <Parameter Name="OutputId" Type="int" Mode="InOut" />
+  </Function>
+  <Function Name="SaveActivityLog" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="Description" Type="nvarchar(max)" Mode="In" />
+    <Parameter Name="Section" Type="nvarchar" Mode="In" />
+    <Parameter Name="Page" Type="nvarchar" Mode="In" />
+    <Parameter Name="User" Type="int" Mode="In" />
+  </Function>
+  <Function Name="SaveAndCreateAssetByItem" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="AssetCode" Type="nvarchar" Mode="In" />
+    <Parameter Name="AssetName" Type="nvarchar" Mode="In" />
+    <Parameter Name="Quantity" Type="decimal" Mode="In" />
+    <Parameter Name="AssetType" Type="nvarchar" Mode="In" />
+    <Parameter Name="MachineType" Type="nvarchar" Mode="In" />
+    <Parameter Name="Rate" Type="decimal" Mode="In" />
+    <Parameter Name="AssetUsefulTimePeriod" Type="nvarchar" Mode="In" />
+    <Parameter Name="DepartmentID" Type="int" Mode="In" />
+    <Parameter Name="AllocatedToEmployeeID" Type="int" Mode="In" />
+    <Parameter Name="AssetLocation" Type="nvarchar" Mode="In" />
+    <Parameter Name="CreatedBy" Type="int" Mode="In" />
+  </Function>
+  <Function Name="SaveAssetByItemNonConsumable" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="AssetCode" Type="nvarchar" Mode="In" />
+    <Parameter Name="AssetName" Type="nvarchar" Mode="In" />
+    <Parameter Name="DepartmentID" Type="int" Mode="In" />
+    <Parameter Name="Rate" Type="decimal" Mode="In" />
+    <Parameter Name="Quantity" Type="decimal" Mode="In" />
+    <Parameter Name="CreatedBy" Type="int" Mode="In" />
+  </Function>
+  <Function Name="SaveAssetRequirement_Order" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="AssetRQRequestNumber" Type="varchar" Mode="In" />
+    <Parameter Name="AssetRQDepartmentId" Type="int" Mode="In" />
+    <Parameter Name="AssetRQRequestBy" Type="int" Mode="In" />
+    <Parameter Name="AssetRQReceivedBy" Type="int" Mode="In" />
+    <Parameter Name="AssetRQCreatedBy" Type="int" Mode="In" />
+    <Parameter Name="AssetRQCreatedDate" Type="datetime" Mode="In" />
+    <Parameter Name="AssetRQModifiedBy" Type="int" Mode="In" />
+    <Parameter Name="AssetRQModifiedDate" Type="datetime" Mode="In" />
+    <Parameter Name="AssetRQItemRecievedBy" Type="int" Mode="In" />
+    <Parameter Name="AssetRQItemRecievedDate" Type="datetime" Mode="In" />
+    <Parameter Name="AssetRQEmployeeID" Type="int" Mode="In" />
+    <Parameter Name="AssetRQItemReceiptNo" Type="nvarchar" Mode="In" />
+    <Parameter Name="AssetRQExplanation" Type="nvarchar" Mode="In" />
+    <Parameter Name="AssetLastMergeOrderID" Type="varchar" Mode="In" />
+    <Parameter Name="AssetRQSectionID" Type="int" Mode="In" />
+    <Parameter Name="AssetRQDivisionID" Type="int" Mode="In" />
+    <Parameter Name="AssetRQIssuanceProcess" Type="nvarchar" Mode="In" />
+    <Parameter Name="AssetRQIsGenerateOrder" Type="bit" Mode="In" />
+    <Parameter Name="AssetReqOrder" Type="xml" Mode="In" />
+    <Parameter Name="OutputId" Type="int" Mode="InOut" />
+  </Function>
+  <Function Name="SaveGatePassEntry_Order" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="GatePassRequestNumber" Type="varchar" Mode="In" />
+    <Parameter Name="GatePassSupplierID" Type="int" Mode="In" />
+    <Parameter Name="GatePassEmployeeID" Type="int" Mode="In" />
+    <Parameter Name="GatePassReceiptNo" Type="nvarchar" Mode="In" />
+    <Parameter Name="GatePassDepartmentID" Type="int" Mode="In" />
+    <Parameter Name="GatePassStore" Type="varchar" Mode="In" />
+    <Parameter Name="DriverName" Type="varchar" Mode="In" />
+    <Parameter Name="DriverNIC" Type="varchar" Mode="In" />
+    <Parameter Name="VehicleName" Type="varchar" Mode="In" />
+    <Parameter Name="VehicleNumber" Type="varchar" Mode="In" />
+    <Parameter Name="VehicleEntryTime" Type="datetime" Mode="In" />
+    <Parameter Name="VehicleLeaveTime" Type="datetime" Mode="In" />
+    <Parameter Name="GatePassDateTime" Type="datetime" Mode="In" />
+    <Parameter Name="GatePassDivisionID" Type="int" Mode="In" />
+    <Parameter Name="CreatedBy" Type="int" Mode="In" />
+    <Parameter Name="GatePassNumber" Type="nvarchar" Mode="In" />
+    <Parameter Name="GatePassOrder" Type="xml" Mode="In" />
+    <Parameter Name="OutputId" Type="int" Mode="InOut" />
+  </Function>
+  <Function Name="SaveGeneralSetting" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="GeneralSettingID" Type="int" Mode="In" />
+    <Parameter Name="CalenderDaysOut" Type="int" Mode="In" />
+    <Parameter Name="CalenderPriorityTime" Type="datetime" Mode="In" />
+    <Parameter Name="MinAge" Type="int" Mode="In" />
+    <Parameter Name="MaxAge" Type="int" Mode="In" />
+    <Parameter Name="kWhTDSPModeId" Type="int" Mode="In" />
+    <Parameter Name="kWhNonTDSPModeId" Type="int" Mode="In" />
+    <Parameter Name="CreditDaysOutPassing" Type="int" Mode="In" />
+    <Parameter Name="CreditDaysOutFailling" Type="int" Mode="In" />
+    <Parameter Name="CreditResiThreshold" Type="int" Mode="In" />
+    <Parameter Name="CreditCommThreshold" Type="int" Mode="In" />
+    <Parameter Name="DepositAmount" Type="varchar" Mode="In" />
+    <Parameter Name="CreatedBy" Type="varchar" Mode="In" />
+    <Parameter Name="CreatedDate" Type="datetime" Mode="In" />
+    <Parameter Name="ModifiedBy" Type="varchar" Mode="In" />
+    <Parameter Name="CreditCheckAPI" Type="bit" Mode="In" />
+    <Parameter Name="ApiSettings" Type="xml" Mode="In" />
+  </Function>
+  <Function Name="SaveIssuanceCompletedReturn" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="DptId" Type="int" Mode="In" />
+    <Parameter Name="DivisionID" Type="int" Mode="In" />
+    <Parameter Name="ReturnBy" Type="int" Mode="In" />
+    <Parameter Name="IssuanceCode" Type="nvarchar" Mode="In" />
+    <Parameter Name="UserID" Type="int" Mode="In" />
+    <Parameter Name="IssuanceReturnCode" Type="nvarchar" Mode="In" />
+    <Parameter Name="IssuanceReturnItem" Type="xml" Mode="In" />
+  </Function>
+  <Function Name="SaveIssuanceItem" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="RequestNumber" Type="varchar" Mode="In" />
+    <Parameter Name="IssueBy" Type="int" Mode="In" />
+    <Parameter Name="IssueTo" Type="int" Mode="In" />
+    <Parameter Name="CreatedDate" Type="datetime" Mode="In" />
+    <Parameter Name="ItemId" Type="int" Mode="In" />
+    <Parameter Name="TotalAmount" Type="decimal" Mode="In" />
+    <Parameter Name="RequestQuantity" Type="decimal" Mode="In" />
+    <Parameter Name="DepartmentId" Type="int" Mode="In" />
+    <Parameter Name="UnitMeasures" Type="nvarchar" Mode="In" />
+    <Parameter Name="Explanation" Type="nvarchar" Mode="In" />
+    <Parameter Name="IssuanceReceiptNo" Type="nvarchar" Mode="In" />
+    <Parameter Name="IssuanceProcess" Type="nvarchar" Mode="In" />
+    <Parameter Name="ApprovedBy" Type="int" Mode="In" />
+    <Parameter Name="IssuanceStockDate" Type="datetime" Mode="In" />
+    <Parameter Name="DiscountRate" Type="int" Mode="In" />
+    <Parameter Name="IsDiscount" Type="bit" Mode="In" />
+    <Parameter Name="IssuancePrice" Type="decimal" Mode="In" />
+    <Parameter Name="DiscountPrRate" Type="decimal" Mode="In" />
+    <Parameter Name="IssuanceAmountReceived" Type="decimal" Mode="In" />
+    <Parameter Name="DivisionID" Type="int" Mode="In" />
+    <Parameter Name="ConstructionDepartmentID" Type="int" Mode="In" />
+    <Parameter Name="OutputId" Type="int" Mode="InOut" />
+  </Function>
+  <Function Name="SaveIssuanceReceiptItem" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="RequestNumber" Type="nvarchar" Mode="In" />
+    <Parameter Name="IssueBy" Type="int" Mode="In" />
+    <Parameter Name="IssueTo" Type="int" Mode="In" />
+    <Parameter Name="CreatedDate" Type="datetime" Mode="In" />
+    <Parameter Name="DepartmentId" Type="int" Mode="In" />
+    <Parameter Name="Explanation" Type="nvarchar" Mode="In" />
+    <Parameter Name="IssuanceReceiptNo" Type="nvarchar" Mode="In" />
+    <Parameter Name="SerialNo" Type="nvarchar" Mode="In" />
+    <Parameter Name="ApprovedBy" Type="int" Mode="In" />
+    <Parameter Name="IssuanceStockDate" Type="datetime" Mode="In" />
+    <Parameter Name="MergeOrderId" Type="nvarchar" Mode="In" />
+    <Parameter Name="DivisionID" Type="int" Mode="In" />
+    <Parameter Name="IssuanceItem" Type="xml" Mode="In" />
+    <Parameter Name="OutputId" Type="int" Mode="InOut" />
+  </Function>
+  <Function Name="SaveIssuanceRequirement_Order" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="RequestNumber" Type="nvarchar" Mode="In" />
+    <Parameter Name="IssuanceRqNumber" Type="nvarchar" Mode="In" />
+    <Parameter Name="IssueBy" Type="int" Mode="In" />
+    <Parameter Name="IssueTo" Type="int" Mode="In" />
+    <Parameter Name="CreatedDate" Type="datetime" Mode="In" />
+    <Parameter Name="DepartmentId" Type="int" Mode="In" />
+    <Parameter Name="Explanation" Type="nvarchar" Mode="In" />
+    <Parameter Name="IssuanceReceiptNo" Type="nvarchar" Mode="In" />
+    <Parameter Name="SerialNo" Type="nvarchar" Mode="In" />
+    <Parameter Name="ApprovedBy" Type="int" Mode="In" />
+    <Parameter Name="IssuanceStockDate" Type="datetime" Mode="In" />
+    <Parameter Name="MergeOrderId" Type="nvarchar" Mode="In" />
+    <Parameter Name="IssuanceProcess" Type="nvarchar" Mode="In" />
+    <Parameter Name="DivisionID" Type="int" Mode="In" />
+    <Parameter Name="IsItemAssetCheck" Type="nvarchar" Mode="In" />
+    <Parameter Name="IssuanceItem" Type="xml" Mode="In" />
+    <Parameter Name="OutputId" Type="int" Mode="InOut" />
+  </Function>
+  <Function Name="SaveItemRequirement_Order" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="RQRequestNumber" Type="varchar" Mode="In" />
+    <Parameter Name="RQDepartmentId" Type="int" Mode="In" />
+    <Parameter Name="RQRequestBy" Type="int" Mode="In" />
+    <Parameter Name="RQReceivedBy" Type="int" Mode="In" />
+    <Parameter Name="RQCreatedBy" Type="int" Mode="In" />
+    <Parameter Name="RQCreatedDate" Type="datetime" Mode="In" />
+    <Parameter Name="RQModifiedBy" Type="int" Mode="In" />
+    <Parameter Name="RQModifiedDate" Type="datetime" Mode="In" />
+    <Parameter Name="RQItemRecievedBy" Type="int" Mode="In" />
+    <Parameter Name="RQItemRecievedDate" Type="datetime" Mode="In" />
+    <Parameter Name="RQEmployeeID" Type="int" Mode="In" />
+    <Parameter Name="RQItemReceiptNo" Type="nvarchar" Mode="In" />
+    <Parameter Name="RQExplanation" Type="nvarchar" Mode="In" />
+    <Parameter Name="LastMergeOrderID" Type="varchar" Mode="In" />
+    <Parameter Name="RQSectionID" Type="int" Mode="In" />
+    <Parameter Name="RQDivisionID" Type="int" Mode="In" />
+    <Parameter Name="RQIssuanceProcess" Type="nvarchar" Mode="In" />
+    <Parameter Name="RQIsGenerateOrder" Type="bit" Mode="In" />
+    <Parameter Name="ItemReqOrder" Type="xml" Mode="In" />
+    <Parameter Name="OutputId" Type="int" Mode="InOut" />
+  </Function>
+  <Function Name="SavePartialPurchase_Order" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="RequestNumber" Type="varchar" Mode="In" />
+    <Parameter Name="UserId" Type="int" Mode="In" />
+    <Parameter Name="OutputId" Type="int" Mode="InOut" />
+  </Function>
+  <Function Name="SavePurchase_Order" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="RequestNumber" Type="varchar" Mode="In" />
+    <Parameter Name="DepartmentId" Type="int" Mode="In" />
+    <Parameter Name="Status" Type="int" Mode="In" />
+    <Parameter Name="RequestBy" Type="int" Mode="In" />
+    <Parameter Name="VerifiedBy" Type="int" Mode="In" />
+    <Parameter Name="ApprovedBy" Type="int" Mode="In" />
+    <Parameter Name="CreatedBy" Type="int" Mode="In" />
+    <Parameter Name="CreatedDate" Type="datetime" Mode="In" />
+    <Parameter Name="ModifiedBy" Type="int" Mode="In" />
+    <Parameter Name="ModifiedDate" Type="datetime" Mode="In" />
+    <Parameter Name="ItemId" Type="int" Mode="In" />
+    <Parameter Name="ServicesId" Type="int" Mode="In" />
+    <Parameter Name="AssetId" Type="int" Mode="In" />
+    <Parameter Name="Rate" Type="decimal" Mode="In" />
+    <Parameter Name="OldRate" Type="decimal" Mode="In" />
+    <Parameter Name="UnitMeasures" Type="nvarchar" Mode="In" />
+    <Parameter Name="RequestQuantity" Type="decimal" Mode="In" />
+    <Parameter Name="AcceptedQuantity" Type="decimal" Mode="In" />
+    <Parameter Name="ItemStatus" Type="varchar" Mode="In" />
+    <Parameter Name="ApprovedQuantity" Type="decimal" Mode="In" />
+    <Parameter Name="RecievedQuantity" Type="decimal" Mode="In" />
+    <Parameter Name="ActualRateByUnit" Type="decimal" Mode="In" />
+    <Parameter Name="ItemPayableAmount" Type="decimal" Mode="In" />
+    <Parameter Name="ItemRecievedBy" Type="int" Mode="In" />
+    <Parameter Name="ItemRecievedDate" Type="datetime" Mode="In" />
+    <Parameter Name="SupplierId" Type="int" Mode="In" />
+    <Parameter Name="SupplierTypes" Type="nvarchar" Mode="In" />
+    <Parameter Name="Observation" Type="nvarchar" Mode="In" />
+    <Parameter Name="ShortDescription" Type="nvarchar" Mode="In" />
+    <Parameter Name="ItemWiseComment" Type="nvarchar" Mode="In" />
+    <Parameter Name="AssetStatus" Type="nvarchar" Mode="In" />
+    <Parameter Name="Type" Type="varchar" Mode="In" />
+    <Parameter Name="SectionId" Type="int" Mode="In" />
+    <Parameter Name="RepairReturnDate" Type="datetime" Mode="In" />
+    <Parameter Name="DivisionID" Type="int" Mode="In" />
+    <Parameter Name="EventName" Type="nvarchar(max)" Mode="In" />
+    <Parameter Name="ISRateChecked" Type="bit" Mode="In" />
+    <Parameter Name="OutputId" Type="int" Mode="InOut" />
+  </Function>
+  <Function Name="SavePurchaseReceiveItem_Order" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="RequestNumber" Type="varchar" Mode="In" />
+    <Parameter Name="ItemReceiptNo" Type="nvarchar" Mode="In" />
+    <Parameter Name="CreatedDate" Type="datetime" Mode="In" />
+    <Parameter Name="DepartmentId" Type="int" Mode="In" />
+    <Parameter Name="ItemId" Type="int" Mode="In" />
+    <Parameter Name="UnitMeasures" Type="nvarchar" Mode="In" />
+    <Parameter Name="RequestQuantity" Type="decimal" Mode="In" />
+    <Parameter Name="Rate" Type="decimal" Mode="In" />
+    <Parameter Name="SupplierId" Type="int" Mode="In" />
+    <Parameter Name="EmployeeID" Type="int" Mode="In" />
+    <Parameter Name="MergeOrderUser" Type="nvarchar" Mode="In" />
+    <Parameter Name="ItemRecievedBy" Type="int" Mode="In" />
+    <Parameter Name="Explanation" Type="nvarchar" Mode="In" />
+    <Parameter Name="CreatedBy" Type="int" Mode="In" />
+    <Parameter Name="SectionId" Type="int" Mode="In" />
+    <Parameter Name="Commission" Type="decimal" Mode="In" />
+    <Parameter Name="Labor" Type="decimal" Mode="In" />
+    <Parameter Name="Fare" Type="decimal" Mode="In" />
+    <Parameter Name="Miscellaneous" Type="decimal" Mode="In" />
+    <Parameter Name="DivisionID" Type="int" Mode="In" />
+    <Parameter Name="OutputId" Type="int" Mode="InOut" />
+  </Function>
+  <Function Name="SaveRequestExpensePayment" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="EPRequestNumber" Type="varchar" Mode="In" />
+    <Parameter Name="EPDepartmentId" Type="int" Mode="In" />
+    <Parameter Name="EPSectionId" Type="int" Mode="In" />
+    <Parameter Name="EPRequestBy" Type="int" Mode="In" />
+    <Parameter Name="EPProviderBy" Type="int" Mode="In" />
+    <Parameter Name="EPCreatedBy" Type="int" Mode="In" />
+    <Parameter Name="EPCreatedDate" Type="datetime" Mode="In" />
+    <Parameter Name="EPExplanation" Type="nvarchar" Mode="In" />
+    <Parameter Name="ExpensePaymentTitleID" Type="int" Mode="In" />
+    <Parameter Name="ExpensePaymentAmount" Type="decimal" Mode="In" />
+    <Parameter Name="ExpensePaymentUtilityNo" Type="nvarchar" Mode="In" />
+    <Parameter Name="DivisionID" Type="int" Mode="In" />
+    <Parameter Name="SupplierName" Type="nvarchar" Mode="In" />
+    <Parameter Name="EPUnitMeasures" Type="nvarchar" Mode="In" />
+    <Parameter Name="EPEventName" Type="nvarchar(max)" Mode="In" />
+    <Parameter Name="EPExpenseWiseComment" Type="nvarchar(max)" Mode="In" />
+    <Parameter Name="EPShortDescription" Type="nvarchar" Mode="In" />
+    <Parameter Name="EPRequestQuantity" Type="decimal" Mode="In" />
+    <Parameter Name="OutputId" Type="int" Mode="InOut" />
+  </Function>
+  <Function Name="SaveSearch" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="Entity" Type="nvarchar" Mode="In" />
+    <Parameter Name="Keyword" Type="nvarchar" Mode="In" />
+    <Parameter Name="SearchedBy" Type="nvarchar" Mode="In" />
+  </Function>
+  <Function Name="SearchErcotAddress" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="SearchQ" Type="nvarchar(max)" Mode="In" />
+    <Parameter Name="SearchQ2" Type="nvarchar(max)" Mode="In" />
+  </Function>
+  <Function Name="SMS_GetAllAccountGroup" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" />
+  <Function Name="SMS_GetAllAccountSubGroup" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" />
+  <Function Name="SMS_GetAllAccountType" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" />
+  <Function Name="SMS_GetAllIndividualAccount" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo" />
+  <Function Name="SMS_SaveGeneralLedgerTransationSupplier" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="Status" Type="nvarchar" Mode="In" />
+    <Parameter Name="OrderNo" Type="nvarchar" Mode="In" />
+    <Parameter Name="AccountNumber" Type="nvarchar" Mode="In" />
+    <Parameter Name="Amount" Type="decimal" Mode="In" />
+    <Parameter Name="CreatedAt" Type="datetime" Mode="In" />
+    <Parameter Name="CreatedBy" Type="int" Mode="In" />
+    <Parameter Name="TotalAmount" Type="decimal" Mode="In" />
+    <Parameter Name="RequestNumber" Type="nvarchar" Mode="In" />
+    <Parameter Name="InvoiceNumber" Type="nvarchar" Mode="In" />
+    <Parameter Name="ItemDetail" Type="nvarchar(max)" Mode="In" />
+    <Parameter Name="OutputId" Type="int" Mode="InOut" />
+  </Function>
+  <Function Name="SplitString" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="true" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="Input" Type="nvarchar(max)" Mode="In" />
+    <Parameter Name="Character" Type="char" Mode="In" />
+    <ReturnType>
+      <CollectionType>
+        <RowType>
+          <Property Name="Item" Type="nvarchar" MaxLength="1000" />
+        </RowType>
+      </CollectionType>
+    </ReturnType>
+  </Function>
+  <Function Name="UpdateAdjustmentQuantity" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="UnitId" Type="int" Mode="In" />
+    <Parameter Name="Quantity" Type="varchar" Mode="In" />
+    <Parameter Name="UnitPrice" Type="varchar" Mode="In" />
+    <Parameter Name="MergeOrderID" Type="varchar" Mode="In" />
+    <Parameter Name="OldQuantity" Type="varchar" Mode="In" />
+  </Function>
+  <Function Name="UpdateItemStatus" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="Status" Type="varchar" Mode="In" />
+    <Parameter Name="ID" Type="int" Mode="In" />
+    <Parameter Name="UserId" Type="int" Mode="In" />
+    <Parameter Name="ItemId" Type="int" Mode="In" />
+    <Parameter Name="OutputStatus" Type="nvarchar" Mode="InOut" />
+  </Function>
+  <Function Name="UpdateMasterStatus" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="Status" Type="varchar" Mode="In" />
+    <Parameter Name="ID" Type="varchar" Mode="In" />
+    <Parameter Name="UserId" Type="int" Mode="In" />
+    <Parameter Name="OutputStatus" Type="varchar" Mode="InOut" />
+  </Function>
+  <Function Name="UpdateReceivedQuanity" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="UnitId" Type="int" Mode="In" />
+    <Parameter Name="Quantity" Type="varchar" Mode="In" />
+    <Parameter Name="UnitPrice" Type="varchar" Mode="In" />
+    <Parameter Name="MergeOrderID" Type="varchar" Mode="In" />
+  </Function>
+  <Function Name="UpdateSAssetReceivedQuanity" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="UnitId" Type="int" Mode="In" />
+    <Parameter Name="Quantity" Type="varchar" Mode="In" />
+    <Parameter Name="UnitPrice" Type="varchar" Mode="In" />
+    <Parameter Name="MergeOrderID" Type="varchar" Mode="In" />
+  </Function>
+  <Function Name="UpdateServiceReceivedQuanity" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="UnitId" Type="int" Mode="In" />
+    <Parameter Name="Quantity" Type="varchar" Mode="In" />
+    <Parameter Name="UnitPrice" Type="varchar" Mode="In" />
+    <Parameter Name="MergeOrderID" Type="varchar" Mode="In" />
+  </Function>
+  <Function Name="User_Role_Privileges" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="Type" Type="varchar" Mode="In" />
+    <Parameter Name="ReferenceID" Type="int" Mode="In" />
+    <Parameter Name="Event" Type="varchar" Mode="In" />
+  </Function>
+  <Function Name="UsersAutoFillSearch" Aggregate="false" BuiltIn="false" NiladicFunction="false" IsComposable="false" ParameterTypeSemantics="AllowImplicitConversion" Schema="dbo">
+    <Parameter Name="Search" Type="nvarchar(max)" Mode="In" />
+  </Function>
+  <EntityContainer Name="InventoryManagementModelStoreContainer">
+    <EntitySet Name="ActivityLog" EntityType="Self.ActivityLog" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="Asset" EntityType="Self.Asset" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="AssetClassification" EntityType="Self.AssetClassification" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="AssetRequirementOrderDetail" EntityType="Self.AssetRequirementOrderDetail" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="AssetRequirementOrderMaster" EntityType="Self.AssetRequirementOrderMaster" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="AssetTransfer" EntityType="Self.AssetTransfer" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="ChartOfAccountMaster" EntityType="Self.ChartOfAccountMaster" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="Department" EntityType="Self.Department" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="Division" EntityType="Self.Division" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="Documents" EntityType="Self.Documents" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="Employee" EntityType="Self.Employee" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="EmployeeJobs" EntityType="Self.EmployeeJobs" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="EventsType" EntityType="Self.EventsType" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="ExpenseHeadsType" EntityType="Self.ExpenseHeadsType" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="Forms" EntityType="Self.Forms" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="GatePassEntryDetail" EntityType="Self.GatePassEntryDetail" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="GatePassEntryMaster" EntityType="Self.GatePassEntryMaster" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="InvoicePayments" EntityType="Self.InvoicePayments" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="IssuanceReturn" EntityType="Self.IssuanceReturn" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="ItemIssuance" EntityType="Self.ItemIssuance" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="ItemIssuanceMaster" EntityType="Self.ItemIssuanceMaster" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="Items" EntityType="Self.Items" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="ItemSubType" EntityType="Self.ItemSubType" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="ItemType" EntityType="Self.ItemType" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="JobTitle" EntityType="Self.JobTitle" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="Menu" EntityType="Self.Menu" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="MenuDetail" EntityType="Self.MenuDetail" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="MilkSaleConsumption" EntityType="Self.MilkSaleConsumption" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="Notification" EntityType="Self.Notification" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="PartialPurchaseOrderDetail" EntityType="Self.PartialPurchaseOrderDetail" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="PartialPurchaseOrderMaster" EntityType="Self.PartialPurchaseOrderMaster" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="PaymentLoan" EntityType="Self.PaymentLoan" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="PaymentLoanTransaction" EntityType="Self.PaymentLoanTransaction" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="PaymentsAmountByInvoice" EntityType="Self.PaymentsAmountByInvoice" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="Privileges" EntityType="Self.Privileges" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="Project" EntityType="Self.Project" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="PurchaseOrderDetail" EntityType="Self.PurchaseOrderDetail" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="PurchaseOrderMaster" EntityType="Self.PurchaseOrderMaster" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="RequestExpensePaymentDetail" EntityType="Self.RequestExpensePaymentDetail" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="RequestExpensePaymentMaster" EntityType="Self.RequestExpensePaymentMaster" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="RequirementItemOrderDetail" EntityType="Self.RequirementItemOrderDetail" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="RequirementItemOrderMaster" EntityType="Self.RequirementItemOrderMaster" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="Roles" EntityType="Self.Roles" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="Section" EntityType="Self.Section" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="ServicesType" EntityType="Self.ServicesType" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="StockLedger" EntityType="Self.StockLedger" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="Supplier" EntityType="Self.Supplier" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="Units" EntityType="Self.Units" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="Users" EntityType="Self.Users" Schema="dbo" store:Type="Tables" />
+    <EntitySet Name="ErrorLog" EntityType="Self.ErrorLog" store:Type="Tables" store:Schema="dbo">
+      <DefiningQuery>SELECT 
+    [ErrorLog].[ErrorLogId] AS [ErrorLogId], 
+    [ErrorLog].[ErrorTypeId] AS [ErrorTypeId], 
+    [ErrorLog].[UserId] AS [UserId], 
+    [ErrorLog].[Source] AS [Source], 
+    [ErrorLog].[Method] AS [Method], 
+    [ErrorLog].[Messages] AS [Messages], 
+    [ErrorLog].[ErrorDate] AS [ErrorDate]
+    FROM [dbo].[ErrorLog] AS [ErrorLog]</DefiningQuery>
+    </EntitySet>
+    <EntitySet Name="LookupType" EntityType="Self.LookupType" store:Type="Tables" store:Schema="dbo">
+      <DefiningQuery>SELECT 
+    [LookupType].[LookupTypeId] AS [LookupTypeId], 
+    [LookupType].[LookupValueId] AS [LookupValueId], 
+    [LookupType].[Type] AS [Type], 
+    [LookupType].[Values] AS [Values], 
+    [LookupType].[Text] AS [Text], 
+    [LookupType].[IsActive] AS [IsActive], 
+    [LookupType].[CreatedDate] AS [CreatedDate], 
+    [LookupType].[CreatedBy] AS [CreatedBy], 
+    [LookupType].[ModifiedBy] AS [ModifiedBy], 
+    [LookupType].[ModifiedDate] AS [ModifiedDate], 
+    [LookupType].[Fixed] AS [Fixed], 
+    [LookupType].[RefLookupType] AS [RefLookupType], 
+    [LookupType].[Format] AS [Format], 
+    [LookupType].[Symbol] AS [Symbol], 
+    [LookupType].[SymbolSide] AS [SymbolSide]
+    FROM [dbo].[LookupType] AS [LookupType]</DefiningQuery>
+    </EntitySet>
+    <EntitySet Name="PastSearch" EntityType="Self.PastSearch" store:Type="Tables" store:Schema="dbo">
+      <DefiningQuery>SELECT 
+    [PastSearch].[PastSearchID] AS [PastSearchID], 
+    [PastSearch].[Entity] AS [Entity], 
+    [PastSearch].[Keyword] AS [Keyword], 
+    [PastSearch].[SearchedBy] AS [SearchedBy], 
+    [PastSearch].[SearchedDate] AS [SearchedDate]
+    FROM [dbo].[PastSearch] AS [PastSearch]</DefiningQuery>
+    </EntitySet>
+    <AssociationSet Name="FK_Department_Division" Association="Self.FK_Department_Division">
+      <End Role="Division" EntitySet="Division" />
+      <End Role="Department" EntitySet="Department" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Department_Units" Association="Self.FK_Department_Units">
+      <End Role="Units" EntitySet="Units" />
+      <End Role="Department" EntitySet="Department" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Division_Units" Association="Self.FK_Division_Units">
+      <End Role="Units" EntitySet="Units" />
+      <End Role="Division" EntitySet="Division" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Employee_Department" Association="Self.FK_Employee_Department">
+      <End Role="Department" EntitySet="Department" />
+      <End Role="Employee" EntitySet="Employee" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Employee_Division" Association="Self.FK_Employee_Division">
+      <End Role="Division" EntitySet="Division" />
+      <End Role="Employee" EntitySet="Employee" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Employee_Units" Association="Self.FK_Employee_Units">
+      <End Role="Units" EntitySet="Units" />
+      <End Role="Employee" EntitySet="Employee" />
+    </AssociationSet>
+    <AssociationSet Name="FK_EmployeeJobs_Employee" Association="Self.FK_EmployeeJobs_Employee">
+      <End Role="Employee" EntitySet="Employee" />
+      <End Role="EmployeeJobs" EntitySet="EmployeeJobs" />
+    </AssociationSet>
+    <AssociationSet Name="FK_EmployeeJobs_JobTitle" Association="Self.FK_EmployeeJobs_JobTitle">
+      <End Role="JobTitle" EntitySet="JobTitle" />
+      <End Role="EmployeeJobs" EntitySet="EmployeeJobs" />
+    </AssociationSet>
+    <AssociationSet Name="FK_IssuanceReturn_Department" Association="Self.FK_IssuanceReturn_Department">
+      <End Role="Department" EntitySet="Department" />
+      <End Role="IssuanceReturn" EntitySet="IssuanceReturn" />
+    </AssociationSet>
+    <AssociationSet Name="FK_IssuanceReturn_Employee" Association="Self.FK_IssuanceReturn_Employee">
+      <End Role="Employee" EntitySet="Employee" />
+      <End Role="IssuanceReturn" EntitySet="IssuanceReturn" />
+    </AssociationSet>
+    <AssociationSet Name="FK_IssuanceReturn_Items" Association="Self.FK_IssuanceReturn_Items">
+      <End Role="Items" EntitySet="Items" />
+      <End Role="IssuanceReturn" EntitySet="IssuanceReturn" />
+    </AssociationSet>
+    <AssociationSet Name="FK_ItemIssuance_Employee" Association="Self.FK_ItemIssuance_Employee">
+      <End Role="Employee" EntitySet="Employee" />
+      <End Role="ItemIssuance" EntitySet="ItemIssuance" />
+    </AssociationSet>
+    <AssociationSet Name="FK_ItemIssuance_ItemIssuanceMaster" Association="Self.FK_ItemIssuance_ItemIssuanceMaster">
+      <End Role="ItemIssuanceMaster" EntitySet="ItemIssuanceMaster" />
+      <End Role="ItemIssuance" EntitySet="ItemIssuance" />
+    </AssociationSet>
+    <AssociationSet Name="FK_ItemIssuance_Items" Association="Self.FK_ItemIssuance_Items">
+      <End Role="Items" EntitySet="Items" />
+      <End Role="ItemIssuance" EntitySet="ItemIssuance" />
+    </AssociationSet>
+    <AssociationSet Name="FK_ItemIssuance_Users" Association="Self.FK_ItemIssuance_Users">
+      <End Role="Users" EntitySet="Users" />
+      <End Role="ItemIssuance" EntitySet="ItemIssuance" />
+    </AssociationSet>
+    <AssociationSet Name="FK_ItemIssuanceMaster_Department" Association="Self.FK_ItemIssuanceMaster_Department">
+      <End Role="Department" EntitySet="Department" />
+      <End Role="ItemIssuanceMaster" EntitySet="ItemIssuanceMaster" />
+    </AssociationSet>
+    <AssociationSet Name="FK_ItemSubType_ItemType" Association="Self.FK_ItemSubType_ItemType">
+      <End Role="ItemType" EntitySet="ItemType" />
+      <End Role="ItemSubType" EntitySet="ItemSubType" />
+    </AssociationSet>
+    <AssociationSet Name="FK_JobTitle_Department" Association="Self.FK_JobTitle_Department">
+      <End Role="Department" EntitySet="Department" />
+      <End Role="JobTitle" EntitySet="JobTitle" />
+    </AssociationSet>
+    <AssociationSet Name="FK_MenuDetail_Forms" Association="Self.FK_MenuDetail_Forms">
+      <End Role="Forms" EntitySet="Forms" />
+      <End Role="MenuDetail" EntitySet="MenuDetail" />
+    </AssociationSet>
+    <AssociationSet Name="FK_MenuDetail_Menu" Association="Self.FK_MenuDetail_Menu">
+      <End Role="Menu" EntitySet="Menu" />
+      <End Role="MenuDetail" EntitySet="MenuDetail" />
+    </AssociationSet>
+    <AssociationSet Name="FK_PartialPurchaseOrderDetail_PartialPurchaseOrderMaster" Association="Self.FK_PartialPurchaseOrderDetail_PartialPurchaseOrderMaster">
+      <End Role="PartialPurchaseOrderMaster" EntitySet="PartialPurchaseOrderMaster" />
+      <End Role="PartialPurchaseOrderDetail" EntitySet="PartialPurchaseOrderDetail" />
+    </AssociationSet>
+    <AssociationSet Name="FK_PartialPurchaseOrderMaster_Department" Association="Self.FK_PartialPurchaseOrderMaster_Department">
+      <End Role="Department" EntitySet="Department" />
+      <End Role="PartialPurchaseOrderMaster" EntitySet="PartialPurchaseOrderMaster" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Privileges_MenuDetail" Association="Self.FK_Privileges_MenuDetail">
+      <End Role="MenuDetail" EntitySet="MenuDetail" />
+      <End Role="Privileges" EntitySet="Privileges" />
+    </AssociationSet>
+    <AssociationSet Name="FK_PurchaseOrderDetail_PurchaseOrderMaster" Association="Self.FK_PurchaseOrderDetail_PurchaseOrderMaster">
+      <End Role="PurchaseOrderMaster" EntitySet="PurchaseOrderMaster" />
+      <End Role="PurchaseOrderDetail" EntitySet="PurchaseOrderDetail" />
+    </AssociationSet>
+    <AssociationSet Name="FK_PurchaseOrderMaster_Department" Association="Self.FK_PurchaseOrderMaster_Department">
+      <End Role="Department" EntitySet="Department" />
+      <End Role="PurchaseOrderMaster" EntitySet="PurchaseOrderMaster" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Section_Department" Association="Self.FK_Section_Department">
+      <End Role="Department" EntitySet="Department" />
+      <End Role="Section" EntitySet="Section" />
+    </AssociationSet>
+    <AssociationSet Name="FK_Users_Roles" Association="Self.FK_Users_Roles">
+      <End Role="Roles" EntitySet="Roles" />
+      <End Role="Users" EntitySet="Users" />
+    </AssociationSet>
+  </EntityContainer>
+</Schema>

@@ -1,0 +1,247 @@
+﻿
+
+@{
+    ViewBag.Title = RHome.GatePassEntryList;
+    //var LanguageValue = Request.Cookies["LangForMultiLanguageDemo"].Value;
+    var RtlClass = "";
+    if (Session["Lang"].ToString() == "ur-PK")
+    {
+        RtlClass = "k-rtl";
+    }
+}
+
+<div class="row page-title">
+    <div class="position-float-right col-md-11  col-lg-11 col-sm-10">        <h2 class="pageheading">@RHome.GatePassEntryList</h2></div>
+    <div class="position-float-right col-md-1  col-lg-1 col-sm-10 text-right">
+        @*<div class="position-float-right" style="text-align: center;margin-top: 18px;">
+            <label>@RHome.POGenerateOrderTitle</label>           
+        </div>*@
+        @*<div class="position-float-right col-md-3  col-lg-3 col-sm-3" style="text-align: center;margin-top: 18px;">        
+            @Html.DropDownList("UpdateOrderTypes", new SelectList(ViewBag.OrderTypes, "Value", "Text"), "---Select---", new { @id = "_ISGenOrderList", @class = "input__field input__field--yoshiko selectuser3 addselect notChanged kendo-dropdown-custom", autocomplete = "off", @onchange = "return Get_ISGenOrderList(this);" })
+        </div>*@
+        @*<div class="position-float-right calendersearchdiv startdate">@Html.TextBox("StartDate", "", new { @class = "input__field input__field--yoshiko notChanged datepicker", autocomplete = "off", @placeholder=RHome.DateStart })</div>
+        <div class="position-float-right calendersearchdiv">@Html.TextBox("EndDate", "", new { @class = "input__field input__field--yoshiko notChanged datepicker", autocomplete = "off", @placeholder = RHome.DateEnd })</div>*@
+        <div class="filterbutton">
+            @*<span class="closeicon webprductsiconenroll webprductsicon position-float-right" onclick="ItemReqDateFilter()" data-priv="true" title="Search"><img src="~/Images/search.svg"></span>*@
+            <a href="~/GatePassEntry/AddEdit"> <span class="addicon webprductsicon tickicon webprductsiconenroll" data-priv="true" title="@RHome.Add"><img src="~/Images/plus-symbol.svg"></span></a>
+        </div>
+    </div>
+    
+
+   
+
+    </div>
+
+<div class="row">
+    <div class="col-md-12 tableprntdiv data-tables">
+        <div class="@RtlClass">
+            <div id="DivItemRequirementList"></div>
+        </div>
+        <div id="NoResultonFilter" style="display:none"><h1>No Records Founds</h1></div>
+    </div>
+
+</div>
+
+<div id="CustomAlertReqOrderDelete" class="modal fade" role="dialog" data-backdrop="static" data-keyboard="false">
+    <div class="modal-dialog">
+        <div class="modal-content  ">
+            <div class="modal-body">
+                <button type="button" class="close" data-dismiss="modal">
+                    <span aria-hidden="true">&times;</span><span class="sr-only">Close</span>
+                </button>
+                <div class="row">
+                    <div class="col-md-12">
+                        <div class="popuptext" id="divAlertMessage">
+
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-sm-6 ">
+                        <div class="btn-margin">
+                            <button id="btnYes" type="button" data-dismiss="modal" class="modalok" onclick="">@RHome.Yes</button>
+                        </div>
+                    </div>
+                    <div class="col-sm-6 ">
+                        <div class="btn-margin">
+                            <button id="btnNo" type="button" data-dismiss="modal" class="exportbtn">@RHome.No</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</div>
+
+
+<div id="CustomAlertItemDelete" class="modal fade" role="dialog">
+    <div class="modal-dialog">
+        <div class="modal-content  ">
+            <div class="modal-body">
+                <button type="button" class="close with-close-btn" data-dismiss="modal">
+                    <span aria-hidden="true">&times;</span><span class="sr-only">Close</span>
+                </button>
+                <div class="row">
+                    <div class="col-md-12">
+                        <div class="typechecking position-float-left" style="margin: 2px;width: 140px;">
+                            <span class="checktype1 activecheck">@REPPortal.Content.Texts.RHome.No</span>
+                            <label class="switch" style="width: 45px;">                             
+                                    @Html.CheckBox("IsSellingPrice", true, new { @class = "notChanged" })                               
+                                <span class="slider round"></span>
+                            </label><span class="checktype1 inactivecheck" style="position: inherit;">@REPPortal.Content.Texts.RHome.Yes</span>
+                        </div>
+                        <div class="popuptext" id="divAlertMessage">
+
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-sm-12 ">
+                        <div class="btn-margin">
+                            <button id="btnYes" type="button" data-dismiss="modal" class="modalok" onclick="">@RHome.Print</button>
+                        </div>
+                    </div>                   
+                </div>
+
+            </div>
+        </div>
+    </div>
+</div>
+
+<div id="CustomItemAlert" class="modal fade" role="dialog">
+    <div class="modal-dialog">
+
+        <div class="modal-content">
+            <div class="modal-body">
+                <button type="button" class="close" data-dismiss="modal">
+                    <span aria-hidden="true">&times;</span><span class="sr-only">Close</span>
+                </button>
+                <div class="row">
+                    <div class="col-sm-12">
+                        <div id="divAlertMessage"></div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="btn-margin">
+                        <button id="btnOk" label="button" onclick="RedirectToList();" class="modalok ">Ok</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@* Update Quantity Modal *@
+<div id="UpdateQuantity" class="modal fade" role="dialog" data-backdrop="static" data-keyboard="false">
+    <div class="modal-dialog">
+
+        <div class="modal-content">
+            <div class="modal-body">
+                <button type="button" class="close with-close-btn" data-dismiss="modal">
+                    <span aria-hidden="true">&times;</span><span class="sr-only">Close</span>
+                </button>
+                <div class="row">
+                    <div class="col-sm-12" style="text-align: center; width: 430px;">
+                        <label class="position-float-right">@RHome.RequirementQuantity</label>
+                        <input type="hidden" id="ItemId" />
+                        <input type="text" id="UpateQuanity" class="form-controll" />
+                    </div>                    
+                </div>
+                <div class="row">                  
+                    <div class="col-sm-12" style="text-align: center; width: 405px; margin-top: 10px;">
+                        <label class="position-float-right">@RHome.PORate</label>
+                        <input type="text" id="UpateRate" class="form-controll" style="width: 188px;" />
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="btn-margin">
+                        <button id="btnOk" label="button" onclick="UpdateQuantity();" class="modalok ">@RHome.Update</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+
+@* User List Template PopUp *@
+
+<script type="text/x-kendo-template" id="ItemreqMasterTemplete">
+    <div class="@RtlClass">
+        <div class="IssuanceItemgrid inner-grid"></div>
+    </div>
+
+</script>
+<script type="text/x-kendo-template" id="RequirementItemListTemplate">
+    <tr class="pointer table" data-id="#:GatePassEntryDetailID #">
+        <td class="td-urdu-direction" align="center" valign="middle" data-ItemId="#:GatePassEntryDetailID #" title="#:ItemName#">#:ItemName#</td>
+        <td align="center" valign="middle" data-ItemId="#:GatePassEntryDetailID #" title="#:UnitMeasures#">#:UnitMeasures#</td>
+        <td align="center" valign="middle" data-ItemId="#:GatePassEntryDetailID #" title="#:Quantity#">#:RequestQuantity#</td>
+    <td align="center" valign="middle" data-ItemId="#:GatePassEntryDetailID #" title="#:ReceivedQuantity#">#:ReceivedQuantity#</td>
+        <td align="center" valign="middle" data-ItemId="#:GatePassEntryDetailID #" title="#:Rate#">#:Rate#</td>
+         <td align="center" valign="middle" data-ItemId="#:GatePassEntryDetailID #" title="#:DiscountRate#">#:DiscountRate#</td>
+        @*<td class="innergrid-action-btn">
+            <span class="messageicon newmsgicon" title="@RHome.Edit" data-ItemId="#:GatePassEntryDetailID #" onclick="UpdateItem(this)" ><img src="../../images/edit-icon.svg"></span>
+          </td>*@
+         <input class="GatePassEntryDetailID" type="hidden" value="#:GatePassEntryDetailID #" />
+
+    </tr>
+
+</script>
+
+<script>
+    var GatePassNo = '@RHome.GatePassNo'
+    var RequestPurchaseNo = '@RHome.RequestPurchaseNo';
+    var Dates = '@RHome.Date';
+    var PORequestBy = '@RHome.PORequestBy';
+    var TotalAmount = '@RHome.POTotal';
+    var RequirementQuantity = '@RHome.RequirementQuantity'
+
+    var NameBuyer = '@RHome.Name @RHome.Buyer';
+    var IssuedDate = '@RHome.IssuanceDate';
+    var ItemName = '@RHome.ItemTitle';
+    var Quantity = '@RHome.POQuantity';
+    var Issuedby = '@RHome.Issueby';
+    var PORequestNo = '@RHome.IssuanceNo';
+    var DeleteMsg = '@RHome.SalesPriceMsg';
+    var itemUnitMeasures = '@RHome.UnitMeasures';
+    var Action = '@RHome.Action';
+    var Select = '@RHome.Select';
+
+    var Status = '@RHome.Status';
+    var updateMsg = '@RHome.SupplierUpdateMsg';
+    var ConfirmDeleteMsg = '@RHome.ConfirmSupplierDelete';
+    var ConfirmStatusMsg = '@RHome.ConfirmItemStatus';
+    var AddMsg = '@RHome.SupplierAddMsg';
+    var Atleastone = '@RHome.OneItem';
+    var Action = '@RHome.Action';
+    var Select = '@RHome.Select';
+    var GatePassNo = '@RHome.GatePassNo';
+    var PrintTitle = '@RHome.Print';
+    var DeptTitle = '@RHome.DeptTitle';
+
+    var ItemTypeLable = "@RHome.ItemTypeLable";
+    var ItemSubTypeLable = '@RHome.ItemSubTypeLable';
+    var UnitMeasures = '@RHome.UnitMeasures';
+    var Vehicle = '@RHome.Vehicle';
+
+
+    var IssuanceCountNo = '@RHome.IssuanceCountNo';
+    var IssuanceReceiptNo = '@RHome.IssuanceReceiptNo';
+    var NoRecordFound = '@RHome.NoRecordFound';
+    var SupplierTitle = '@RHome.SupplierTitle';
+    var Store = '@RHome.Store'
+    var Pending = '@RHome.POPending';
+    var DiscountRate = '@RHome.IssuanceDiscount'
+    var Delete = '@RHome.Delete';
+    var ReqDeleteMsg = '@RHome.ItemDeleteMsg';
+    var Rate = '@RHome.PORate';
+    var DriverName = '@RHome.Driver (@RHome.Name)';
+    var PaymentPaidAmount = '@RHome.PaymentPaidAmount';
+    var ItemReceivedQuantity = '@RHome.ItemReceivedQuantity';
+
+
+
+</script>
+<script src="~/Scripts/GatePassEntry/GatePassEntryList.js"></script>

@@ -1,0 +1,138 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <title></title>
+    <meta charset="utf-8" />
+
+    <style>
+        @font-face {
+            font-family: 'Tagesschrift';
+            src: url('http://54.69.16.204:817/fonts/Jameel_Noori_Nastaleeq.ttf');
+        }
+
+        body {
+            font-family: 'Tagesschrift';
+        }
+
+        .export-table {
+            overflow: visible !important;
+        }
+
+        thead {
+            display: table-header-group;
+        }
+
+        tfoot {
+            display: none;
+        }
+
+        /*tr {
+            page-break-inside: avoid;
+        }*/
+
+        #itemRow td {
+            border: 1px solid #ccc;
+            padding: 5px 10px;
+        }
+
+        #itemRow {
+            border-collapse: collapse;
+        }
+
+        h4, h1 {
+            margin: 10px 0px;
+        }
+
+        h1 {
+            margin: 0 0 5px 0;
+        }
+    </style>
+    <style type="text/css" media="print">
+        .export-table {
+            overflow: visible !important;
+        }
+
+        h1 {
+            margin: 0 0 5px 0;
+        }
+
+        thead {
+            display: table-header-group;
+        }
+
+        tfoot {
+            display:none;
+        }
+
+        tr {
+            page-break-inside: avoid;
+        }
+    </style>
+</head>
+<body style="direction: rtl;font-family: 'Tagesschrift';">
+    <!--<table width="99%" border="0" cellspacing="0" cellpadding="0" style="margin-bottom: 5px; direction: rtl; border-bottom: 1px solid #ccc; padding-bottom: 5px;">
+        <tr>
+            <td rowspan="2" width="20%" valign="top"><img src="http://54.69.16.204:817/Images/logo.png" style="margin:30px 0px 0px 0px" /></td>
+            <td style="text-align: center;"><h1> جامعۃ العروۃ الوثقی</h1></td>
+            <td width="20%" style="text-align: left; direction:ltr"><strong style="border-bottom: 1px solid #ccc; padding-bottom: 5px;">تاریخ  :{OrderdateNow} <br /><br /><span class="page"></span> / <span class="topage"></span> : صفحہ نمبر</strong></td>
+        </tr>
+        <tr>
+            <td style="text-align: center;"><h1>{HeaderReportTypes}</h1></td>
+        </tr>
+    </table>
+    <table width="99%" border="0" cellspacing="0" cellpadding="0" height="0">
+        <tr>
+            <td height="0" valign="top">
+                <table width="99%" border="0" cellspacing="0" cellpadding="0" style="direction: rtl; margin-bottom: 5px; border-bottom: 1px solid #ccc; padding-bottom: 5px;">
+                    <tr>
+                        <td width="33%" align="right"><span style="font-size: 20px; text-align: center; direction: ltr"><strong> انوائس نمبر :</strong> {InvoiceNumbers} </span></td>
+                        <td width="33%" align="center"><span style="font-size: 20px; text-align: center; direction: ltr"><strong>انوائس کی تاریخ :</strong> {Orderdate} </span></td>
+                        <td width="33%" align="left"><span style="font-size: 20px; text-align: center; direction: ltr"> <strong> سپلائر :</strong> {Supplier} </span></td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+        <tr>
+            <td height="38" valign="top">
+                <table width="100%" border="0" cellspacing="0" cellpadding="0" style="direction: rtl;">
+                    <tr>
+                        <td width="100%" align="right"><span style="font-size: 20px; text-align: center; direction: ltr"> <strong> آرڈر کی مختصر تفصیل :  </strong> {ShortDescription} </span></td>
+                    </tr>
+                </table>
+            </td>
+        </tr>
+    </table>-->
+    <table width="100%" border="0" cellspacing="0" cellpadding="0" height="100">
+        <tr>
+            <td valign="top">
+                <div class="export-table">
+                    <table width="100%" border="0" cellspacing="0" cellpadding="0" id="itemRow">
+
+                        <tr style="background-color: #ededed;page-break-inside: avoid;">
+                            <td width="4%" style="text-align: center;"><h4> نمبر شمار</h4></td>
+                            <td width="11%" style="text-align: center;"><h4> آرڈر نمبر</h4></td>
+                            <td width="10%" style="text-align: center;"><h4> آرڈر کی تاریخ</h4></td>
+                            <td width="11%" style="text-align: center;"><h4>شعبہ</h4></td>
+                            <td width="10%" style="text-align: center;"><h4>سیکشن</h4></td>
+                            <td width="10%" style="text-align: center;"><h4>آرڈر کی کل رقم</h4></td>
+                            <td width="6%" style="text-align: center;"><h4>کرایہ</h4></td>
+                            <td width="7%" style="text-align: center;"><h4>مزدوری</h4></td>
+                            <td width="6%" style="text-align: center;"><h4>کمیشن</h4></td>
+                            <td width="6%" style="text-align: center;"><h4>متفرق </h4></td>
+                            <td width="7%" style="text-align: center;"><h4>ڈسکاؤنٹ </h4></td>
+                            <td width="7%" style="text-align: center;"><h4>پیشگی ادائیگی </h4></td>
+                            <td width="10%" style="text-align: center;"><h4>کل رقم</h4></td>
+
+                        </tr>
+
+                        <tbody>{td}</tbody>
+
+                    </table>
+
+                </div>
+            </td>
+        </tr>
+    </table>
+
+</body>
+</html>

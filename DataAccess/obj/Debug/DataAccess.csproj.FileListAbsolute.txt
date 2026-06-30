@@ -1,0 +1,17 @@
+D:\Projects\IMSS\Inventory\Inventory\DataAccess\bin\Debug\DataAccess.dll.config
+D:\Projects\IMSS\Inventory\Inventory\DataAccess\bin\Debug\DataAccess.dll
+D:\Projects\IMSS\Inventory\Inventory\DataAccess\bin\Debug\DataAccess.pdb
+D:\Projects\IMSS\Inventory\Inventory\DataAccess\bin\Debug\BusinessObject.dll
+D:\Projects\IMSS\Inventory\Inventory\DataAccess\bin\Debug\Entity.dll
+D:\Projects\IMSS\Inventory\Inventory\DataAccess\bin\Debug\EntityFramework.dll
+D:\Projects\IMSS\Inventory\Inventory\DataAccess\bin\Debug\EntityFramework.SqlServer.dll
+D:\Projects\IMSS\Inventory\Inventory\DataAccess\bin\Debug\BusinessObject.pdb
+D:\Projects\IMSS\Inventory\Inventory\DataAccess\bin\Debug\Entity.pdb
+D:\Projects\IMSS\Inventory\Inventory\DataAccess\bin\Debug\Entity.dll.config
+D:\Projects\IMSS\Inventory\Inventory\DataAccess\bin\Debug\EntityFramework.xml
+D:\Projects\IMSS\Inventory\Inventory\DataAccess\bin\Debug\EntityFramework.SqlServer.xml
+D:\Projects\IMSS\Inventory\Inventory\DataAccess\obj\Debug\DataAccess.csproj.AssemblyReference.cache
+D:\Projects\IMSS\Inventory\Inventory\DataAccess\obj\Debug\DataAccess.csproj.CoreCompileInputs.cache
+D:\Projects\IMSS\Inventory\Inventory\DataAccess\obj\Debug\DataAccess.csproj.CopyComplete
+D:\Projects\IMSS\Inventory\Inventory\DataAccess\obj\Debug\DataAccess.dll
+D:\Projects\IMSS\Inventory\Inventory\DataAccess\obj\Debug\DataAccess.pdb

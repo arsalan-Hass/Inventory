@@ -1,0 +1,2209 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Access" xml:space="preserve">
+    <value>رسائی</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>فعال</value>
+  </data>
+  <data name="Add" xml:space="preserve">
+    <value>شامل کریں</value>
+  </data>
+  <data name="AddItem" xml:space="preserve">
+    <value> آئٹم شامل کریں</value>
+  </data>
+  <data name="AddUser" xml:space="preserve">
+    <value>یوزر شامل کریں</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>کینسل</value>
+  </data>
+  <data name="ConfirmNewPassword" xml:space="preserve">
+    <value>کنفرم نیو پاس ورڈ</value>
+  </data>
+  <data name="ConfirmPassword" xml:space="preserve">
+    <value>پاس ورڈ کی تصدیق کریں</value>
+  </data>
+  <data name="Createdby" xml:space="preserve">
+    <value>تشکیل شدہ</value>
+  </data>
+  <data name="CreatedDate" xml:space="preserve">
+    <value>تشکیل کی تاریخ</value>
+  </data>
+  <data name="Dropyourimageintothespacebelow" xml:space="preserve">
+    <value>اپنی تصویر خالی جگہ میں ڈراپ کریں۔</value>
+  </data>
+  <data name="Edit" xml:space="preserve">
+    <value>ترمیم</value>
+  </data>
+  <data name="EditUser" xml:space="preserve">
+    <value>اپڈیٹ یوزر</value>
+  </data>
+  <data name="Email" xml:space="preserve">
+    <value>ای میل</value>
+  </data>
+  <data name="Emailaddress" xml:space="preserve">
+    <value>ای میل ایڈریس</value>
+  </data>
+  <data name="FirstName" xml:space="preserve">
+    <value>نام کا پہلا حصہ</value>
+  </data>
+  <data name="ForgetPassword" xml:space="preserve">
+    <value>فورگیٹ پاس ورڈ ؟</value>
+  </data>
+  <data name="FullName" xml:space="preserve">
+    <value>مکمل نام</value>
+  </data>
+  <data name="Generaterandompassword" xml:space="preserve">
+    <value>نۓ یوزر کا پاس ورڈ سسٹم سے بنالیں</value>
+  </data>
+  <data name="InActive" xml:space="preserve">
+    <value>غیر فعال</value>
+  </data>
+  <data name="IncorrectMsg" xml:space="preserve">
+    <value>آپکا انداراج درست نھیں براےّ مھربانی صحیح انداراج کریں۔</value>
+  </data>
+  <data name="ItemCode" xml:space="preserve">
+    <value>آئٹم کا کوڈ</value>
+  </data>
+  <data name="ItemEnglish" xml:space="preserve">
+    <value>آئٹم انگلش</value>
+  </data>
+  <data name="ItemName" xml:space="preserve">
+    <value>اشیاء کا نام </value>
+  </data>
+  <data name="ItemTitle" xml:space="preserve">
+    <value>اشیاء</value>
+  </data>
+  <data name="ItemUrdu" xml:space="preserve">
+    <value>آئٹم اردو</value>
+  </data>
+  <data name="LastLogin" xml:space="preserve">
+    <value>آخری لاگ ان</value>
+  </data>
+  <data name="LastName" xml:space="preserve">
+    <value>نام کا آخری حصہ</value>
+  </data>
+  <data name="Message" xml:space="preserve">
+    <value>کونٹیکٹ میسج</value>
+  </data>
+  <data name="Modifiedby" xml:space="preserve">
+    <value>کی طرف سے ترمیم</value>
+  </data>
+  <data name="ModifiedDate" xml:space="preserve">
+    <value>ترمیم شدہ ڈیٹ</value>
+  </data>
+  <data name="MyProfile" xml:space="preserve">
+    <value>میری پروفائل</value>
+  </data>
+  <data name="Newpassord" xml:space="preserve">
+    <value>نیو پاس ورڈ</value>
+  </data>
+  <data name="No" xml:space="preserve">
+    <value>جی نہیں</value>
+  </data>
+  <data name="Page" xml:space="preserve">
+    <value>تفصیل</value>
+  </data>
+  <data name="Password" xml:space="preserve">
+    <value>پاس ورڈ</value>
+  </data>
+  <data name="PersonalInformation" xml:space="preserve">
+    <value>ذاتی معلومات</value>
+  </data>
+  <data name="PhoneNumber" xml:space="preserve">
+    <value>فون نمبر</value>
+  </data>
+  <data name="Price" xml:space="preserve">
+    <value>ریٹ</value>
+  </data>
+  <data name="ProfilePhoto" xml:space="preserve">
+    <value>پروفائل تصویر</value>
+  </data>
+  <data name="Required" xml:space="preserve">
+    <value>لازمی</value>
+  </data>
+  <data name="Role" xml:space="preserve">
+    <value>رول</value>
+  </data>
+  <data name="Save" xml:space="preserve">
+    <value>محفوظ کریں</value>
+  </data>
+  <data name="Security" xml:space="preserve">
+    <value>سیکورٹی</value>
+  </data>
+  <data name="SelectRole" xml:space="preserve">
+    <value>سلیکٹ رول</value>
+  </data>
+  <data name="Signinbtn" xml:space="preserve">
+    <value>سائن ان</value>
+  </data>
+  <data name="Status" xml:space="preserve">
+    <value>موجودہ حالت</value>
+  </data>
+  <data name="Subtitle" xml:space="preserve">
+    <value>ASP.NET is a free web framework for building great Multi-Language MVC Web sites and Web applications using HTML, CSS and JavaScript.</value>
+  </data>
+  <data name="Support" xml:space="preserve">
+    <value>Support</value>
+  </data>
+  <data name="Title" xml:space="preserve">
+    <value>عنوان</value>
+  </data>
+  <data name="Update" xml:space="preserve">
+    <value>دوبارہ محفوظ کریں</value>
+  </data>
+  <data name="UpdateItem" xml:space="preserve">
+    <value>اپڈیٹ آ ئٹم</value>
+  </data>
+  <data name="User" xml:space="preserve">
+    <value>یوزر کی  فہرست</value>
+  </data>
+  <data name="UserName" xml:space="preserve">
+    <value>یوزر </value>
+  </data>
+  <data name="UserRole" xml:space="preserve">
+    <value>یوزر رول</value>
+  </data>
+  <data name="View" xml:space="preserve">
+    <value>دیکھنے کے لیے رسائ</value>
+  </data>
+  <data name="Yes" xml:space="preserve">
+    <value>جی ہاں</value>
+  </data>
+  <data name="ItemAddMsg" xml:space="preserve">
+    <value>آئٹم کامیابی سے شامل کر دیا گیا ہے</value>
+  </data>
+  <data name="ItemDeleteMsg" xml:space="preserve">
+    <value>کیا آپ واقعی یہ آئٹم حذف کرنا چاہتے ہیں؟</value>
+  </data>
+  <data name="ItemUpdateMsg" xml:space="preserve">
+    <value>اشیاء کو کامیابی سے اپ ڈیٹ کیا گیا ہے</value>
+  </data>
+  <data name="UnitMeasures" xml:space="preserve">
+    <value> پیمانہ</value>
+  </data>
+  <data name="Delete" xml:space="preserve">
+    <value>حذف</value>
+  </data>
+  <data name="ActiveInactive" xml:space="preserve">
+    <value>فعال / غیر فعال</value>
+  </data>
+  <data name="Address" xml:space="preserve">
+    <value>ایڈریس</value>
+  </data>
+  <data name="AddSupplier" xml:space="preserve">
+    <value>سپلائر شامل کریں</value>
+  </data>
+  <data name="CompanyName" xml:space="preserve">
+    <value>کمپنی نام</value>
+  </data>
+  <data name="ContactName" xml:space="preserve">
+    <value>کانٹیکٹ نام</value>
+  </data>
+  <data name="ContactNo1" xml:space="preserve">
+    <value>رابطہ نمبر 1</value>
+  </data>
+  <data name="ContactNo2" xml:space="preserve">
+    <value>رابطہ نمبر 2</value>
+  </data>
+  <data name="EditSupplier" xml:space="preserve">
+    <value>اپڈیٹ سپلائر</value>
+  </data>
+  <data name="SupplierAddMsg" xml:space="preserve">
+    <value>سپلائر کامیابی سے شامل کر دیا گیا ہے</value>
+  </data>
+  <data name="SupplierDeleteMsg" xml:space="preserve">
+    <value>سپلائر کامیابی سے خارج کر دیا گیا ہے</value>
+  </data>
+  <data name="SupplierTitle" xml:space="preserve">
+    <value>سپلائر</value>
+  </data>
+  <data name="SupplierUpdateMsg" xml:space="preserve">
+    <value>پیشگی ادائیگیاں کامیابی سے اپ ڈیٹ کیا گیا ہے</value>
+  </data>
+  <data name="ConfirmSupplierDelete" xml:space="preserve">
+    <value>کیا آپ واقعی منتخب سپلائرز کو حذف کرنا چاہتے ہیں؟</value>
+  </data>
+  <data name="ConfirmSupplierStatus" xml:space="preserve">
+    <value>کیا آپ واقعی منتخب سپلائرز کو اسٹیٹس کو تبدیل کرنا چاہتے ہیں؟</value>
+  </data>
+  <data name="oneSupplier" xml:space="preserve">
+    <value>براہ کرم کم از کم ایک سپلائر منتخب کریں</value>
+  </data>
+  <data name="SupplierList" xml:space="preserve">
+    <value>سپلائر کی فہرست</value>
+  </data>
+  <data name="Logout" xml:space="preserve">
+    <value>لاگ آوٹ</value>
+  </data>
+  <data name="MenuTitle" xml:space="preserve">
+    <value>مینو</value>
+  </data>
+  <data name="AddEditTitle" xml:space="preserve">
+    <value>ایڈ/ایڈیٹ</value>
+  </data>
+  <data name="AddUnit" xml:space="preserve">
+    <value>یونٹ شامل  کریں</value>
+  </data>
+  <data name="Description" xml:space="preserve">
+    <value>تفصیل</value>
+  </data>
+  <data name="UnitAddMsg" xml:space="preserve">
+    <value>یونٹ کامیابی سے شامل کردی گئی ہے</value>
+  </data>
+  <data name="UnitCode" xml:space="preserve">
+    <value>یونٹ کا  کوڈ</value>
+  </data>
+  <data name="UnitDeleteConfirm" xml:space="preserve">
+    <value>کیا آپ واقعی منتخب یونٹس کو  حذف کرنا چاہتے ہیں؟</value>
+  </data>
+  <data name="UnitDeleteMsg" xml:space="preserve">
+    <value>کیا آپ واقعی یہ یونٹ حذف کرنا چاہتے ہیں؟</value>
+  </data>
+  <data name="UnitList" xml:space="preserve">
+    <value>یونٹ فہرست</value>
+  </data>
+  <data name="UnitTitle" xml:space="preserve">
+    <value>یونٹ کا نام</value>
+  </data>
+  <data name="UnitUpdateMsg" xml:space="preserve">
+    <value>یونٹ کو کامیابی سے اپ ڈیٹ کیا گیا ہے</value>
+  </data>
+  <data name="UpdateUnit" xml:space="preserve">
+    <value>اپڈیٹ یونٹ</value>
+  </data>
+  <data name="OneUnit" xml:space="preserve">
+    <value>براہ کرم کم از کم ایک یونٹ منتخب کریں</value>
+  </data>
+  <data name="OneUser" xml:space="preserve">
+    <value>براہ مہربانی کم از کم ایک صارف کو منتخب کریں</value>
+  </data>
+  <data name="UserAddMsg" xml:space="preserve">
+    <value>صارف کو کامیابی سے شامل کیا گیا ہے</value>
+  </data>
+  <data name="UserDelete" xml:space="preserve">
+    <value>صارف کو کامیابی سے خارج کر دیا گیا ہے</value>
+  </data>
+  <data name="UserDeleteConfirm" xml:space="preserve">
+    <value>کیا آپ واقعی منتخب کردہ صارف کو حذف کرنا چاہتے ہیں</value>
+  </data>
+  <data name="UserUpdate" xml:space="preserve">
+    <value>صارف کو کامیابی سے اپ ڈیٹ کیا گیا ہے</value>
+  </data>
+  <data name="Locked" xml:space="preserve">
+    <value>لاک</value>
+  </data>
+  <data name="SendCredentials" xml:space="preserve">
+    <value>تصدیق نامہ بھیجیں</value>
+  </data>
+  <data name="AddDept" xml:space="preserve">
+    <value>محکمہ شامل کریں</value>
+  </data>
+  <data name="Back" xml:space="preserve">
+    <value>پیچھے</value>
+  </data>
+  <data name="Departmentcode" xml:space="preserve">
+    <value>محکمہ کا کوڈ</value>
+  </data>
+  <data name="DeptAddMsg" xml:space="preserve">
+    <value>محکمہ کامیابی سے شامل کر دیا گیا ہے</value>
+  </data>
+  <data name="DeptDeleteConfirm" xml:space="preserve">
+    <value>کیا آپ واقعی منتخب محکمہ کو  حذف کرنا چاہتے ہیں؟</value>
+  </data>
+  <data name="DeptDeleteMsg" xml:space="preserve">
+    <value>کیا آپ واقعی یہ محکمہ حذف کرنا چاہتے ہیں؟</value>
+  </data>
+  <data name="DeptList" xml:space="preserve">
+    <value>محکمہ کی فہرست</value>
+  </data>
+  <data name="DeptTitle" xml:space="preserve">
+    <value>محکمہ</value>
+  </data>
+  <data name="DeptUpdateMsg" xml:space="preserve">
+    <value>محکمہ کو کامیابی سے اپ ڈیٹ کیا گیا ہے</value>
+  </data>
+  <data name="EditProfile" xml:space="preserve">
+    <value>پروفائل ایڈیٹ</value>
+  </data>
+  <data name="ItemList" xml:space="preserve">
+    <value>اشیاء کی فہرست</value>
+  </data>
+  <data name="OneDept" xml:space="preserve">
+    <value>براہ کرم کم از کم ایک محکمہ منتخب کریں</value>
+  </data>
+  <data name="SendPassword" xml:space="preserve">
+    <value>پاس ورڈ بھیجیں</value>
+  </data>
+  <data name="UnitLable" xml:space="preserve">
+    <value>یونٹ</value>
+  </data>
+  <data name="UpdateDept" xml:space="preserve">
+    <value>اپڈیٹ محکمہ</value>
+  </data>
+  <data name="PassordConfirmMsg" xml:space="preserve">
+    <value>پاس ورڈ درسط نہیں</value>
+  </data>
+  <data name="UserChangeStatus" xml:space="preserve">
+    <value>کیا آپ واقعی منتخب کردہ صارف کی اسٹیٹس کو تبدیل کرنا چاہتے ہیں؟</value>
+  </data>
+  <data name="UserEmail" xml:space="preserve">
+    <value>ای میل کامیابی سے بھیجا گیا ہے</value>
+  </data>
+  <data name="UserEmailAlready" xml:space="preserve">
+    <value>اس ای میل کے ساتھ صارف پہلے ہی موجود ہے</value>
+  </data>
+  <data name="UserNameAlready" xml:space="preserve">
+    <value>صارف نام پہلے سے ہی موجود ہے. مختلف صارف نامہ کو آزمائیں</value>
+  </data>
+  <data name="Setting" xml:space="preserve">
+    <value>سیٹنگ</value>
+  </data>
+  <data name="Welcome" xml:space="preserve">
+    <value>خوش آمدید</value>
+  </data>
+  <data name="BrAddMsg" xml:space="preserve">
+    <value>ڈویژن کامیابی سے شامل کر دیا گیا ہے</value>
+  </data>
+  <data name="BranchTitle" xml:space="preserve">
+    <value>ڈویژن</value>
+  </data>
+  <data name="Brupdate" xml:space="preserve">
+    <value>اپڈیٹ ڈویژن</value>
+  </data>
+  <data name="BrUpdateMsg" xml:space="preserve">
+    <value>ڈویژن کو کامیابی سے اپ ڈیٹ کیا گیا ہے</value>
+  </data>
+  <data name="BrAdd" xml:space="preserve">
+    <value>ڈویژن شامل کریں</value>
+  </data>
+  <data name="BranchDelete" xml:space="preserve">
+    <value>ڈویژن کو کامیابی سے خارج کر دیا گیا ہے</value>
+  </data>
+  <data name="BrCode" xml:space="preserve">
+    <value>ڈویژن کا کوڈ</value>
+  </data>
+  <data name="BrDeleteConfirm" xml:space="preserve">
+    <value>کیا آپ واقعی منتخب کردہ ڈویژن سے خارج کرنا چاہتے ہیں</value>
+  </data>
+  <data name="BrList" xml:space="preserve">
+    <value>ڈویژن کی فہرست</value>
+  </data>
+  <data name="BrName" xml:space="preserve">
+    <value>ڈویژن کا نام</value>
+  </data>
+  <data name="OneBranch" xml:space="preserve">
+    <value>براہ مہربانی کم از کم ایک ڈویژن منتخب کریں</value>
+  </data>
+  <data name="ContactPerson" xml:space="preserve">
+    <value>کانٹیکٹ پرسن</value>
+  </data>
+  <data name="ItemUnitQuantity" xml:space="preserve">
+    <value>یونٹ مقدار</value>
+  </data>
+  <data name="OneSection" xml:space="preserve">
+    <value>براہ کرم کم از کم ایک سیکشن منتخب کریں</value>
+  </data>
+  <data name="SecAdd" xml:space="preserve">
+    <value>سیکشن شامل کریں</value>
+  </data>
+  <data name="SecAddMsg" xml:space="preserve">
+    <value>سیکشن کامیابی سے شامل کر دیا گیا ہے</value>
+  </data>
+  <data name="SecCode" xml:space="preserve">
+    <value>سیکشن کا کوڈ</value>
+  </data>
+  <data name="SecDelete" xml:space="preserve">
+    <value>سیکشن کو کامیابی سے خارج کر دیا گیا ہے</value>
+  </data>
+  <data name="SecDeleteConfirm" xml:space="preserve">
+    <value>کیا آپ واقعی منتخب کردہ سیکشن کو خارج کرنا چاہتے ہیں</value>
+  </data>
+  <data name="SecList" xml:space="preserve">
+    <value>سیکشن کی فہرست</value>
+  </data>
+  <data name="SecName" xml:space="preserve">
+    <value>سیکشن کا نام</value>
+  </data>
+  <data name="SectionTitle" xml:space="preserve">
+    <value>سیکشن</value>
+  </data>
+  <data name="Secupdate" xml:space="preserve">
+    <value>اپڈیٹ سیکشن</value>
+  </data>
+  <data name="SecUpdateMsg" xml:space="preserve">
+    <value>سیکشن کو کامیابی سے اپ ڈیٹ کیا گیا ہے</value>
+  </data>
+  <data name="SupplierCode" xml:space="preserve">
+    <value>سپلائر کا کوڈ</value>
+  </data>
+  <data name="EmpAdd" xml:space="preserve">
+    <value>ملازمین  شامل  کریں</value>
+  </data>
+  <data name="EmpAddMsg" xml:space="preserve">
+    <value>ملازم کامیابی سے شامل کر دیا گیا ہے</value>
+  </data>
+  <data name="EmpCode" xml:space="preserve">
+    <value>ملازم کا کوڈ</value>
+  </data>
+  <data name="EmpDelete" xml:space="preserve">
+    <value>ملازم  کو کامیابی سے خارج کر دیا گیا ہے</value>
+  </data>
+  <data name="EmpDeleteConfirm" xml:space="preserve">
+    <value>کیا آپ واقعی منتخب کردہ ملازم  خارج کرنا چاہتے ہیں</value>
+  </data>
+  <data name="EmpList" xml:space="preserve">
+    <value>ملازمین کی فہرست</value>
+  </data>
+  <data name="EmpLocation" xml:space="preserve">
+    <value>  لوکیشن</value>
+  </data>
+  <data name="EmpName" xml:space="preserve">
+    <value>ملازم کا نام</value>
+  </data>
+  <data name="EmpTitle" xml:space="preserve">
+    <value>امپلویۓ</value>
+  </data>
+  <data name="Empupdate" xml:space="preserve">
+    <value>اپڈیٹ ملازم</value>
+  </data>
+  <data name="EmpUpdateMsg" xml:space="preserve">
+    <value>ملازم کو کامیابی سے اپ ڈیٹ کیا گیا ہے</value>
+  </data>
+  <data name="Mobile" xml:space="preserve">
+    <value>موبائل</value>
+  </data>
+  <data name="Name" xml:space="preserve">
+    <value>نام</value>
+  </data>
+  <data name="NIC" xml:space="preserve">
+    <value>این آئي سی</value>
+  </data>
+  <data name="OneEmployee" xml:space="preserve">
+    <value>براہ مہربانی کم از کم ایک امپلویۓ کو منتخب کریں</value>
+  </data>
+  <data name="phone" xml:space="preserve">
+    <value>فون</value>
+  </data>
+  <data name="EmpNICMsg" xml:space="preserve">
+    <value>این آئی سی نمبر پہلے ہی موجود ہے براہ کرم درست این آئی سی کا استعمال کریں</value>
+  </data>
+  <data name="EmailFormatMsg" xml:space="preserve">
+    <value>ای میل فارمیٹ صحیح نہیں</value>
+  </data>
+  <data name="DocumentList" xml:space="preserve">
+    <value>دستاویزی فہرست</value>
+  </data>
+  <data name="DocumentUpload" xml:space="preserve">
+    <value>دستاویز اپ لوڈ کریں</value>
+  </data>
+  <data name="DocumentUploadMsg" xml:space="preserve">
+    <value>دستاویز کامیابی سے اپ لوڈ کردی گئی ہے</value>
+  </data>
+  <data name="Action" xml:space="preserve">
+    <value>ایکشن</value>
+  </data>
+  <data name="Select" xml:space="preserve">
+    <value>منتخب کریں</value>
+  </data>
+  <data name="DocConfirmMsg" xml:space="preserve">
+    <value>کیا آپ واقعی منتخب کردہ دستاویزکو  خارج کرنا چاہتے ہیں؟</value>
+  </data>
+  <data name="UploadedBy" xml:space="preserve">
+    <value>کی طرف سے اپ لوڈ</value>
+  </data>
+  <data name="UploadedDate" xml:space="preserve">
+    <value>اپ لوڈ کی تاریخ</value>
+  </data>
+  <data name="UserCredentialEmail" xml:space="preserve">
+    <value>تصدیق نامے کو کامیابی سے بھیج دیا گیا ہے</value>
+  </data>
+  <data name="ForgetDescription" xml:space="preserve">
+    <value>اگر آپ اپنا پاس ورڈ بھول گئے ہیں، تو براہ کرم ذیل میں اپنا ای میل پتہ درج کریں. اگر آپ کا ای میل پتہ ہمارے سسٹم کے ریکارڈ سے ملتا ہے، تو آپ کو ایک پاسورڈ ری سیٹ ای میل مل جائے گا.</value>
+  </data>
+  <data name="RecoverEmail" xml:space="preserve">
+    <value>اپنا پاس ورڈ دوبارہ حاصل کریں</value>
+  </data>
+  <data name="AlreadyMsg" xml:space="preserve">
+    <value>پہلے سے ہی استعمال میں ہے</value>
+  </data>
+  <data name="JobAdd" xml:space="preserve">
+    <value>مسئولیت  شامل کریں</value>
+  </data>
+  <data name="JobAddMsg" xml:space="preserve">
+    <value>ملازمت کا عنوان کامیابی سے شامل کیا گیا ہے</value>
+  </data>
+  <data name="JobCode" xml:space="preserve">
+    <value>مسئولیت کا کوڈ</value>
+  </data>
+  <data name="JobDelete" xml:space="preserve">
+    <value>ملازمت کا عنوان کامیابی سے خارج کر دیا گیا ہے</value>
+  </data>
+  <data name="JobDeleteConfirm" xml:space="preserve">
+    <value>کیا آپ واقعی منتخب کردہ ملازمت کا عنوان حذف کرنا چاہتے ہیں</value>
+  </data>
+  <data name="JobList" xml:space="preserve">
+    <value>مسئولیت کی فہرست</value>
+  </data>
+  <data name="JobName" xml:space="preserve">
+    <value>مسئولیت  کا عنوان</value>
+  </data>
+  <data name="JobTitle" xml:space="preserve">
+    <value>مسئولیت  کا عنوان</value>
+  </data>
+  <data name="Jobupdate" xml:space="preserve">
+    <value>ملازمت کا عنوان اپ ڈیٹ کریں</value>
+  </data>
+  <data name="JobUpdateMsg" xml:space="preserve">
+    <value>ملازمت کا عنوان کامیابی سے اپ ڈیٹ کیا گیا ہے</value>
+  </data>
+  <data name="UnsaveChangesMsg" xml:space="preserve">
+    <value>کیا آپ کو یقین ہے آپ اسے ملتوی کرنا چاہتے ہو؟ آپ کی تبدیلیوں کو محفوظ نہیں کیا جائے گا</value>
+  </data>
+  <data name="JobTitleLExistMsg" xml:space="preserve">
+    <value>ملازمت کا عنوان پہلے سے ہی اس شعبے میں تفویض کیا گیا ہے</value>
+  </data>
+  <data name="ConfirmItemStatus" xml:space="preserve">
+    <value>کیا آپ واقعی منتخب آئٹم  کو اسٹیٹس کو تبدیل کرنا چاہتے ہیں؟</value>
+  </data>
+  <data name="OneItem" xml:space="preserve">
+    <value>براہ کرم کم از کم ایک آئٹم  منتخب کریں</value>
+  </data>
+  <data name="ItemStatusMsg" xml:space="preserve">
+    <value>اشیاء کے اسٹیٹس کو کامیابی سے تبدیل کردیا گیا ہے</value>
+  </data>
+  <data name="SupplierStausMsg" xml:space="preserve">
+    <value>سپلائر کے اسٹیٹس کو کامیابی سے کردیا گیا ہے</value>
+  </data>
+  <data name="ProAdd" xml:space="preserve">
+    <value>پروجیکٹ شامل کریں</value>
+  </data>
+  <data name="ProAddMsg" xml:space="preserve">
+    <value>پروجیکٹ کامیابی سے شامل کردی گئی ہے</value>
+  </data>
+  <data name="ProCode" xml:space="preserve">
+    <value>پروجیکٹ کا کوڈ</value>
+  </data>
+  <data name="ProDelete" xml:space="preserve">
+    <value>پروجیکٹ کو کامیابی سے خارج کردیا گیا ہے</value>
+  </data>
+  <data name="ProDeleteConfirm" xml:space="preserve">
+    <value>کیا آپ واقعی منتخب منصوبے کو حذف کرنا چاہتے ہیں</value>
+  </data>
+  <data name="ProList" xml:space="preserve">
+    <value>پراجیکٹ کی فہرست</value>
+  </data>
+  <data name="ProName" xml:space="preserve">
+    <value>پراجیکٹ کا نام</value>
+  </data>
+  <data name="ProTentativeDate" xml:space="preserve">
+    <value>عارضی تاریخ</value>
+  </data>
+  <data name="ProTitle" xml:space="preserve">
+    <value>پروجیکٹ کا نام</value>
+  </data>
+  <data name="Proupdate" xml:space="preserve">
+    <value>پروجیکٹ اپ ڈیٹ کریں</value>
+  </data>
+  <data name="ProUpdateMsg" xml:space="preserve">
+    <value>پروجیکٹ کو کامیابی سے اپ ڈیٹ کیا گیا ہے</value>
+  </data>
+  <data name="StartDate" xml:space="preserve">
+    <value>شروع کرنے کی تاریخ</value>
+  </data>
+  <data name="AddItemType" xml:space="preserve">
+    <value>آئٹم کی قسم شامل کریں</value>
+  </data>
+  <data name="ConfirmItemTypeDelete" xml:space="preserve">
+    <value>کیا آپ واقعی منتخب آئٹم کی قسم کو حذف کرنا چاہتے ہیں؟</value>
+  </data>
+  <data name="ItemTypeAddMsg" xml:space="preserve">
+    <value>اشیاء کی قسم کامیابی سے شامل کردی گئی ہے</value>
+  </data>
+  <data name="ItemTypeCode" xml:space="preserve">
+    <value>اشیاء کی قسم کا کوڈ</value>
+  </data>
+  <data name="ItemTypeDeleteConfirm" xml:space="preserve">
+    <value>کیا آپ واقعی منتخب کردہ آئٹم اشیاءکی قسم حذف کرنا چاہتے ہیں</value>
+  </data>
+  <data name="ItemTypeDeleteMsg" xml:space="preserve">
+    <value>اشیاء کی قسم کو کامیابی سے خارج کردیا گیا ہے</value>
+  </data>
+  <data name="ItemTypeLable" xml:space="preserve">
+    <value>اشیاء کی قسم</value>
+  </data>
+  <data name="ItemTypeList" xml:space="preserve">
+    <value>اشیاء کی قسم کی فہرست</value>
+  </data>
+  <data name="ItemTypeMeasures" xml:space="preserve">
+    <value>اشیاء کی قسم کے اقدامات</value>
+  </data>
+  <data name="ItemTypeTitle" xml:space="preserve">
+    <value>اشیاء کی قسم کا نام</value>
+  </data>
+  <data name="ItemTypeUpdateMsg" xml:space="preserve">
+    <value>اشیاء کی قسم کامیابی سے اپ ڈیٹ کی گئی ہے</value>
+  </data>
+  <data name="UpdateItemType" xml:space="preserve">
+    <value>آئٹم کی قسم کو اپ ڈیٹ کریں</value>
+  </data>
+  <data name="AddItemSubTypes" xml:space="preserve">
+    <value>آئٹم ذیلی قسم شامل کریں</value>
+  </data>
+  <data name="ItemSubTypeAddMsg" xml:space="preserve">
+    <value>اشیاء ذیلی قسم کو کامیابی سے شامل کردی گئی ہے</value>
+  </data>
+  <data name="ItemSubTypeCode" xml:space="preserve">
+    <value>اشیاء ذیلی قسم کا کوڈ</value>
+  </data>
+  <data name="ItemSubTypeDeleteConfirm" xml:space="preserve">
+    <value>کیا آپ واقعی منتخب کردہ ذیلی قسم کو حذف کرنا چاہتے ہیں؟</value>
+  </data>
+  <data name="ItemSubTypeDeleteMsg" xml:space="preserve">
+    <value>اشیاء ذیلی قسم کو کامیابی سے خارج کر دیا گیا ہے</value>
+  </data>
+  <data name="ItemSubTypeLable" xml:space="preserve">
+    <value>اشیاء کی ذیلی قسم</value>
+  </data>
+  <data name="ItemSubTypeList" xml:space="preserve">
+    <value>اشیاء ذیلی قسم کی فہرست</value>
+  </data>
+  <data name="ItemSubTypeMeasures" xml:space="preserve">
+    <value>اشیاء ذیلی قسم کے اقدامات</value>
+  </data>
+  <data name="ItemSubTypeTitle" xml:space="preserve">
+    <value>اشیاء ذیلی قسم کا نام</value>
+  </data>
+  <data name="ItemSubTypeUpdateMsg" xml:space="preserve">
+    <value>اشیاء ذیلی قسم کو کامیابی سے اپ ڈیٹ کیا گیا ہے</value>
+  </data>
+  <data name="UpdateItemSubType" xml:space="preserve">
+    <value>آئٹم ذیلی قسم اپ ڈیٹ کریں</value>
+  </data>
+  <data name="EmailDulplicate" xml:space="preserve">
+    <value>پہلے سے ہی استعمال میں براہ کرم ایک اور ای میل کا استعمال کریں</value>
+  </data>
+  <data name="NicValidMsg" xml:space="preserve">
+    <value>این آئی سی درست نہیں ہے</value>
+  </data>
+  <data name="UserStatusUpdateMsg" xml:space="preserve">
+    <value>صارف کے اسٹیٹس کو کامیابی سے تبدیل  کردیا گیا ہے</value>
+  </data>
+  <data name="POAddTitle" xml:space="preserve">
+    <value>درخواست براۓ خریداری</value>
+  </data>
+  <data name="POApprove" xml:space="preserve">
+    <value>منظور کریں</value>
+  </data>
+  <data name="POApproveMsg" xml:space="preserve">
+    <value>آرڈر منظور کیا گیا ہے</value>
+  </data>
+  <data name="POItemName" xml:space="preserve">
+    <value>شے کا نام</value>
+  </data>
+  <data name="POItemTitle" xml:space="preserve">
+    <value>اشیاء</value>
+  </data>
+  <data name="POOrderDate" xml:space="preserve">
+    <value>آرڈر کی تاریخ</value>
+  </data>
+  <data name="POPendingListTitle" xml:space="preserve">
+    <value>منظور شدہ درخواستوں کو ضم کریں</value>
+  </data>
+  <data name="POQuantity" xml:space="preserve">
+    <value>درخواست شدہ مقدار</value>
+  </data>
+  <data name="POQuantityMSg" xml:space="preserve">
+    <value>آئٹم مقدار کو اپ ڈیٹ کر دیا گیا ہے</value>
+  </data>
+  <data name="PORate" xml:space="preserve">
+    <value> قیمت</value>
+  </data>
+  <data name="POReject" xml:space="preserve">
+    <value>رد کرو</value>
+  </data>
+  <data name="PORejectMsg" xml:space="preserve">
+    <value>درخواست رد کر دی گئی ہے</value>
+  </data>
+  <data name="PORequestBy" xml:space="preserve">
+    <value> درخواست دہندہ</value>
+  </data>
+  <data name="PORequestDate" xml:space="preserve">
+    <value>درخواست کی تاریخ</value>
+  </data>
+  <data name="PORequestNo" xml:space="preserve">
+    <value>درخواست نمبر</value>
+  </data>
+  <data name="PORequestOrder" xml:space="preserve">
+    <value>درخواست آرڈر</value>
+  </data>
+  <data name="POTotal" xml:space="preserve">
+    <value>کل رقم</value>
+  </data>
+  <data name="POAddOrder" xml:space="preserve">
+    <value>درخواست براۓ خریداری</value>
+  </data>
+  <data name="POAccptedMsg" xml:space="preserve">
+    <value>آئٹم منظور کیا گیا ہے</value>
+  </data>
+  <data name="POApprovedBy" xml:space="preserve">
+    <value>جس نے منظوری دی</value>
+  </data>
+  <data name="POApprovedList" xml:space="preserve">
+    <value>وصولی آرڈر </value>
+  </data>
+  <data name="POApproveQuantity" xml:space="preserve">
+    <value>منظور شدہ مقدار</value>
+  </data>
+  <data name="POItemReceivedMsg" xml:space="preserve">
+    <value>آئٹم وصول کیا گیا ہے</value>
+  </data>
+  <data name="POOrderConfirmMsg" xml:space="preserve">
+    <value>کیا آپ واقعی اس آرڈر وصول کرنا چاہتے ہیں؟</value>
+  </data>
+  <data name="POPendingMsg" xml:space="preserve">
+    <value>خریداری کی درخواست زیر التواء ہے</value>
+  </data>
+  <data name="POReceivedMsg" xml:space="preserve">
+    <value>آرڈر وصول کیا گیا ہے</value>
+  </data>
+  <data name="POReceiveQuantity" xml:space="preserve">
+    <value>حاصل مقدار</value>
+  </data>
+  <data name="PORecevied" xml:space="preserve">
+    <value>موصول ہوا</value>
+  </data>
+  <data name="PORequestedBy" xml:space="preserve">
+    <value>درخواست دہندہ</value>
+  </data>
+  <data name="POStatusConfirmMsg" xml:space="preserve">
+    <value>کیا آپ واقعی اسٹیٹس تبدیل کرنا چاہتے ہیں؟</value>
+  </data>
+  <data name="RoPending" xml:space="preserve">
+    <value>منتقلی</value>
+  </data>
+  <data name="POItemTotal" xml:space="preserve">
+    <value>آئٹم کل رقم</value>
+  </data>
+  <data name="POPaymentMsg" xml:space="preserve">
+    <value>ادائیگی کے لئے آرڈر منظور کیا گیا ہے</value>
+  </data>
+  <data name="POPaymentTitle" xml:space="preserve">
+    <value>ادائیگی کے لئے منظور</value>
+  </data>
+  <data name="POReceivedBy" xml:space="preserve">
+    <value>جس سے وصول ہوا</value>
+  </data>
+  <data name="POReceivedDate" xml:space="preserve">
+    <value>وصول کرنے کی تاریخ</value>
+  </data>
+  <data name="POAcceptedTitle" xml:space="preserve">
+    <value>قبول</value>
+  </data>
+  <data name="POPaymentConfirm" xml:space="preserve">
+    <value>کیا آپ واقعی ادائیگی کے لئے آرڈر منظور کرنا چاہتے ہیں؟</value>
+  </data>
+  <data name="POReveivedOrderList" xml:space="preserve">
+    <value>منظوری براۓ ادائیگی </value>
+  </data>
+  <data name="PONotApproveMsg" xml:space="preserve">
+    <value>برائے مہربانی منظوری کیلئے اس حکم کے خلاف اشیاء کو قبول کریں</value>
+  </data>
+  <data name="PONotReceived" xml:space="preserve">
+    <value>برائے مہربانی وصول کرنے کیلئے اس حکم کے خلاف اشیاء کو قبول کریں</value>
+  </data>
+  <data name="DocMsg" xml:space="preserve">
+    <value>دستاویز کامیابی سے اپ لوڈ کردی گئی ہے</value>
+  </data>
+  <data name="requied" xml:space="preserve">
+    <value>درکار</value>
+  </data>
+  <data name="IssuanceDate" xml:space="preserve">
+    <value>تاریخ</value>
+  </data>
+  <data name="IssuanceIssueTo" xml:space="preserve">
+    <value>وصول  کنندہ</value>
+  </data>
+  <data name="IssuanceItemList" xml:space="preserve">
+    <value>اشیاء کی گزشتہ فراہمی </value>
+  </data>
+  <data name="IssuanceItemTitle" xml:space="preserve">
+    <value>آئٹم شامل کریں</value>
+  </data>
+  <data name="IssuanceItemQuantityMsg1" xml:space="preserve">
+    <value>دستیاب اسٹاک ہے</value>
+  </data>
+  <data name="IssuanceItemQuantityMsg2" xml:space="preserve">
+    <value>  درخواست دستیاب اسٹاک سے زیادہ مقدار کی ہے</value>
+  </data>
+  <data name="IssuanceItemAddMsg" xml:space="preserve">
+    <value>جاری کردہ آئٹم شامل کردی گئی ہے</value>
+  </data>
+  <data name="IssuanceItemUpdateMsg" xml:space="preserve">
+    <value>جاری کردہ آئٹم کو اپ ڈیٹ کیا گیا ہے</value>
+  </data>
+  <data name="IssuanceUpdateTitle" xml:space="preserve">
+    <value>جاری کردہ آئٹم کو اپ ڈیٹ کریں</value>
+  </data>
+  <data name="Donebtn" xml:space="preserve">
+    <value>مکمل</value>
+  </data>
+  <data name="POOrderItemPendingMsg" xml:space="preserve">
+    <value>کیا آپ واقعی اس چیز کو انتظار کرنا چاہتے ہیں؟</value>
+  </data>
+  <data name="POOrderItemRejectMsg" xml:space="preserve">
+    <value>کیا آپ واقعی اس چیز کو رد کرنا چاہتے ہیں؟</value>
+  </data>
+  <data name="POOrderItemStatusMsg" xml:space="preserve">
+    <value>کیا آپ واقعی اس چیز کو قبول کرنا چاہتے ہیں؟</value>
+  </data>
+  <data name="POOrderRejectMsg" xml:space="preserve">
+    <value>کیا آپ واقعی آرڈر کو مسترد کرنا چاہتے ہیں؟</value>
+  </data>
+  <data name="POOrderStatusMsg" xml:space="preserve">
+    <value>کیا آپ واقعی خریداری کے لئے اس آرڈر کو منظور کرنا چاہتے ہیں؟</value>
+  </data>
+  <data name="POReceivedOrderItemMsg" xml:space="preserve">
+    <value>کیا آپ واقعی اس چیز کو حاصل کرنا چاہتے ہیں؟</value>
+  </data>
+  <data name="POReceivedOrderMsg" xml:space="preserve">
+    <value>کیا آپ واقعی آرڈر وصول کرنا چاہتے ہیں؟</value>
+  </data>
+  <data name="Print" xml:space="preserve">
+    <value>پرنٹ کریں</value>
+  </data>
+  <data name="POOrderItemAddMsg" xml:space="preserve">
+    <value>منظوری کے لئے قائل کیا گیا ہے</value>
+  </data>
+  <data name="ItemInStock" xml:space="preserve">
+    <value>اسٹاک میں اشیاء</value>
+  </data>
+  <data name="POApprovedDate" xml:space="preserve">
+    <value>منظور شدہ تاریخ</value>
+  </data>
+  <data name="POPaymentApprovedTitle" xml:space="preserve">
+    <value>زیر التواء ادائیگیاں </value>
+  </data>
+  <data name="IssuanceItemAddTitle" xml:space="preserve">
+    <value> اشیاء فراہم کریں</value>
+  </data>
+  <data name="Issueby" xml:space="preserve">
+    <value>منظور کنندہ</value>
+  </data>
+  <data name="IssueItemMsg" xml:space="preserve">
+    <value>جاری کردہ اشیاء کو کامیابی سے شامل کر دیا گیا ہے</value>
+  </data>
+  <data name="Quanity" xml:space="preserve">
+    <value>مقدار</value>
+  </data>
+  <data name="ItemLastUpdatePrice" xml:space="preserve">
+    <value>آخری اپ ڈیٹ یونٹ قیمت</value>
+  </data>
+  <data name="ConfirmPendingOrderMsg" xml:space="preserve">
+    <value>کیا آپ واقعی اس آرڈر کی منظوری کے لۓ آگے بڑھنا چاہتے ہیں؟</value>
+  </data>
+  <data name="PendingOrderApprovePurchaseMsg" xml:space="preserve">
+    <value>خریداری کی منظوری کے لئے آرڈر کو آگے بڑھا دیا گیا ہے.</value>
+  </data>
+  <data name="POItemUpdateMsg" xml:space="preserve">
+    <value>آئٹم کو اپ ڈیٹ کر دیا گیا ہے</value>
+  </data>
+  <data name="POPendingOrders" xml:space="preserve">
+    <value>ضم شدہ منظوری برائےخریداری</value>
+  </data>
+  <data name="DashboardIssuance" xml:space="preserve">
+    <value>گزشتہ دن کی فراہمی</value>
+  </data>
+  <data name="DashboardReceipt" xml:space="preserve">
+    <value>گزشتہ دن کی وصولیاں</value>
+  </data>
+  <data name="DashboardTopPending" xml:space="preserve">
+    <value>زیر التواء خریداریاں</value>
+  </data>
+  <data name="DashboardTotalCost" xml:space="preserve">
+    <value>انوینٹری کی کل لاگت</value>
+  </data>
+  <data name="DashboardTotalNoItems" xml:space="preserve">
+    <value>اشیاء کی کل تعداد</value>
+  </data>
+  <data name="DashboardTitle" xml:space="preserve">
+    <value>ڈیش بورڈ</value>
+  </data>
+  <data name="Detail" xml:space="preserve">
+    <value>تفصیل</value>
+  </data>
+  <data name="Login" xml:space="preserve">
+    <value>لاگ ان</value>
+  </data>
+  <data name="Summarize" xml:space="preserve">
+    <value>خلاصہ</value>
+  </data>
+  <data name="DateEnd" xml:space="preserve">
+    <value>تاریخ اختتام</value>
+  </data>
+  <data name="DateStart" xml:space="preserve">
+    <value>تاریخ شروع</value>
+  </data>
+  <data name="Orderby" xml:space="preserve">
+    <value>کی طرف سے آرڈر</value>
+  </data>
+  <data name="OrderStatus" xml:space="preserve">
+    <value>آرڈراسٹیٹس</value>
+  </data>
+  <data name="Reporttype" xml:space="preserve">
+    <value>رپورٹ کی قسم</value>
+  </data>
+  <data name="ReportEmployee" xml:space="preserve">
+    <value>ملازمین کی رپورٹ</value>
+  </data>
+  <data name="ReportIssuance" xml:space="preserve">
+    <value>اجراء رپورٹ</value>
+  </data>
+  <data name="ReportItems" xml:space="preserve">
+    <value>اسٹاک آؤٹ کی رپورٹ</value>
+  </data>
+  <data name="ReportOrders" xml:space="preserve">
+    <value>آرڈر کی رپورٹ</value>
+  </data>
+  <data name="ContactNumber" xml:space="preserve">
+    <value>رابطہ نمبر</value>
+  </data>
+  <data name="DateOfIssued" xml:space="preserve">
+    <value>تاریخ اجراء</value>
+  </data>
+  <data name="ItemQuanity" xml:space="preserve">
+    <value>اشیاء مقدار</value>
+  </data>
+  <data name="ItemRate" xml:space="preserve">
+    <value>اشیاء کی قیمت</value>
+  </data>
+  <data name="OrderNum" xml:space="preserve">
+    <value>آرڈر نمبر</value>
+  </data>
+  <data name="QuantityIssued" xml:space="preserve">
+    <value>جاری کردہ مقدار</value>
+  </data>
+  <data name="Stock" xml:space="preserve">
+    <value>اسٹاک</value>
+  </data>
+  <data name="TotalAmount" xml:space="preserve">
+    <value>وصولی کی کل رقم</value>
+  </data>
+  <data name="TotalCost" xml:space="preserve">
+    <value>کل لاگت</value>
+  </data>
+  <data name="TotalNoofItem" xml:space="preserve">
+    <value>اشیاء کی کل تعداد</value>
+  </data>
+  <data name="UnitPrice" xml:space="preserve">
+    <value>اکائی قیمت</value>
+  </data>
+  <data name="DepartName" xml:space="preserve">
+    <value>محکمہ کا نام</value>
+  </data>
+  <data name="ItemDetail" xml:space="preserve">
+    <value> آئٹم فراہمی کی تفصیل</value>
+  </data>
+  <data name="OrderDetail" xml:space="preserve">
+    <value>آرڈر کی تفصیل</value>
+  </data>
+  <data name="Export" xml:space="preserve">
+    <value>ایکسپورٹ</value>
+  </data>
+  <data name="POGenerate" xml:space="preserve">
+    <value>جینیریٹ</value>
+  </data>
+  <data name="POGenerateOrder" xml:space="preserve">
+    <value>آرڈر کامیابی سے  جینیریٹ کیا گیا ہے</value>
+  </data>
+  <data name="POGenerateOrderConfirm" xml:space="preserve">
+    <value>کیا آپ واقعی یہ آرڈر جینیریٹ کرنا چاہتے ہیں؟</value>
+  </data>
+  <data name="POGenerateOrderTitle" xml:space="preserve">
+    <value>خریداری کے لئے آرڈر بناۓ</value>
+  </data>
+  <data name="ProfileConfirm" xml:space="preserve">
+    <value>کیا آپ واقعی پروفائل تصویر حذف کرنا چاہتے ہیں؟</value>
+  </data>
+  <data name="ProfileDeleteMsg" xml:space="preserve">
+    <value>پروفائل تصویر کامیابی سے حذف کردی گئی ہے</value>
+  </data>
+  <data name="ProfileDltBtn" xml:space="preserve">
+    <value>ہاں حذف کریں</value>
+  </data>
+  <data name="TryAgainMsg" xml:space="preserve">
+    <value>براہ کرم کچھ دیر بعد کوشش کریں</value>
+  </data>
+  <data name="IssuanceReceived" xml:space="preserve">
+    <value>وصول  کنندہ</value>
+  </data>
+  <data name="ReportApproved" xml:space="preserve">
+    <value>منٖظور کنندہ</value>
+  </data>
+  <data name="ReportRequest" xml:space="preserve">
+    <value>درخواست دہندہ</value>
+  </data>
+  <data name="IssuanceNo" xml:space="preserve">
+    <value>رسید نمبر</value>
+  </data>
+  <data name="MergeConfirmMsg" xml:space="preserve">
+    <value>کیا آپ واقعی منتخب کردہ آرڈروں کو ضم / منظور کرنا چاہتے ہیں؟</value>
+  </data>
+  <data name="MergedApprovedTitle" xml:space="preserve">
+    <value>ضم / منظور</value>
+  </data>
+  <data name="MergeOrderMsg" xml:space="preserve">
+    <value>آرڈر کامیابی سے ضم کیا گیا ہے</value>
+  </data>
+  <data name="MergePlzMsg" xml:space="preserve">
+    <value>ضم کرنے کے لئے برائے مہربانی  2  آرڈر منتخب کریں</value>
+  </data>
+  <data name="PendingGenerateOrder" xml:space="preserve">
+    <value>زیرالتواء آرڈر براۓ خریداری</value>
+  </data>
+  <data name="PendingPaymentOrder" xml:space="preserve">
+    <value>زیرالتواء منظوری براۓ ادائیگی</value>
+  </data>
+  <data name="PendingPurchaseApproveOrder" xml:space="preserve">
+    <value>زیرالتواء منظوری براۓ خریداری</value>
+  </data>
+  <data name="POOrderNo" xml:space="preserve">
+    <value>درخواست نمبر</value>
+  </data>
+  <data name="ReceivedOrder" xml:space="preserve">
+    <value>وصولی آرڈر کی تفصیل</value>
+  </data>
+  <data name="OrderDetailTitle" xml:space="preserve">
+    <value>خریداری کی تفصیل</value>
+  </data>
+  <data name="ReceivedOrderDetailTitle" xml:space="preserve">
+    <value>وصولی کی تفصیل</value>
+  </data>
+  <data name="PORequestedQuantity" xml:space="preserve">
+    <value> درخواست شدہ مقدار </value>
+  </data>
+  <data name="PODeleteOrder" xml:space="preserve">
+    <value>کیا آپ واقعی آرڈر کو رد کرنا چاہتے ہیں؟</value>
+  </data>
+  <data name="PODeleteOrderMsg" xml:space="preserve">
+    <value>آرڈرکو کامیابی سے رد کردیا گیا ہے</value>
+  </data>
+  <data name="ItemReturnedMsg" xml:space="preserve">
+    <value>اشیاء ریٹرن کرلی گئ ہے</value>
+  </data>
+  <data name="ReturnItems" xml:space="preserve">
+    <value>اشیاء کی واپسی</value>
+  </data>
+  <data name="ReturnPerson" xml:space="preserve">
+    <value>ریٹرن پرسن</value>
+  </data>
+  <data name="POPendingApprovalTitle" xml:space="preserve">
+    <value>زیر التواء منظوری</value>
+  </data>
+  <data name="PONewRate" xml:space="preserve">
+    <value>نئی قیمت</value>
+  </data>
+  <data name="POQuantityReceived" xml:space="preserve">
+    <value>مقدار موصول</value>
+  </data>
+  <data name="POQuantiyOrder" xml:space="preserve">
+    <value> مقدار آرڈر</value>
+  </data>
+  <data name="POOldRate" xml:space="preserve">
+    <value>پرانی قیمت</value>
+  </data>
+  <data name="Explanation" xml:space="preserve">
+    <value>وضاحت</value>
+  </data>
+  <data name="ConfirmPaymentStatus" xml:space="preserve">
+    <value>کیا آپ واقعی اس آرڈر کی ادائیگی پر عملدرآمد کرنا چاہتے ہیں؟</value>
+  </data>
+  <data name="Orderpaymentprocess" xml:space="preserve">
+    <value>آرڈر کی ادائیگی پر عمل درآمد کردیا گیا ہے</value>
+  </data>
+  <data name="PaymentProcess" xml:space="preserve">
+    <value>عملدرآمد</value>
+  </data>
+  <data name="IssuanceRecordNumber" xml:space="preserve">
+    <value>ریکارڈ نمبر</value>
+  </data>
+  <data name="IssuanceReturn" xml:space="preserve">
+    <value>آرڈر نمبر</value>
+  </data>
+  <data name="ItemPacking" xml:space="preserve">
+    <value>پیکنگ</value>
+  </data>
+  <data name="IssuanceCountNo" xml:space="preserve">
+    <value>فراہمی نمبر</value>
+  </data>
+  <data name="IssuanceReceiptNo" xml:space="preserve">
+    <value>رسید نمبر</value>
+  </data>
+  <data name="ConfirmPendingOrderListMsg" xml:space="preserve">
+    <value>کیا آپ واقعی اس درخواست کو منظور کرنا چاہتے ہیں؟</value>
+  </data>
+  <data name="PendingOrderApproveListPurchaseMsg" xml:space="preserve">
+    <value>.درخواست منظور کر لی گئی ہے</value>
+  </data>
+  <data name="POReceiptNo" xml:space="preserve">
+    <value>رسید نمبر</value>
+  </data>
+  <data name="POReceivedItemTotal" xml:space="preserve">
+    <value>کل شے</value>
+  </data>
+  <data name="DeptResponseName" xml:space="preserve">
+    <value>مسؤل کا نام</value>
+  </data>
+  <data name="ItemSellingPrice" xml:space="preserve">
+    <value>قیمتٍ فروخت</value>
+  </data>
+  <data name="IssuanceReceivedItemReport" xml:space="preserve">
+    <value>وصولی و فراہمی اشیاء - شعبہ انبار</value>
+  </data>
+  <data name="Currency" xml:space="preserve">
+    <value>کرنسی</value>
+  </data>
+  <data name="Approval" xml:space="preserve">
+    <value>منظوری</value>
+  </data>
+  <data name="ItemIssuanceProcess" xml:space="preserve">
+    <value>فراہمی  کا طریقہ  کار</value>
+  </data>
+  <data name="ItemProvider" xml:space="preserve">
+    <value>فراہم کنندہ</value>
+  </data>
+  <data name="IssuanceReceivedItemMasg" xml:space="preserve">
+    <value>وصولی  و فراہمی  اشیاء کے  ریکارڈ موجود نہیں ہیں</value>
+  </data>
+  <data name="BothRbtn" xml:space="preserve">
+    <value>وصولی و فراہمی و واپسی رپورٹ</value>
+  </data>
+  <data name="IssuanceRbtn" xml:space="preserve">
+    <value>فراہمی رپورٹ</value>
+  </data>
+  <data name="ReceivedRbtn" xml:space="preserve">
+    <value>وصولی رپورٹ</value>
+  </data>
+  <data name="DepTitleMsgExist" xml:space="preserve">
+    <value>محکمہ کا نام پہلے سے  موجود ہے.</value>
+  </data>
+  <data name="ProTitleMsgExist" xml:space="preserve">
+    <value>پروجیکٹ کا نام پہلے سے موجود ہے.</value>
+  </data>
+  <data name="DataExport" xml:space="preserve">
+    <value>برآمد</value>
+  </data>
+  <data name="DataImport" xml:space="preserve">
+    <value>درآمد</value>
+  </data>
+  <data name="ItemPointPurchase" xml:space="preserve">
+    <value>نقطئہ خریداری</value>
+  </data>
+  <data name="IssuanceReturnrbtn" xml:space="preserve">
+    <value>فراہمی و واپسی</value>
+  </data>
+  <data name="Returnrbtn" xml:space="preserve">
+    <value>واپسی رپورٹ</value>
+  </data>
+  <data name="EmpGrant" xml:space="preserve">
+    <value>گرانٹ</value>
+  </data>
+  <data name="POAdvPayment" xml:space="preserve">
+    <value>پیشگی ادائیگی </value>
+  </data>
+  <data name="ItemLocationLine" xml:space="preserve">
+    <value>لائِن نمبر</value>
+  </data>
+  <data name="ItemLocationRack" xml:space="preserve">
+    <value>ریک نمبر</value>
+  </data>
+  <data name="ItemLocationRoom" xml:space="preserve">
+    <value>کمرہ نمبر</value>
+  </data>
+  <data name="ItemLocationStore" xml:space="preserve">
+    <value>سٹور میں رکھنے کی جگہ</value>
+  </data>
+  <data name="Borrowed" xml:space="preserve">
+    <value>ادھار</value>
+  </data>
+  <data name="AddServicesType" xml:space="preserve">
+    <value>سروس شامل کریں</value>
+  </data>
+  <data name="ServicesTypeAddMsg" xml:space="preserve">
+    <value>سروس کامیابی سے شامل کردی گئی ہے</value>
+  </data>
+  <data name="UpdateServicesType" xml:space="preserve">
+    <value>سروس کو اپ ڈیٹ کریں</value>
+  </data>
+  <data name="ServicesTypeList" xml:space="preserve">
+    <value>سروسز کی فہرست</value>
+  </data>
+  <data name="ServicesCode" xml:space="preserve">
+    <value>سروسز کا کوڈ</value>
+  </data>
+  <data name="ServicesTypeCode" xml:space="preserve">
+    <value>سروسز کی قسم کا کوڈ</value>
+  </data>
+  <data name="ServicesTypeDeleteConfirm" xml:space="preserve">
+    <value>کیا آپ واقعی منتخب کردہ سروسز کی قسم حذف کرنا چاہتے ہیں</value>
+  </data>
+  <data name="ServicesTypeTittle" xml:space="preserve">
+    <value>سروس  کا نام</value>
+  </data>
+  <data name="ServicesTypeUpdateMsg" xml:space="preserve">
+    <value>سروس کامیابی سے اپ ڈیٹ کیا گیا ہے</value>
+  </data>
+  <data name="ItemLocationStoreDetail" xml:space="preserve">
+    <value>سٹور میں رکھنے کی جگہ تفصیل میں</value>
+  </data>
+  <data name="SupplierGoods" xml:space="preserve">
+    <value>اشیاء</value>
+  </data>
+  <data name="SupplierServices" xml:space="preserve">
+    <value>سروسز</value>
+  </data>
+  <data name="TotalItemQty" xml:space="preserve">
+    <value>فراہمی اشیاء کی کل مقدار</value>
+  </data>
+  <data name="TotalPriceItemWise" xml:space="preserve">
+    <value>اشیاء کی کل رقم</value>
+  </data>
+  <data name="Remaining" xml:space="preserve">
+    <value>بقایا</value>
+  </data>
+  <data name="TotalRate" xml:space="preserve">
+    <value>کل قیمت</value>
+  </data>
+  <data name="ItemStockMsg" xml:space="preserve">
+    <value>یہ آئٹم اس وقت اسٹاک میں موجود نہیں ہے</value>
+  </data>
+  <data name="ServiceCharges" xml:space="preserve">
+    <value>سروس چارجز</value>
+  </data>
+  <data name="ItemMainStore" xml:space="preserve">
+    <value>مرکزی اسٹور</value>
+  </data>
+  <data name="ItemSubStore" xml:space="preserve">
+    <value>ذیلی اسٹور</value>
+  </data>
+  <data name="NoRecordFound" xml:space="preserve">
+    <value> ریکارڈ موجود نہیں ہے</value>
+  </data>
+  <data name="IssuanceStockDate" xml:space="preserve">
+    <value>فراہم کردہ اسٹاک کی تاریخ</value>
+  </data>
+  <data name="AddAsset" xml:space="preserve">
+    <value>اثاثہ شامل کریں</value>
+  </data>
+  <data name="AssetAddMsg" xml:space="preserve">
+    <value>اثاثہ کامیابی سے شامل کرلیا گیا ہے</value>
+  </data>
+  <data name="AssetUpdateMsg" xml:space="preserve">
+    <value>اثاثہ کامیابی سے اپ ڈیٹ کیا گیا ہے</value>
+  </data>
+  <data name="UpdateAsset" xml:space="preserve">
+    <value>اثاثہ کو اپ ڈیٹ کریں</value>
+  </data>
+  <data name="AssetAssignEmployee" xml:space="preserve">
+    <value>نگران</value>
+  </data>
+  <data name="AssetCode" xml:space="preserve">
+    <value>اثاثہ کا کوڈ</value>
+  </data>
+  <data name="AssetLocation" xml:space="preserve">
+    <value>مقام</value>
+  </data>
+  <data name="AssetName" xml:space="preserve">
+    <value>اثاثہ کانام</value>
+  </data>
+  <data name="AssetTypeList" xml:space="preserve">
+    <value>اثاثہ کی فہرست</value>
+  </data>
+  <data name="AssetDeleteConfirm" xml:space="preserve">
+    <value>کیا آپ واقعی منتخب کردہ اثاثہ کی قسم حذف کرنا چاہتے ہیں</value>
+  </data>
+  <data name="Repair" xml:space="preserve">
+    <value>مرمت</value>
+  </data>
+  <data name="InHouse" xml:space="preserve">
+    <value>InHouse</value>
+  </data>
+  <data name="Outside" xml:space="preserve">
+    <value>OutSide</value>
+  </data>
+  <data name="OrderProcess" xml:space="preserve">
+    <value>خریداری  کا طریقہ  کار</value>
+  </data>
+  <data name="POPaid" xml:space="preserve">
+    <value>ادائیگی</value>
+  </data>
+  <data name="POPending" xml:space="preserve">
+    <value>زیر التواء</value>
+  </data>
+  <data name="ReceiveItems" xml:space="preserve">
+    <value>اشیاء  وصول کریں</value>
+  </data>
+  <data name="PoItemReceiveDate" xml:space="preserve">
+    <value>تاریخ وصولی</value>
+  </data>
+  <data name="PoItemReceiveEmployee" xml:space="preserve">
+    <value>خریدار</value>
+  </data>
+  <data name="PoItemReceiveNumber" xml:space="preserve">
+    <value>وصولی نمبر
+</value>
+  </data>
+  <data name="PoItemReceiveQty" xml:space="preserve">
+    <value>وصول شدہ مقدار</value>
+  </data>
+  <data name="POPhysicalVerificationTitle" xml:space="preserve">
+    <value>جسمانی توثیق</value>
+  </data>
+  <data name="ItemsReceiptAdjustment" xml:space="preserve">
+    <value>وصولی ایڈجسٹ کریں</value>
+  </data>
+  <data name="AdjAddMsg" xml:space="preserve">
+    <value>ایڈ جسٹ  کو کامیابی سے اپ ڈیٹ کیا گیا ہے</value>
+  </data>
+  <data name="POObservation" xml:space="preserve">
+    <value>ملاحظات</value>
+  </data>
+  <data name="IssuanceIReceiptAddTitle" xml:space="preserve">
+    <value>وصولی کی مکمل فراہمی</value>
+  </data>
+  <data name="ItemProvidedQuantity" xml:space="preserve">
+    <value>فراہم شدہ مقدار</value>
+  </data>
+  <data name="ItemReceivedQuantity" xml:space="preserve">
+    <value>وصول شدہ مقدار</value>
+  </data>
+  <data name="IssuanceIReceiptAddMsg" xml:space="preserve">
+    <value>وصولی کی مکمل فراہمی کردی گئی ہے</value>
+  </data>
+  <data name="StockStatusReportHd" xml:space="preserve">
+    <value>اسٹاک اسٹیٹس رپورٹ</value>
+  </data>
+  <data name="IssuanceSerialNo" xml:space="preserve">
+    <value>سیریل نمبر</value>
+  </data>
+  <data name="IssuanceDiscount" xml:space="preserve">
+    <value>ڈسکاؤنٹ</value>
+  </data>
+  <data name="TotalItemQtyPO" xml:space="preserve">
+    <value>وصولی اشیاء کی کل مقدار</value>
+  </data>
+  <data name="HistoricReceiptsReportHd" xml:space="preserve">
+    <value>اشیاء کی گزشتہ خریداری</value>
+  </data>
+  <data name="HistoricReceiptsMsg" xml:space="preserve">
+    <value>اشیاء کی گزشتہ خریداری کے  ریکارڈ موجود نہیں ہیں</value>
+  </data>
+  <data name="IssuanceAmountReceived" xml:space="preserve">
+    <value>ادھار کی وصول شدہ رقم</value>
+  </data>
+  <data name="PaymentLoanAddTitle" xml:space="preserve">
+    <value>ادھار کی وصولی</value>
+  </data>
+  <data name="PaymentBalanceAmount" xml:space="preserve">
+    <value>بقایا رقم</value>
+  </data>
+  <data name="PaymentCountNo" xml:space="preserve">
+    <value>ادائیگی نمبر</value>
+  </data>
+  <data name="PaymentPaidAmount" xml:space="preserve">
+    <value>وصول شدہ رقم</value>
+  </data>
+  <data name="PaymentPayerName" xml:space="preserve">
+    <value>رقم ادا کرنے والے کا نام</value>
+  </data>
+  <data name="PaymentReceivedAmount" xml:space="preserve">
+    <value>نئی وصول شدہ رقم</value>
+  </data>
+  <data name="PaymentReceivedDate" xml:space="preserve">
+    <value>ادائیگی کی تاریخ</value>
+  </data>
+  <data name="PaymentTotalIssuance" xml:space="preserve">
+    <value>فراہمی کی کل رقم</value>
+  </data>
+  <data name="PaymentTotalReceived" xml:space="preserve">
+    <value>کل وصول شدہ رقم</value>
+  </data>
+  <data name="PaymentAddMsg" xml:space="preserve">
+    <value>ادھار کی وصولی کامیابی سے شامل کرلیا گیا ہے</value>
+  </data>
+  <data name="PaymentUpdateMsg" xml:space="preserve">
+    <value>ادھار کی وصولی کامیابی سے اپ ڈیٹ کیا گیا ہے</value>
+  </data>
+  <data name="IssuanceRate" xml:space="preserve">
+    <value>فراہمی کی قیمت</value>
+  </data>
+  <data name="IssuanceReturnAddTitle" xml:space="preserve">
+    <value>فراہمی کی مکمل واپسی</value>
+  </data>
+  <data name="IssuanceReturnDate" xml:space="preserve">
+    <value>تاریخ فراہمی</value>
+  </data>
+  <data name="IssuanceReturnQuantity" xml:space="preserve">
+    <value>واپس شدہ مقدار</value>
+  </data>
+  <data name="IssuanceReturnItemAddMsg" xml:space="preserve">
+    <value>فراہمی کی گئی اشیاء واپسی کردی گئی ہے</value>
+  </data>
+  <data name="RemainingAmount" xml:space="preserve">
+    <value>ادھار کی بقایا رقم</value>
+  </data>
+  <data name="IssunaceQtyLessGreater" xml:space="preserve">
+    <value>نئ وصول شدہ رقم بڑی ہے بقایا رقم سے</value>
+  </data>
+  <data name="MergeOrderErrorMsg" xml:space="preserve">
+    <value>یہ آرڈرضم نہیں ہوسکتا ہے اس کے سپلائر الگ ہے</value>
+  </data>
+  <data name="POLastOrderNum" xml:space="preserve">
+    <value>آخری آرڈر نمبر</value>
+  </data>
+  <data name="POQty" xml:space="preserve">
+    <value> مقدار</value>
+  </data>
+  <data name="POMaxQty" xml:space="preserve">
+    <value>زیادہ سے زیادہ مقدار</value>
+  </data>
+  <data name="POMinQty" xml:space="preserve">
+    <value> کم سے کم مقدار</value>
+  </data>
+  <data name="ReportIssuanceLoanStatus" xml:space="preserve">
+    <value>ادھار کی موجودہ صورت حال</value>
+  </data>
+  <data name="BothLoanIssunace" xml:space="preserve">
+    <value>دونوں-ادھار پر فراہمی</value>
+  </data>
+  <data name="CompletePaymentLoan" xml:space="preserve">
+    <value>ادھار کی مکمل ادائیگی</value>
+  </data>
+  <data name="OutstandingCredit" xml:space="preserve">
+    <value>بقایا ادھار</value>
+  </data>
+  <data name="GrandTotalReportEnd" xml:space="preserve">
+    <value>رپورٹ اختتام پر مجموعی طور پر کل رقم</value>
+  </data>
+  <data name="LoanIssuanceProcess" xml:space="preserve">
+    <value>ادھار  کا طریقہ  کار</value>
+  </data>
+  <data name="AddRequestItemOrder" xml:space="preserve">
+    <value>تقاضائے اشیاء فارم</value>
+  </data>
+  <data name="ItemRequirementDate" xml:space="preserve">
+    <value>تقاضا کی تاریخ</value>
+  </data>
+  <data name="ItemRequirementNo" xml:space="preserve">
+    <value>تقاضا نمبر</value>
+  </data>
+  <data name="ItemRequirementQuantity" xml:space="preserve">
+    <value>تقاضا شدہ مقدار</value>
+  </data>
+  <data name="ConfirmItemReqOrderMsg" xml:space="preserve">
+    <value>کیا آپ واقعی اس تقاضائے کی اشیاء آرڈر کرنا چاہتے ہیں؟</value>
+  </data>
+  <data name="LastItemReqOrderNum" xml:space="preserve">
+    <value>آخری تقاضا نمبر</value>
+  </data>
+  <data name="ResponseName" xml:space="preserve">
+    <value>مسؤل </value>
+  </data>
+  <data name="IssuanceIReqOrderAddTitle" xml:space="preserve">
+    <value>تقاضا کی مکمل فراہمی</value>
+  </data>
+  <data name="IssuanceItemReqAddMsg" xml:space="preserve">
+    <value>تقاضا کی مکمل فراہمی کردی گئی ہے</value>
+  </data>
+  <data name="RequirementQuantity" xml:space="preserve">
+    <value>تقاضاشدہ مقدار</value>
+  </data>
+  <data name="ItemFastMovingLbl" xml:space="preserve">
+    <value>زیادہ  چلنے  والی  اشیاء</value>
+  </data>
+  <data name="StockOutItemlbl" xml:space="preserve">
+    <value>اسٹاک آوٹ اشیاء</value>
+  </data>
+  <data name="ItemRequirementsList" xml:space="preserve">
+    <value>تقاضائے اشیاء کی فہرست</value>
+  </data>
+  <data name="AddExpenseHeadsType" xml:space="preserve">
+    <value>اخراجات کے مد شامل کریں</value>
+  </data>
+  <data name="ExpenseHeadCode" xml:space="preserve">
+    <value>مد کا کوڈ</value>
+  </data>
+  <data name="ExpenseHeadTittle" xml:space="preserve">
+    <value>مد کا نام</value>
+  </data>
+  <data name="ExpenseHeadType" xml:space="preserve">
+    <value>مد کی قسم</value>
+  </data>
+  <data name="ExpenseHeadUtilityNo" xml:space="preserve">
+    <value>ٹیلیفون /میٹر نمبر</value>
+  </data>
+  <data name="UpdateExpenseHeadsType" xml:space="preserve">
+    <value>اخراجات کے مد کو اپ ڈیٹ کریں</value>
+  </data>
+  <data name="ExpenseHeadsTypeList" xml:space="preserve">
+    <value>مد کی فہرست</value>
+  </data>
+  <data name="ExpenseHeadTypeDeleteConfirm" xml:space="preserve">
+    <value>کیا آپ واقعی منتخب کردہ مد کی قسم حذف کرنا چاہتے ہیں</value>
+  </data>
+  <data name="ExpenseHeadTypeAddMsg" xml:space="preserve">
+    <value>اخراجات کے مد کو کامیابی سے شامل کردی گئی ہے</value>
+  </data>
+  <data name="ExpenseHeadTypeUpdateMsg" xml:space="preserve">
+    <value>اخراجات کے مد کو کامیابی سے اپ ڈیٹ کیا گیا ہے</value>
+  </data>
+  <data name="ItemWiseComments" xml:space="preserve">
+    <value>آئٹم کی تفصیل</value>
+  </data>
+  <data name="Ordershortdescription" xml:space="preserve">
+    <value>آرڈر کی مختصر تفصیل</value>
+  </data>
+  <data name="AddPaymentExpense" xml:space="preserve">
+    <value>درخواست براۓ ادائیگی اخراجات</value>
+  </data>
+  <data name="DetailExpenseHeads" xml:space="preserve">
+    <value>مد کی تفصیل</value>
+  </data>
+  <data name="HeadingExpenseType" xml:space="preserve">
+    <value>اخراجات کے مد</value>
+  </data>
+  <data name="Amount" xml:space="preserve">
+    <value>رقم</value>
+  </data>
+  <data name="LastPaymentExpense" xml:space="preserve">
+    <value>آخری ادائیگی</value>
+  </data>
+  <data name="LastPaymentExpenseDate" xml:space="preserve">
+    <value>ادائیگی کی تاریخ</value>
+  </data>
+  <data name="ItemWiseDetail" xml:space="preserve">
+    <value>شے کی تفصیل</value>
+  </data>
+  <data name="ConfirmExpensePaymentMsg" xml:space="preserve">
+    <value>کیا آپ واقعی اس درخواست براۓ اخراجات کی ادائیگی کو آگے بڑھنا چاہتے ہیں؟</value>
+  </data>
+  <data name="MergingpaymentsTitle" xml:space="preserve">
+    <value>ادائیگیوں کو ضم کریں</value>
+  </data>
+  <data name="RQIssuanceProcess" xml:space="preserve">
+    <value>تقاضا کا طریقہ  کار</value>
+  </data>
+  <data name="Issued" xml:space="preserve">
+    <value>جاری کردیا</value>
+  </data>
+  <data name="ExpensesTitle" xml:space="preserve">
+    <value>اخراجات</value>
+  </data>
+  <data name="ExpensesPaymentType" xml:space="preserve">
+    <value>ادائیگی کی قسم</value>
+  </data>
+  <data name="POPaymentOrderStatusMsg" xml:space="preserve">
+    <value>کیا آپ واقعی اس آرڈر کو  منظوری براۓ ادائیگی کے لیے منظور کرنا چاہتے ہیں؟</value>
+  </data>
+  <data name="POPaymentReceivedMsg" xml:space="preserve">
+    <value>آرڈر کوادائیگی کے لیے منظور کر لیا گیا ہے</value>
+  </data>
+  <data name="PaymentForward" xml:space="preserve">
+    <value>ادائیگی کے لیے فارورڈ کریں</value>
+  </data>
+  <data name="PONewRateAmount" xml:space="preserve">
+    <value>نئی قیمت / رقم</value>
+  </data>
+  <data name="POOldRateAmount" xml:space="preserve">
+    <value>پرانی قیمت / رقم</value>
+  </data>
+  <data name="POCommission" xml:space="preserve">
+    <value>کمیشن</value>
+  </data>
+  <data name="POFare" xml:space="preserve">
+    <value>کرایہ</value>
+  </data>
+  <data name="POLabor" xml:space="preserve">
+    <value>مزدوری</value>
+  </data>
+  <data name="POMiscellaneous" xml:space="preserve">
+    <value>متفرق</value>
+  </data>
+  <data name="POOrderTotal" xml:space="preserve">
+    <value>آرڈر کی کل رقم</value>
+  </data>
+  <data name="ComprehensiveExpenseReport" xml:space="preserve">
+    <value>اخراجات کی جامع رپورٹ</value>
+  </data>
+  <data name="ApprovedRequests" xml:space="preserve">
+    <value>منظور شدہ درخواستیں</value>
+  </data>
+  <data name="RequestPurchaseExpenses" xml:space="preserve">
+    <value>درخواست براۓ خریداری/اخراجات</value>
+  </data>
+  <data name="ReqApprovedForFinanceTitle" xml:space="preserve">
+    <value>پیشگی ادائیگیاں- منظور شدہ درخواست برائے خریداری</value>
+  </data>
+  <data name="PORemarks" xml:space="preserve">
+    <value>تبصرہ</value>
+  </data>
+  <data name="CurrentPrice" xml:space="preserve">
+    <value>موجودہ قیمت</value>
+  </data>
+  <data name="CurrentStock" xml:space="preserve">
+    <value>موجودہ سٹاک</value>
+  </data>
+  <data name="PreviousItemIssuance" xml:space="preserve">
+    <value>شے کی گزشتہ فراہمی</value>
+  </data>
+  <data name="PreviousItemReceipt" xml:space="preserve">
+    <value>شے کی گزشتہ وصولی</value>
+  </data>
+  <data name="POExpression" xml:space="preserve">
+    <value>اظہار نظر</value>
+  </data>
+  <data name="POHoldNow" xml:space="preserve">
+    <value>ابھی ملتوی کردیں</value>
+  </data>
+  <data name="POReview" xml:space="preserve">
+    <value>نظر ثانی کریں</value>
+  </data>
+  <data name="POTalkInDetail" xml:space="preserve">
+    <value>مزید تفصیلات پیش کریں</value>
+  </data>
+  <data name="InventoryManagement" xml:space="preserve">
+    <value>انوینٹری مینجمنٹ</value>
+  </data>
+  <data name="SchoolManagement" xml:space="preserve">
+    <value>اسکول مینجمنٹ</value>
+  </data>
+  <data name="abc" xml:space="preserve">
+    <value>abc1</value>
+  </data>
+  <data name="ReportPaymentLoanTransaction" xml:space="preserve">
+    <value>قرض کی ادائیگی کے لین دین کی رپورٹ</value>
+  </data>
+  <data name="SupplierReports" xml:space="preserve">
+    <value>سپلائر کی رپورٹ</value>
+  </data>
+  <data name="JamiaLocation" xml:space="preserve">
+    <value>جائے مقام</value>
+  </data>
+  <data name="Consumable" xml:space="preserve">
+    <value>ختم ہونے والی اشیاء</value>
+  </data>
+  <data name="NonConsumable" xml:space="preserve">
+    <value>نہ ختم ہونے والی اشیاء</value>
+  </data>
+  <data name="ReturnDate" xml:space="preserve">
+    <value>تاریخ واپسی</value>
+  </data>
+  <data name="SystemCode" xml:space="preserve">
+    <value>سسٹم کوڈ</value>
+  </data>
+  <data name="POAllOrder" xml:space="preserve">
+    <value>تمام آرڈر</value>
+  </data>
+  <data name="PODeletedOrder" xml:space="preserve">
+    <value>حذف شدہ آرڈر</value>
+  </data>
+  <data name="PORejectedOrder" xml:space="preserve">
+    <value>مسترد آرڈر</value>
+  </data>
+  <data name="RequestPurchaseNo" xml:space="preserve">
+    <value>خریداری نمبر</value>
+  </data>
+  <data name="Store" xml:space="preserve">
+    <value>اسٹور</value>
+  </data>
+  <data name="AssetType" xml:space="preserve">
+    <value>اثاثہ کی قسم</value>
+  </data>
+  <data name="BadCondition" xml:space="preserve">
+    <value>خراب حالت</value>
+  </data>
+  <data name="CurrentState" xml:space="preserve">
+    <value>موجودہ حالت</value>
+  </data>
+  <data name="MachineType" xml:space="preserve">
+    <value>مشین کی قسم</value>
+  </data>
+  <data name="PurchaseDate" xml:space="preserve">
+    <value>خریداری کی تاریخ</value>
+  </data>
+  <data name="PurchasePrice" xml:space="preserve">
+    <value>قیمت خریداری</value>
+  </data>
+  <data name="RepairStatus" xml:space="preserve">
+    <value>مرمت کا اسٹیٹس</value>
+  </data>
+  <data name="WorkingCondition" xml:space="preserve">
+    <value>چالو حالت</value>
+  </data>
+  <data name="AmountAndUnitPriceUpdateMsg" xml:space="preserve">
+    <value>وصول شدہ مقداراوراکائی قیمت کواپ ڈیٹ کردی گئی ہیں</value>
+  </data>
+  <data name="Admin" xml:space="preserve">
+    <value>ایڈمن</value>
+  </data>
+  <data name="Book" xml:space="preserve">
+    <value>ام الکتاب</value>
+  </data>
+  <data name="Evening" xml:space="preserve">
+    <value>شام</value>
+  </data>
+  <data name="MilkCode" xml:space="preserve">
+    <value>دودھ کا کوڈ</value>
+  </data>
+  <data name="MilkSaleAddMsg" xml:space="preserve">
+    <value>دودھ کی فروخت / کھپت کامیابی کے ساتھ شامل کر دی گئی ہے</value>
+  </data>
+  <data name="MilksaleConsumptionTitle" xml:space="preserve">
+    <value>دودھ کی فروخت / کھپت شامل کریں</value>
+  </data>
+  <data name="MilkSaleList" xml:space="preserve">
+    <value>دودھ کی فروخت / کھپت کی فہرست</value>
+  </data>
+  <data name="MilkSaleupdate" xml:space="preserve">
+    <value>دودھ کی فروخت / کھپت کو اپ ڈیٹ کریں</value>
+  </data>
+  <data name="MilkSaleUpdateMsg" xml:space="preserve">
+    <value>دودھ کی فروخت / کھپت کو کامیابی کے ساتھ اپ ڈیٹ کر دیا گیا ہے</value>
+  </data>
+  <data name="Morning" xml:space="preserve">
+    <value>صبح</value>
+  </data>
+  <data name="Other" xml:space="preserve">
+    <value>دیگر</value>
+  </data>
+  <data name="Staff" xml:space="preserve">
+    <value>اسٹاف</value>
+  </data>
+  <data name="TeaYogurt" xml:space="preserve">
+    <value>دہی /چائے</value>
+  </data>
+  <data name="Time" xml:space="preserve">
+    <value>وقت</value>
+  </data>
+  <data name="Date" xml:space="preserve">
+    <value>تاریخ</value>
+  </data>
+  <data name="MilkSaleMonthlyReport" xml:space="preserve">
+    <value>دودھ کی فروخت / کھپت کی ماہانہ رپورٹ</value>
+  </data>
+  <data name="MilkSaleMonthlyStaffReport" xml:space="preserve">
+    <value>عملے کے لئے دودھ کی فروخت / کھپت کی ماہانہ رپورٹ</value>
+  </data>
+  <data name="InvoiceNo" xml:space="preserve">
+    <value>انوائس نمبر</value>
+  </data>
+  <data name="Speciality" xml:space="preserve">
+    <value>خصوصیات</value>
+  </data>
+  <data name="AfterGenerateOrder" xml:space="preserve">
+    <value>یہ تقاضائے اشیاء کے آرڈر بعد میں بنانا ہے</value>
+  </data>
+  <data name="IsGenerateOrder" xml:space="preserve">
+    <value>یہ تقاضائے اشیاء کے آرڈر ابھی بنانا ہے</value>
+  </data>
+  <data name="PreviousExpensesDetail" xml:space="preserve">
+    <value>گزشتہ اخراجات کی تفصیل</value>
+  </data>
+  <data name="AccountChartListTitle" xml:space="preserve">
+    <value>اکاؤنٹ چارٹ کی فہرست</value>
+  </data>
+  <data name="AccountChartTitle" xml:space="preserve">
+    <value>اکاؤنٹ کی تفصیل شامل کریں</value>
+  </data>
+  <data name="Group" xml:space="preserve">
+    <value>گروپ</value>
+  </data>
+  <data name="Level" xml:space="preserve">
+    <value>سطح</value>
+  </data>
+  <data name="Code" xml:space="preserve">
+    <value>کوڈ</value>
+  </data>
+  <data name="ChartOfAccountAddMsg" xml:space="preserve">
+    <value>اکاؤنٹ کا چارٹ کامیابی کے ساتھ شامل کر دیا گیا ہے۔</value>
+  </data>
+  <data name="ChartOfAccountUpdateMsg" xml:space="preserve">
+    <value>چارٹ آف اکاؤنٹ کو کامیابی سے اپ ڈیٹ کر دیا گیا ہے۔</value>
+  </data>
+  <data name="AccountChartUpdate" xml:space="preserve">
+    <value>اکاؤنٹ کی تفصیل اپ ڈیٹ کریں</value>
+  </data>
+  <data name="EventName" xml:space="preserve">
+    <value>تقریب کا نام</value>
+  </data>
+  <data name="AddEventTypes" xml:space="preserve">
+    <value>تقریب شامل کریں</value>
+  </data>
+  <data name="EventDate" xml:space="preserve">
+    <value>تقریب کی تاریخ</value>
+  </data>
+  <data name="EventsTypeAddMsg" xml:space="preserve">
+    <value>تقریب کامیابی سے شامل کردی گئی ہے</value>
+  </data>
+  <data name="EventsTypeUpdateMsg" xml:space="preserve">
+    <value>تقریب کامیابی سے اپ ڈیٹ کیا گیا ہے</value>
+  </data>
+  <data name="EventList" xml:space="preserve">
+    <value>تقریبات کی فہرست</value>
+  </data>
+  <data name="EventsTypeDeleteConfirm" xml:space="preserve">
+    <value>کیا آپ واقعی منتخب کردہ تقریب کی قسم حذف کرنا چاہتے ہیں</value>
+  </data>
+  <data name="SalesPriceMsg" xml:space="preserve">
+    <value>کیا آپ قیمتٍ فروخت رپورٹ میں دیکھنا چاہتے ہیں؟</value>
+  </data>
+  <data name="UsefulTimePeriod" xml:space="preserve">
+    <value>مفید مدّت استعمال (سال)</value>
+  </data>
+  <data name="AddTransferAsset" xml:space="preserve">
+    <value>اثاثہ جات کی منتقلی شامل کریں</value>
+  </data>
+  <data name="ApprovalAdmin" xml:space="preserve">
+    <value>منظوری ایڈمن</value>
+  </data>
+  <data name="ApprovalEditor" xml:space="preserve">
+    <value>منظوری مدیر حوزہ</value>
+  </data>
+  <data name="CurrentDepartment" xml:space="preserve">
+    <value>موجودہ شعبہ</value>
+  </data>
+  <data name="CurrentLocation" xml:space="preserve">
+    <value>موجودہ مقام</value>
+  </data>
+  <data name="Duration" xml:space="preserve">
+    <value>دورانیہ</value>
+  </data>
+  <data name="NatureOfTransfer" xml:space="preserve">
+    <value>منتقلی کی نوعیت</value>
+  </data>
+  <data name="NewDepartment" xml:space="preserve">
+    <value>نیا شعبہ</value>
+  </data>
+  <data name="Permanent" xml:space="preserve">
+    <value>مستقل</value>
+  </data>
+  <data name="Temporary" xml:space="preserve">
+    <value>عارضی</value>
+  </data>
+  <data name="TransferProcedure" xml:space="preserve">
+    <value>منتقلی کا طریقہ کار</value>
+  </data>
+  <data name="NewAssetlocation" xml:space="preserve">
+    <value>نیا مقام</value>
+  </data>
+  <data name="Reason" xml:space="preserve">
+    <value>وجہ</value>
+  </data>
+  <data name="AssetTransferList" xml:space="preserve">
+    <value>اثاثہ جات کی منتقلی کی فہرست</value>
+  </data>
+  <data name="AssetTransferAddMsg" xml:space="preserve">
+    <value>اثاثہ جات کو کامیابی سے منتقل کردی گئی ہیں</value>
+  </data>
+  <data name="AssetTransferUpdateMsg" xml:space="preserve">
+    <value>اثاثہ جات کی منتقلی کو کامیابی سے اپ ڈیٹ کردی گئی ہیں</value>
+  </data>
+  <data name="UpdateTransferAssets" xml:space="preserve">
+    <value>اثاثہ جات کی منتقلی کو اپ ڈیٹ کریں</value>
+  </data>
+  <data name="AddAssetType" xml:space="preserve">
+    <value>اثاثہ جات کی قسم شامل کریں</value>
+  </data>
+  <data name="AssetTypeCode" xml:space="preserve">
+    <value>اثاثہ جات کی قسم کا کوڈ</value>
+  </data>
+  <data name="AssetTypeDescription" xml:space="preserve">
+    <value>اثاثہ جات کی قسم کی تفصیل</value>
+  </data>
+  <data name="AssetTypeOfList" xml:space="preserve">
+    <value>اثاثہ جات کی قسم کی فہرست</value>
+  </data>
+  <data name="AddAssetTypes" xml:space="preserve">
+    <value>اثاثہ جات کی قسم کامیابی سے شامل کردی گئی ہیں</value>
+  </data>
+  <data name="UpdateAssetTypes" xml:space="preserve">
+    <value>اثاثہ جات کی قسم کامیابی سے اپ ڈیٹ کردی گئی ہیں</value>
+  </data>
+  <data name="UpdateAssetType" xml:space="preserve">
+    <value>اثاثہ جات کی قسم کو اپ ڈیٹ کریں</value>
+  </data>
+  <data name="AddAssetRepairDetailsTitle" xml:space="preserve">
+    <value>اثاثہ کی مرمت کی تفصیل شامل کریں</value>
+  </data>
+  <data name="DetailsRepairs" xml:space="preserve">
+    <value>مرمت کی تفصیل</value>
+  </data>
+  <data name="MoneySpent" xml:space="preserve">
+    <value>رقم خرچہ</value>
+  </data>
+  <data name="RecoveryDate" xml:space="preserve">
+    <value>جامعہ تاریخ وصولی</value>
+  </data>
+  <data name="AssetRepairList" xml:space="preserve">
+    <value>اثاثہ جات کی مرمت کی فہرست</value>
+  </data>
+  <data name="DepartureDate" xml:space="preserve">
+    <value>جامعہ تاریخ روانگی</value>
+  </data>
+  <data name="RepairDate" xml:space="preserve">
+    <value>مرمت کی تاریخ</value>
+  </data>
+  <data name="RepairNumber" xml:space="preserve">
+    <value>مرمت کا نمبر</value>
+  </data>
+  <data name="AssetRepairUpdatedMasg" xml:space="preserve">
+    <value>اثاثہ کی مرمت کی تفصیل کامیابی سے اپ ڈیٹ کیا گیا ہے</value>
+  </data>
+  <data name="AssetRepairDetailsConfirmMsg" xml:space="preserve">
+    <value>کیا آپ واقعی اثاثہ کی مرمت کی تفصیل کو شامل کرنا چاہتے ہیں؟</value>
+  </data>
+  <data name="JamiaReceivedBy" xml:space="preserve">
+    <value>جامعہ وصول کنندہ</value>
+  </data>
+  <data name="AddRequirementsAssetTitle" xml:space="preserve">
+    <value>تقاضائے اثاثہ فارم</value>
+  </data>
+  <data name="AssetRequirementsList" xml:space="preserve">
+    <value>تقاضائے اثاثہ کی فہرست</value>
+  </data>
+  <data name="ConfirmAssetReqOrderMsg" xml:space="preserve">
+    <value>کیا آپ واقعی اس تقاضائے کی اثاثہ کو آرڈر کرنا چاہتے ہیں؟</value>
+  </data>
+  <data name="AssetQuantityMsg" xml:space="preserve">
+    <value>اثاثہ کی مقدار کو اپ ڈیٹ کر دیا گیا ہے</value>
+  </data>
+  <data name="IssuanceQtyExceedsMsg" xml:space="preserve">
+    <value>فراہم شدہ مقدار تقاضا شدہ مقدار سے زیادہ ہیں</value>
+  </data>
+  <data name="Advise" xml:space="preserve">
+    <value>ہدایت</value>
+  </data>
+  <data name="AssetShortDescription" xml:space="preserve">
+    <value>اثاثہ کی مختصر تفصیل</value>
+  </data>
+  <data name="RequirementsDetail" xml:space="preserve">
+    <value>تقاضائے کی تفصیل</value>
+  </data>
+  <data name="NumberOfAssets" xml:space="preserve">
+    <value>اثاثہ کی تعداد</value>
+  </data>
+  <data name="AssetCodeSelectPrint" xml:space="preserve">
+    <value>کیا آپ واقعی منتخب کردہ اثاثہ کوڈ کو پرنٹ کرنا چاہتے ہیں؟</value>
+  </data>
+  <data name="FinanceDiscount" xml:space="preserve">
+    <value>فنانس ڈسکاؤنٹ</value>
+  </data>
+  <data name="ConstructionDepartment" xml:space="preserve">
+    <value>شعبہ تعمیرات</value>
+  </data>
+  <data name="AddGatePassTitile" xml:space="preserve">
+    <value>گیٹ پاس انٹری کا ریکارڈ شامل کریں</value>
+  </data>
+  <data name="GatePassNo" xml:space="preserve">
+    <value>گیٹ پاس نمبر</value>
+  </data>
+  <data name="Buyer" xml:space="preserve">
+    <value>خریدار</value>
+  </data>
+  <data name="Driver" xml:space="preserve">
+    <value>ڈرائیور</value>
+  </data>
+  <data name="Vehicle" xml:space="preserve">
+    <value>گاڑی</value>
+  </data>
+  <data name="VehicleEntryTime" xml:space="preserve">
+    <value>گاڑی کے داخلے کا وقت</value>
+  </data>
+  <data name="VehicleLeaveTime" xml:space="preserve">
+    <value>گاڑی کے جانے کا وقت</value>
+  </data>
+  <data name="VehicleNo" xml:space="preserve">
+    <value>گاڑی نمبر</value>
+  </data>
+  <data name="GatePassEntryList" xml:space="preserve">
+    <value>گیٹ پاس انٹری کی فہرست</value>
+  </data>
+  <data name="ConfirmGatePassOrderAddMsg" xml:space="preserve">
+    <value>کیا آپ واقعی گیٹ پاس کا ریکارڈ شامل کرنا چاہتے ہیں؟</value>
+  </data>
+  <data name="AccountNo" xml:space="preserve">
+    <value>اکاؤنٹ نمبر</value>
+  </data>
+  <data name="PaymentsAmount" xml:space="preserve">
+    <value>رقم کی ادائیگیاں</value>
+  </data>
+  <data name="AddPaymentsMsg" xml:space="preserve">
+    <value>رقم کی ادائیگی کامیابی سے شامل کر دی گئی ہے</value>
+  </data>
+  <data name="TotalAmountInvoice" xml:space="preserve">
+    <value>انوائس کی کل رقم</value>
+  </data>
+  <data name="TotalAmountPaid" xml:space="preserve">
+    <value>کل ادا شدہ رقم</value>
+  </data>
+  <data name="InvoiceAmountMsg" xml:space="preserve">
+    <value>رقم انوائس کی کل رقم سے زیادہ ہے</value>
+  </data>
+  <data name="Quality" xml:space="preserve">
+    <value>معیار</value>
+  </data>
+  <data name="AccountGroupCode" xml:space="preserve">
+    <value>اکاؤنٹ گروپ کوڈ</value>
+  </data>
+  <data name="AccountSubGroupCode" xml:space="preserve">
+    <value>اکاؤنٹ ذیلی گروپ کوڈ</value>
+  </data>
+  <data name="AccountTypeCode" xml:space="preserve">
+    <value>اکاؤنٹ قسم کوڈ</value>
+  </data>
+  <data name="IndividualAccountCode" xml:space="preserve">
+    <value>انفرادی اکاؤنٹ کوڈ</value>
+  </data>
+  <data name="Class" xml:space="preserve">
+    <value>کلاس</value>
+  </data>
+  <data name="GroupClass" xml:space="preserve">
+    <value>گروپ کلاس</value>
+  </data>
+  <data name="ItemGrade" xml:space="preserve">
+    <value>آئٹم گریڈ</value>
+  </data>
+  <data name="ItemSerialNo" xml:space="preserve">
+    <value>آئیٹم سیریل نمبر</value>
+  </data>
+  <data name="Category" xml:space="preserve">
+    <value>قسم</value>
+  </data>
+  <data name="ItemBarCode" xml:space="preserve">
+    <value>آئٹم بار کوڈ</value>
+  </data>
+  <data name="ConfirmEmployeerStatus" xml:space="preserve">
+    <value>کیا آپ واقعی منتخب ملازمین کا اسٹیٹس تبدیل کرنا چاہتے ہیں؟</value>
+  </data>
+  <data name="EmployeerStausMsg" xml:space="preserve">
+    <value>ملازمین کے اسٹیٹس کو کامیابی سے تبدیل کردیا گیا ہے</value>
+  </data>
+</root>

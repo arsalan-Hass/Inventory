@@ -1,0 +1,2211 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="Access" xml:space="preserve">
+    <value>Access</value>
+  </data>
+  <data name="Active" xml:space="preserve">
+    <value>Active</value>
+  </data>
+  <data name="Add" xml:space="preserve">
+    <value>Add</value>
+  </data>
+  <data name="AddItem" xml:space="preserve">
+    <value>Add Item</value>
+  </data>
+  <data name="AddUser" xml:space="preserve">
+    <value>Add User</value>
+  </data>
+  <data name="Cancel" xml:space="preserve">
+    <value>Cancel</value>
+  </data>
+  <data name="ConfirmNewPassword" xml:space="preserve">
+    <value>Confirm New Password</value>
+  </data>
+  <data name="ConfirmPassword" xml:space="preserve">
+    <value>Confirm Password</value>
+  </data>
+  <data name="Createdby" xml:space="preserve">
+    <value>Created by</value>
+  </data>
+  <data name="CreatedDate" xml:space="preserve">
+    <value>Created Date</value>
+  </data>
+  <data name="Dropyourimageintothespacebelow" xml:space="preserve">
+    <value>Drop your image into the space below.</value>
+  </data>
+  <data name="Edit" xml:space="preserve">
+    <value>Edit</value>
+  </data>
+  <data name="EditUser" xml:space="preserve">
+    <value>Update User</value>
+  </data>
+  <data name="Email" xml:space="preserve">
+    <value>Email</value>
+  </data>
+  <data name="Emailaddress" xml:space="preserve">
+    <value>Email Address</value>
+  </data>
+  <data name="FirstName" xml:space="preserve">
+    <value>First Name</value>
+  </data>
+  <data name="ForgetPassword" xml:space="preserve">
+    <value>Forgot password?</value>
+  </data>
+  <data name="FullName" xml:space="preserve">
+    <value>Full Name</value>
+  </data>
+  <data name="Generaterandompassword" xml:space="preserve">
+    <value>Generate random password?</value>
+  </data>
+  <data name="InActive" xml:space="preserve">
+    <value>Inactive</value>
+  </data>
+  <data name="IncorrectMsg" xml:space="preserve">
+    <value>The information you have entered is incorrect. Please try again.</value>
+  </data>
+  <data name="ItemAddMsg" xml:space="preserve">
+    <value>Item has been added successfully</value>
+  </data>
+  <data name="ItemCode" xml:space="preserve">
+    <value>Item Code</value>
+  </data>
+  <data name="ItemDeleteMsg" xml:space="preserve">
+    <value>Are you sure, You want to delete this item?</value>
+  </data>
+  <data name="ItemEnglish" xml:space="preserve">
+    <value>Item English</value>
+  </data>
+  <data name="ItemName" xml:space="preserve">
+    <value>Item Name</value>
+  </data>
+  <data name="ItemTitle" xml:space="preserve">
+    <value>Items</value>
+  </data>
+  <data name="ItemUpdateMsg" xml:space="preserve">
+    <value>Item has been updated successfully</value>
+  </data>
+  <data name="ItemUrdu" xml:space="preserve">
+    <value>Item Urdu</value>
+  </data>
+  <data name="LastLogin" xml:space="preserve">
+    <value>Last Login</value>
+  </data>
+  <data name="LastName" xml:space="preserve">
+    <value>Last Name</value>
+  </data>
+  <data name="Message" xml:space="preserve">
+    <value>Contact Message</value>
+  </data>
+  <data name="Modifiedby" xml:space="preserve">
+    <value>Modified by</value>
+  </data>
+  <data name="ModifiedDate" xml:space="preserve">
+    <value>Modified Date</value>
+  </data>
+  <data name="MyProfile" xml:space="preserve">
+    <value>My Profile</value>
+  </data>
+  <data name="Newpassord" xml:space="preserve">
+    <value>Newpassord</value>
+  </data>
+  <data name="No" xml:space="preserve">
+    <value>No</value>
+  </data>
+  <data name="Page" xml:space="preserve">
+    <value>Page</value>
+  </data>
+  <data name="Password" xml:space="preserve">
+    <value>Password</value>
+  </data>
+  <data name="PersonalInformation" xml:space="preserve">
+    <value>Personal Information</value>
+  </data>
+  <data name="PhoneNumber" xml:space="preserve">
+    <value>Phone Number</value>
+  </data>
+  <data name="Price" xml:space="preserve">
+    <value>Price</value>
+  </data>
+  <data name="ProfilePhoto" xml:space="preserve">
+    <value>Profile Photo</value>
+  </data>
+  <data name="Required" xml:space="preserve">
+    <value>Required</value>
+  </data>
+  <data name="Role" xml:space="preserve">
+    <value>Role</value>
+  </data>
+  <data name="Save" xml:space="preserve">
+    <value>Save</value>
+  </data>
+  <data name="Security" xml:space="preserve">
+    <value>Security</value>
+  </data>
+  <data name="SelectRole" xml:space="preserve">
+    <value>Select Role</value>
+  </data>
+  <data name="Signinbtn" xml:space="preserve">
+    <value>Sign in</value>
+  </data>
+  <data name="Status" xml:space="preserve">
+    <value>Status</value>
+  </data>
+  <data name="Subtitle" xml:space="preserve">
+    <value>ASP.NET is a free web framework for building great Multi-Language MVC Web sites and Web applications using HTML, CSS and JavaScript.</value>
+  </data>
+  <data name="Support" xml:space="preserve">
+    <value>Support</value>
+  </data>
+  <data name="Title" xml:space="preserve">
+    <value>Title</value>
+  </data>
+  <data name="Update" xml:space="preserve">
+    <value>Update</value>
+  </data>
+  <data name="UpdateItem" xml:space="preserve">
+    <value>Update Item</value>
+  </data>
+  <data name="User" xml:space="preserve">
+    <value>Users</value>
+  </data>
+  <data name="UserName" xml:space="preserve">
+    <value>User Name</value>
+  </data>
+  <data name="UserRole" xml:space="preserve">
+    <value>User Role</value>
+  </data>
+  <data name="View" xml:space="preserve">
+    <value>View</value>
+  </data>
+  <data name="Yes" xml:space="preserve">
+    <value>Yes</value>
+  </data>
+  <data name="UnitMeasures" xml:space="preserve">
+    <value>Unit Measures</value>
+  </data>
+  <data name="Delete" xml:space="preserve">
+    <value>Delete</value>
+  </data>
+  <data name="ActiveInactive" xml:space="preserve">
+    <value>Active/Inactive</value>
+  </data>
+  <data name="Address" xml:space="preserve">
+    <value>Address</value>
+  </data>
+  <data name="AddSupplier" xml:space="preserve">
+    <value>Add Supplier</value>
+  </data>
+  <data name="CompanyName" xml:space="preserve">
+    <value>Company Name</value>
+  </data>
+  <data name="ContactName" xml:space="preserve">
+    <value>Contact Name</value>
+  </data>
+  <data name="ContactNo1" xml:space="preserve">
+    <value>Contact Numer 1</value>
+  </data>
+  <data name="ContactNo2" xml:space="preserve">
+    <value>Contact Numer 2</value>
+  </data>
+  <data name="EditSupplier" xml:space="preserve">
+    <value>Update Supplier</value>
+  </data>
+  <data name="SupplierAddMsg" xml:space="preserve">
+    <value>Supplier has been added successfully</value>
+  </data>
+  <data name="SupplierDeleteMsg" xml:space="preserve">
+    <value>Supplier has been deleted successfully</value>
+  </data>
+  <data name="SupplierTitle" xml:space="preserve">
+    <value>Supplier</value>
+  </data>
+  <data name="SupplierUpdateMsg" xml:space="preserve">
+    <value>Prepayments successfully updated</value>
+  </data>
+  <data name="ConfirmSupplierDelete" xml:space="preserve">
+    <value>Are you sure, You want to delete the selected supplier(s)?</value>
+  </data>
+  <data name="ConfirmSupplierStatus" xml:space="preserve">
+    <value>Are you sure, You want to change status the selected supplier(s)?</value>
+  </data>
+  <data name="oneSupplier" xml:space="preserve">
+    <value>Please select atleast one supplier</value>
+  </data>
+  <data name="SupplierList" xml:space="preserve">
+    <value>Supplier List</value>
+  </data>
+  <data name="Logout" xml:space="preserve">
+    <value>Log out</value>
+  </data>
+  <data name="MenuTitle" xml:space="preserve">
+    <value>Menu</value>
+  </data>
+  <data name="AddEditTitle" xml:space="preserve">
+    <value>Add/Edit</value>
+  </data>
+  <data name="AddUnit" xml:space="preserve">
+    <value>Add Unit</value>
+  </data>
+  <data name="Description" xml:space="preserve">
+    <value>Description</value>
+  </data>
+  <data name="UnitAddMsg" xml:space="preserve">
+    <value>Unit has been added successfully</value>
+  </data>
+  <data name="UnitCode" xml:space="preserve">
+    <value>Unit Code</value>
+  </data>
+  <data name="UnitDeleteConfirm" xml:space="preserve">
+    <value>Are you sure, You want to delete the selected Unit?</value>
+  </data>
+  <data name="UnitDeleteMsg" xml:space="preserve">
+    <value>Unit has been deleted successfully</value>
+  </data>
+  <data name="UnitList" xml:space="preserve">
+    <value>Unit List</value>
+  </data>
+  <data name="UnitTitle" xml:space="preserve">
+    <value>Title</value>
+  </data>
+  <data name="UnitUpdateMsg" xml:space="preserve">
+    <value>Unit has been updated successfully</value>
+  </data>
+  <data name="UpdateUnit" xml:space="preserve">
+    <value>Update Unit</value>
+  </data>
+  <data name="OneUnit" xml:space="preserve">
+    <value>Please select atleast one Unit</value>
+  </data>
+  <data name="OneUser" xml:space="preserve">
+    <value>Please select atleast one User</value>
+  </data>
+  <data name="UserAddMsg" xml:space="preserve">
+    <value>User has been added successfully</value>
+  </data>
+  <data name="UserDelete" xml:space="preserve">
+    <value>User has been deleted successfully</value>
+  </data>
+  <data name="UserDeleteConfirm" xml:space="preserve">
+    <value>Are you sure you want to delete the selected User</value>
+  </data>
+  <data name="UserUpdate" xml:space="preserve">
+    <value>User has been updated successfully</value>
+  </data>
+  <data name="Locked" xml:space="preserve">
+    <value>Locked</value>
+  </data>
+  <data name="SendCredentials" xml:space="preserve">
+    <value>Send Credentials</value>
+  </data>
+  <data name="AddDept" xml:space="preserve">
+    <value>Add Department</value>
+  </data>
+  <data name="Back" xml:space="preserve">
+    <value>Back</value>
+  </data>
+  <data name="Departmentcode" xml:space="preserve">
+    <value>Department Code</value>
+  </data>
+  <data name="DeptAddMsg" xml:space="preserve">
+    <value>Department has been added successfully</value>
+  </data>
+  <data name="DeptDeleteConfirm" xml:space="preserve">
+    <value>Are you sure, You want to delete the selected Department</value>
+  </data>
+  <data name="DeptDeleteMsg" xml:space="preserve">
+    <value>Department has been deleted successfully</value>
+  </data>
+  <data name="DeptList" xml:space="preserve">
+    <value>Department List</value>
+  </data>
+  <data name="DeptTitle" xml:space="preserve">
+    <value>Department</value>
+  </data>
+  <data name="DeptUpdateMsg" xml:space="preserve">
+    <value>Department has been updated successfully</value>
+  </data>
+  <data name="EditProfile" xml:space="preserve">
+    <value>Edit Profile</value>
+  </data>
+  <data name="ItemList" xml:space="preserve">
+    <value>Item List</value>
+  </data>
+  <data name="OneDept" xml:space="preserve">
+    <value>Please select atleast one Department</value>
+  </data>
+  <data name="SendPassword" xml:space="preserve">
+    <value>Send Password</value>
+  </data>
+  <data name="UnitLable" xml:space="preserve">
+    <value>Unit</value>
+  </data>
+  <data name="UpdateDept" xml:space="preserve">
+    <value>Update Department</value>
+  </data>
+  <data name="PassordConfirmMsg" xml:space="preserve">
+    <value>Confirm password do not match</value>
+  </data>
+  <data name="UserChangeStatus" xml:space="preserve">
+    <value>Are you sure you want to change status the selected user(s)?</value>
+  </data>
+  <data name="UserEmail" xml:space="preserve">
+    <value>Email has been sent successfully</value>
+  </data>
+  <data name="UserEmailAlready" xml:space="preserve">
+    <value>User with this email already exists</value>
+  </data>
+  <data name="UserNameAlready" xml:space="preserve">
+    <value>Username already exists.Try different username</value>
+  </data>
+  <data name="Setting" xml:space="preserve">
+    <value>Setting</value>
+  </data>
+  <data name="Welcome" xml:space="preserve">
+    <value>Welcome</value>
+  </data>
+  <data name="BrAddMsg" xml:space="preserve">
+    <value>Division has been Added successfully</value>
+  </data>
+  <data name="BranchTitle" xml:space="preserve">
+    <value>Division</value>
+  </data>
+  <data name="Brupdate" xml:space="preserve">
+    <value>Update Division</value>
+  </data>
+  <data name="BrUpdateMsg" xml:space="preserve">
+    <value>Division has been updated successfully</value>
+  </data>
+  <data name="BrAdd" xml:space="preserve">
+    <value>Add Division</value>
+  </data>
+  <data name="BranchDelete" xml:space="preserve">
+    <value>Division has been Deleted successfully</value>
+  </data>
+  <data name="BrCode" xml:space="preserve">
+    <value>Division Code</value>
+  </data>
+  <data name="BrDeleteConfirm" xml:space="preserve">
+    <value>Are you sure, You want to delete the selected division</value>
+  </data>
+  <data name="BrList" xml:space="preserve">
+    <value>Division List</value>
+  </data>
+  <data name="BrName" xml:space="preserve">
+    <value>Division Name</value>
+  </data>
+  <data name="OneBranch" xml:space="preserve">
+    <value>Please select atleast one Branch</value>
+  </data>
+  <data name="OneSection" xml:space="preserve">
+    <value>Please select atleast one Section</value>
+  </data>
+  <data name="SecAdd" xml:space="preserve">
+    <value>Add Section</value>
+  </data>
+  <data name="SecAddMsg" xml:space="preserve">
+    <value>Section has been added successfully</value>
+  </data>
+  <data name="SecCode" xml:space="preserve">
+    <value>Section Code</value>
+  </data>
+  <data name="SecDelete" xml:space="preserve">
+    <value>Section has been deleted successfully</value>
+  </data>
+  <data name="SecDeleteConfirm" xml:space="preserve">
+    <value>Are you sure, You want to delete the selected Section</value>
+  </data>
+  <data name="SecList" xml:space="preserve">
+    <value>Section List</value>
+  </data>
+  <data name="SecName" xml:space="preserve">
+    <value>Section Name</value>
+  </data>
+  <data name="SectionTitle" xml:space="preserve">
+    <value>Section</value>
+  </data>
+  <data name="Secupdate" xml:space="preserve">
+    <value>Update Section</value>
+  </data>
+  <data name="SecUpdateMsg" xml:space="preserve">
+    <value>Section has been updated successfully</value>
+  </data>
+  <data name="ContactPerson" xml:space="preserve">
+    <value>Contact Person</value>
+  </data>
+  <data name="ItemUnitQuantity" xml:space="preserve">
+    <value>Unit Quantity</value>
+  </data>
+  <data name="SupplierCode" xml:space="preserve">
+    <value>Supplier Code</value>
+  </data>
+  <data name="EmpAdd" xml:space="preserve">
+    <value>Add Employee</value>
+  </data>
+  <data name="EmpAddMsg" xml:space="preserve">
+    <value>Employee has been added successfully</value>
+  </data>
+  <data name="EmpCode" xml:space="preserve">
+    <value>Employee Code</value>
+  </data>
+  <data name="EmpDelete" xml:space="preserve">
+    <value>Employee has been deleted successfully</value>
+  </data>
+  <data name="EmpDeleteConfirm" xml:space="preserve">
+    <value>Are you sure, you want to delete the selected Employee</value>
+  </data>
+  <data name="EmpList" xml:space="preserve">
+    <value>Employee List</value>
+  </data>
+  <data name="EmpLocation" xml:space="preserve">
+    <value>Location</value>
+  </data>
+  <data name="EmpName" xml:space="preserve">
+    <value>Employee Name</value>
+  </data>
+  <data name="EmpTitle" xml:space="preserve">
+    <value>Employee</value>
+  </data>
+  <data name="Empupdate" xml:space="preserve">
+    <value>Update Employee</value>
+  </data>
+  <data name="EmpUpdateMsg" xml:space="preserve">
+    <value>Employee has been updated successfully</value>
+  </data>
+  <data name="Mobile" xml:space="preserve">
+    <value>Mobile</value>
+  </data>
+  <data name="Name" xml:space="preserve">
+    <value>Name</value>
+  </data>
+  <data name="NIC" xml:space="preserve">
+    <value>NIC</value>
+  </data>
+  <data name="OneEmployee" xml:space="preserve">
+    <value>Please select atleast one Employee</value>
+  </data>
+  <data name="phone" xml:space="preserve">
+    <value>Phone</value>
+  </data>
+  <data name="EmailFormatMsg" xml:space="preserve">
+    <value>Invalid email format</value>
+  </data>
+  <data name="EmpNICMsg" xml:space="preserve">
+    <value>NIC number already exist please use valid NIC</value>
+  </data>
+  <data name="DocumentList" xml:space="preserve">
+    <value>Document List</value>
+  </data>
+  <data name="DocumentUpload" xml:space="preserve">
+    <value>Document Upload</value>
+  </data>
+  <data name="DocumentUploadMsg" xml:space="preserve">
+    <value>Document has been uploaded successfully</value>
+  </data>
+  <data name="Action" xml:space="preserve">
+    <value>Action</value>
+  </data>
+  <data name="Select" xml:space="preserve">
+    <value>Select</value>
+  </data>
+  <data name="DocConfirmMsg" xml:space="preserve">
+    <value>Are you sure, You want to delete the selected Document?</value>
+  </data>
+  <data name="UploadedBy" xml:space="preserve">
+    <value>Uploaded By</value>
+  </data>
+  <data name="UploadedDate" xml:space="preserve">
+    <value>Uploaded Date</value>
+  </data>
+  <data name="UserCredentialEmail" xml:space="preserve">
+    <value>Credentials has been sent successfully</value>
+  </data>
+  <data name="ForgetDescription" xml:space="preserve">
+    <value>If you have forgotten your password, please enter your email address below. If your email address matches our system records, you will receive a password reset email.</value>
+  </data>
+  <data name="RecoverEmail" xml:space="preserve">
+    <value>Recover Your Password</value>
+  </data>
+  <data name="AlreadyMsg" xml:space="preserve">
+    <value>Already in use</value>
+  </data>
+  <data name="JobAdd" xml:space="preserve">
+    <value>Add Job Title</value>
+  </data>
+  <data name="JobAddMsg" xml:space="preserve">
+    <value>Job Title has been added successfully</value>
+  </data>
+  <data name="JobCode" xml:space="preserve">
+    <value>Job Title Code</value>
+  </data>
+  <data name="JobDelete" xml:space="preserve">
+    <value>Job Title has been deleted successfully</value>
+  </data>
+  <data name="JobDeleteConfirm" xml:space="preserve">
+    <value>Are you sure, You want to delete the selected Job Title</value>
+  </data>
+  <data name="JobList" xml:space="preserve">
+    <value>Job TitleList</value>
+  </data>
+  <data name="JobName" xml:space="preserve">
+    <value>Job Title </value>
+  </data>
+  <data name="JobTitle" xml:space="preserve">
+    <value>Job Title</value>
+  </data>
+  <data name="Jobupdate" xml:space="preserve">
+    <value>Update Job Title</value>
+  </data>
+  <data name="JobUpdateMsg" xml:space="preserve">
+    <value>Job Title has been updated successfully</value>
+  </data>
+  <data name="UnsaveChangesMsg" xml:space="preserve">
+    <value>Are you sure, You want to cancel? Your changes will not be saved</value>
+  </data>
+  <data name="JobTitleLExistMsg" xml:space="preserve">
+    <value> Job title already assigned to this department</value>
+  </data>
+  <data name="ConfirmItemStatus" xml:space="preserve">
+    <value>Are you sure, You want to change status the selected Item(s)?</value>
+  </data>
+  <data name="OneItem" xml:space="preserve">
+    <value>Please select atleast one Item</value>
+  </data>
+  <data name="ItemStatusMsg" xml:space="preserve">
+    <value>Items status has been changed successfully.</value>
+  </data>
+  <data name="SupplierStausMsg" xml:space="preserve">
+    <value>Supplier status has been changed successfully.</value>
+  </data>
+  <data name="ProAdd" xml:space="preserve">
+    <value>Add Project</value>
+  </data>
+  <data name="ProAddMsg" xml:space="preserve">
+    <value>Project has been added successfully</value>
+  </data>
+  <data name="ProCode" xml:space="preserve">
+    <value>Project Code</value>
+  </data>
+  <data name="ProDelete" xml:space="preserve">
+    <value>Project has been deleted successfully</value>
+  </data>
+  <data name="ProDeleteConfirm" xml:space="preserve">
+    <value>Are you sure, You want to delete the selected Project</value>
+  </data>
+  <data name="ProList" xml:space="preserve">
+    <value>Project List</value>
+  </data>
+  <data name="ProName" xml:space="preserve">
+    <value>Project Name</value>
+  </data>
+  <data name="ProTentativeDate" xml:space="preserve">
+    <value>Tentative Date</value>
+  </data>
+  <data name="ProTitle" xml:space="preserve">
+    <value>Project</value>
+  </data>
+  <data name="Proupdate" xml:space="preserve">
+    <value>Update Project</value>
+  </data>
+  <data name="ProUpdateMsg" xml:space="preserve">
+    <value>Project has been updated successfully</value>
+  </data>
+  <data name="StartDate" xml:space="preserve">
+    <value>Start Date</value>
+  </data>
+  <data name="AddItemType" xml:space="preserve">
+    <value>Add Item Type</value>
+  </data>
+  <data name="ConfirmItemTypeDelete" xml:space="preserve">
+    <value>Are you sure, You want to delete the selected Item Type?</value>
+  </data>
+  <data name="ItemTypeAddMsg" xml:space="preserve">
+    <value>Item Type has been added successfully</value>
+  </data>
+  <data name="ItemTypeCode" xml:space="preserve">
+    <value>Item Type Code</value>
+  </data>
+  <data name="ItemTypeDeleteConfirm" xml:space="preserve">
+    <value>Are you sure, You want to delete the selected Item Type</value>
+  </data>
+  <data name="ItemTypeDeleteMsg" xml:space="preserve">
+    <value>Item Type has been deleted successfully</value>
+  </data>
+  <data name="ItemTypeLable" xml:space="preserve">
+    <value>Item Type</value>
+  </data>
+  <data name="ItemTypeList" xml:space="preserve">
+    <value>Item Type List</value>
+  </data>
+  <data name="ItemTypeMeasures" xml:space="preserve">
+    <value>Item Type Measures</value>
+  </data>
+  <data name="ItemTypeTitle" xml:space="preserve">
+    <value>Item Type Name</value>
+  </data>
+  <data name="ItemTypeUpdateMsg" xml:space="preserve">
+    <value>Item Type has been updated successfully</value>
+  </data>
+  <data name="UpdateItemType" xml:space="preserve">
+    <value>Update Item Type</value>
+  </data>
+  <data name="AddItemSubTypes" xml:space="preserve">
+    <value>Add Item Sub Type</value>
+  </data>
+  <data name="ItemSubTypeAddMsg" xml:space="preserve">
+    <value>Item Sub Type has been added successfully</value>
+  </data>
+  <data name="ItemSubTypeCode" xml:space="preserve">
+    <value>Item Sub Type Code</value>
+  </data>
+  <data name="ItemSubTypeDeleteConfirm" xml:space="preserve">
+    <value>Are you sure, You want to delete the selected Item Sub Type?</value>
+  </data>
+  <data name="ItemSubTypeDeleteMsg" xml:space="preserve">
+    <value>Item Sub Type has been deleted successfully</value>
+  </data>
+  <data name="ItemSubTypeLable" xml:space="preserve">
+    <value>Item Sub Type</value>
+  </data>
+  <data name="ItemSubTypeList" xml:space="preserve">
+    <value>Item Sub Type List</value>
+  </data>
+  <data name="ItemSubTypeMeasures" xml:space="preserve">
+    <value>Item Sub Type Measures</value>
+  </data>
+  <data name="ItemSubTypeTitle" xml:space="preserve">
+    <value>Item SubType Name</value>
+  </data>
+  <data name="ItemSubTypeUpdateMsg" xml:space="preserve">
+    <value>Item Sub Type has been updated successfully</value>
+  </data>
+  <data name="UpdateItemSubType" xml:space="preserve">
+    <value>Update Item Sub Type</value>
+  </data>
+  <data name="EmailDulplicate" xml:space="preserve">
+    <value>Already in use please use another email</value>
+  </data>
+  <data name="NicValidMsg" xml:space="preserve">
+    <value>NIC not valid</value>
+  </data>
+  <data name="UserStatusUpdateMsg" xml:space="preserve">
+    <value>User status has been changed successfully</value>
+  </data>
+  <data name="POAddTitle" xml:space="preserve">
+    <value>Add Purchase Request</value>
+  </data>
+  <data name="POApprove" xml:space="preserve">
+    <value>Approve</value>
+  </data>
+  <data name="POApproveMsg" xml:space="preserve">
+    <value>Order has been approved</value>
+  </data>
+  <data name="POItemName" xml:space="preserve">
+    <value>Item Name</value>
+  </data>
+  <data name="POItemTitle" xml:space="preserve">
+    <value>Items</value>
+  </data>
+  <data name="POOrderDate" xml:space="preserve">
+    <value>Order Date</value>
+  </data>
+  <data name="POPendingListTitle" xml:space="preserve">
+    <value>Purchase Requests Merging</value>
+  </data>
+  <data name="POQuantity" xml:space="preserve">
+    <value>Quantity</value>
+  </data>
+  <data name="POQuantityMSg" xml:space="preserve">
+    <value>Item Quanity has been updated</value>
+  </data>
+  <data name="PORate" xml:space="preserve">
+    <value>Rate</value>
+  </data>
+  <data name="POReject" xml:space="preserve">
+    <value>Reject</value>
+  </data>
+  <data name="PORejectMsg" xml:space="preserve">
+    <value>Order has been Rejected</value>
+  </data>
+  <data name="PORequestBy" xml:space="preserve">
+    <value>Request Person</value>
+  </data>
+  <data name="PORequestDate" xml:space="preserve">
+    <value>Request Date</value>
+  </data>
+  <data name="PORequestNo" xml:space="preserve">
+    <value>Request No</value>
+  </data>
+  <data name="PORequestOrder" xml:space="preserve">
+    <value>Request Order</value>
+  </data>
+  <data name="POTotal" xml:space="preserve">
+    <value>Total</value>
+  </data>
+  <data name="POAddOrder" xml:space="preserve">
+    <value>Add Purchase Request</value>
+  </data>
+  <data name="POAccptedMsg" xml:space="preserve">
+    <value>Item has been accepted.</value>
+  </data>
+  <data name="POApprovedBy" xml:space="preserve">
+    <value>Approved By</value>
+  </data>
+  <data name="POApprovedList" xml:space="preserve">
+    <value>Receipts Against Order</value>
+  </data>
+  <data name="POApproveQuantity" xml:space="preserve">
+    <value>Approved Quantity</value>
+  </data>
+  <data name="POItemReceivedMsg" xml:space="preserve">
+    <value>Item has been received</value>
+  </data>
+  <data name="POOrderConfirmMsg" xml:space="preserve">
+    <value>Are you sure, You want to Received the Order?</value>
+  </data>
+  <data name="POPendingMsg" xml:space="preserve">
+    <value>Purchase request has been pending</value>
+  </data>
+  <data name="POReceivedMsg" xml:space="preserve">
+    <value>Order has been received</value>
+  </data>
+  <data name="POReceiveQuantity" xml:space="preserve">
+    <value>Received Quantity</value>
+  </data>
+  <data name="PORecevied" xml:space="preserve">
+    <value>Received</value>
+  </data>
+  <data name="PORequestedBy" xml:space="preserve">
+    <value>Requested By</value>
+  </data>
+  <data name="POStatusConfirmMsg" xml:space="preserve">
+    <value>Are you sure, You want to change the Status?</value>
+  </data>
+  <data name="RoPending" xml:space="preserve">
+    <value>Pending</value>
+  </data>
+  <data name="POItemTotal" xml:space="preserve">
+    <value>Item Total</value>
+  </data>
+  <data name="POPaymentMsg" xml:space="preserve">
+    <value>Order has been approved for payment</value>
+  </data>
+  <data name="POPaymentTitle" xml:space="preserve">
+    <value>Approve for payment</value>
+  </data>
+  <data name="POReceivedBy" xml:space="preserve">
+    <value>Received By</value>
+  </data>
+  <data name="POReceivedDate" xml:space="preserve">
+    <value>Received Date</value>
+  </data>
+  <data name="POAcceptedTitle" xml:space="preserve">
+    <value>Accept</value>
+  </data>
+  <data name="POPaymentConfirm" xml:space="preserve">
+    <value>Are you sure, You want to approve the order for payment?</value>
+  </data>
+  <data name="POReveivedOrderList" xml:space="preserve">
+    <value>Pending Approval For Payment </value>
+  </data>
+  <data name="PONotApproveMsg" xml:space="preserve">
+    <value>Please accept item's against this order for approval</value>
+  </data>
+  <data name="PONotReceived" xml:space="preserve">
+    <value>Please accept items against this order for receiving</value>
+  </data>
+  <data name="DocMsg" xml:space="preserve">
+    <value>Document has been uploaded successfully</value>
+  </data>
+  <data name="requied" xml:space="preserve">
+    <value>required</value>
+  </data>
+  <data name="IssuanceDate" xml:space="preserve">
+    <value>Date</value>
+  </data>
+  <data name="IssuanceIssueTo" xml:space="preserve">
+    <value>Issued To</value>
+  </data>
+  <data name="IssuanceItemList" xml:space="preserve">
+    <value>Item Issuance List</value>
+  </data>
+  <data name="IssuanceItemTitle" xml:space="preserve">
+    <value>Add Item</value>
+  </data>
+  <data name="IssuanceItemQuantityMsg1" xml:space="preserve">
+    <value>Available Stock is</value>
+  </data>
+  <data name="IssuanceItemQuantityMsg2" xml:space="preserve">
+    <value>Requested quantity greater than available stock.</value>
+  </data>
+  <data name="IssuanceItemAddMsg" xml:space="preserve">
+    <value>Issued Item has been added</value>
+  </data>
+  <data name="IssuanceItemUpdateMsg" xml:space="preserve">
+    <value>Issued Item has been updated</value>
+  </data>
+  <data name="IssuanceUpdateTitle" xml:space="preserve">
+    <value>Update Issuance Item</value>
+  </data>
+  <data name="Donebtn" xml:space="preserve">
+    <value>Done</value>
+  </data>
+  <data name="POOrderItemPendingMsg" xml:space="preserve">
+    <value>Are you sure, You want to pending the item?</value>
+  </data>
+  <data name="POOrderItemRejectMsg" xml:space="preserve">
+    <value>Are you sure, You want to reject the item?</value>
+  </data>
+  <data name="POOrderItemStatusMsg" xml:space="preserve">
+    <value>Are you sure, You want accept the item ?</value>
+  </data>
+  <data name="POOrderRejectMsg" xml:space="preserve">
+    <value>Are you sure, You want to "reject" the order?</value>
+  </data>
+  <data name="POOrderStatusMsg" xml:space="preserve">
+    <value>Are you sure, You want to "approve" this order for purchase?</value>
+  </data>
+  <data name="POReceivedOrderItemMsg" xml:space="preserve">
+    <value>Are you sure, You want to receive the item?</value>
+  </data>
+  <data name="POReceivedOrderMsg" xml:space="preserve">
+    <value>Are you sure, You want to receive the order?</value>
+  </data>
+  <data name="Print" xml:space="preserve">
+    <value>Print</value>
+  </data>
+  <data name="POOrderItemAddMsg" xml:space="preserve">
+    <value>has been qeued for approval.</value>
+  </data>
+  <data name="ItemInStock" xml:space="preserve">
+    <value>Item in Stock</value>
+  </data>
+  <data name="POApprovedDate" xml:space="preserve">
+    <value>Approved Date</value>
+  </data>
+  <data name="POPaymentApprovedTitle" xml:space="preserve">
+    <value>Pending Payments</value>
+  </data>
+  <data name="IssuanceItemAddTitle" xml:space="preserve">
+    <value>Add Issuance Item</value>
+  </data>
+  <data name="Issueby" xml:space="preserve">
+    <value>Issued By</value>
+  </data>
+  <data name="IssueItemMsg" xml:space="preserve">
+    <value>Issued Items has been Added successfully</value>
+  </data>
+  <data name="Quanity" xml:space="preserve">
+    <value>Quantity</value>
+  </data>
+  <data name="ItemLastUpdatePrice" xml:space="preserve">
+    <value>Last Update Unit Price</value>
+  </data>
+  <data name="ConfirmPendingOrderMsg" xml:space="preserve">
+    <value>Are you sure, You want to forward this order for purchase approval?</value>
+  </data>
+  <data name="PendingOrderApprovePurchaseMsg" xml:space="preserve">
+    <value>Order has been forwarded for purchase approval.</value>
+  </data>
+  <data name="POItemUpdateMsg" xml:space="preserve">
+    <value>Item has been updated</value>
+  </data>
+  <data name="POPendingOrders" xml:space="preserve">
+    <value>Pending Approval for Purchase</value>
+  </data>
+  <data name="DashboardIssuance" xml:space="preserve">
+    <value>Last day issuance</value>
+  </data>
+  <data name="DashboardReceipt" xml:space="preserve">
+    <value>Last Day Receipts</value>
+  </data>
+  <data name="DashboardTopPending" xml:space="preserve">
+    <value>Top 5 Pending Orders</value>
+  </data>
+  <data name="DashboardTotalCost" xml:space="preserve">
+    <value>Total Cost of Inventory</value>
+  </data>
+  <data name="DashboardTotalNoItems" xml:space="preserve">
+    <value>Total Number of Items</value>
+  </data>
+  <data name="DashboardTitle" xml:space="preserve">
+    <value>DashBoard</value>
+  </data>
+  <data name="Detail" xml:space="preserve">
+    <value>Detail</value>
+  </data>
+  <data name="Login" xml:space="preserve">
+    <value>Login</value>
+  </data>
+  <data name="Summarize" xml:space="preserve">
+    <value>Summarize</value>
+  </data>
+  <data name="DateEnd" xml:space="preserve">
+    <value>Date End</value>
+  </data>
+  <data name="DateStart" xml:space="preserve">
+    <value>Date Start</value>
+  </data>
+  <data name="Orderby" xml:space="preserve">
+    <value>Order by</value>
+  </data>
+  <data name="OrderStatus" xml:space="preserve">
+    <value>Order Status</value>
+  </data>
+  <data name="Reporttype" xml:space="preserve">
+    <value>Report Type</value>
+  </data>
+  <data name="ReportEmployee" xml:space="preserve">
+    <value>Employee Report</value>
+  </data>
+  <data name="ReportIssuance" xml:space="preserve">
+    <value>Issuance Report</value>
+  </data>
+  <data name="ReportItems" xml:space="preserve">
+    <value>Items Stock Out Report</value>
+  </data>
+  <data name="ReportOrders" xml:space="preserve">
+    <value>Orders Report</value>
+  </data>
+  <data name="ContactNumber" xml:space="preserve">
+    <value>Contact Number</value>
+  </data>
+  <data name="DateOfIssued" xml:space="preserve">
+    <value>Date of Issue</value>
+  </data>
+  <data name="ItemQuanity" xml:space="preserve">
+    <value>Item Quantity</value>
+  </data>
+  <data name="ItemRate" xml:space="preserve">
+    <value>Item Rate</value>
+  </data>
+  <data name="OrderNum" xml:space="preserve">
+    <value>Order Number</value>
+  </data>
+  <data name="QuantityIssued" xml:space="preserve">
+    <value>Quantity Issued</value>
+  </data>
+  <data name="Stock" xml:space="preserve">
+    <value>Stock</value>
+  </data>
+  <data name="TotalAmount" xml:space="preserve">
+    <value>Total Amount</value>
+  </data>
+  <data name="TotalCost" xml:space="preserve">
+    <value>Total Cost</value>
+  </data>
+  <data name="TotalNoofItem" xml:space="preserve">
+    <value>Total No Of Items</value>
+  </data>
+  <data name="UnitPrice" xml:space="preserve">
+    <value>Unit Price</value>
+  </data>
+  <data name="DepartName" xml:space="preserve">
+    <value>Department Name</value>
+  </data>
+  <data name="ItemDetail" xml:space="preserve">
+    <value>Issuance Item Detail</value>
+  </data>
+  <data name="OrderDetail" xml:space="preserve">
+    <value>Order Datail</value>
+  </data>
+  <data name="Export" xml:space="preserve">
+    <value>Export</value>
+  </data>
+  <data name="POGenerate" xml:space="preserve">
+    <value>Generate</value>
+  </data>
+  <data name="POGenerateOrder" xml:space="preserve">
+    <value>Order has been generated.</value>
+  </data>
+  <data name="POGenerateOrderConfirm" xml:space="preserve">
+    <value>Are you sure, You want to generate this order?</value>
+  </data>
+  <data name="POGenerateOrderTitle" xml:space="preserve">
+    <value>Generate Order </value>
+  </data>
+  <data name="ProfileConfirm" xml:space="preserve">
+    <value>Are you sure want to delete the profile picture?</value>
+  </data>
+  <data name="ProfileDeleteMsg" xml:space="preserve">
+    <value>Profile picture has been deleted successfully</value>
+  </data>
+  <data name="ProfileDltBtn" xml:space="preserve">
+    <value>Yes, Delete</value>
+  </data>
+  <data name="TryAgainMsg" xml:space="preserve">
+    <value>Please try again later</value>
+  </data>
+  <data name="IssuanceReceived" xml:space="preserve">
+    <value>Received By</value>
+  </data>
+  <data name="ReportApproved" xml:space="preserve">
+    <value>Approved By</value>
+  </data>
+  <data name="ReportRequest" xml:space="preserve">
+    <value>Requested By</value>
+  </data>
+  <data name="IssuanceNo" xml:space="preserve">
+    <value>Issuance No</value>
+  </data>
+  <data name="MergeConfirmMsg" xml:space="preserve">
+    <value>Are you sure you want to Merge/Approve these orders?</value>
+  </data>
+  <data name="MergedApprovedTitle" xml:space="preserve">
+    <value>Merge/Approve</value>
+  </data>
+  <data name="MergeOrderMsg" xml:space="preserve">
+    <value>Order has been merged sucessfully</value>
+  </data>
+  <data name="MergePlzMsg" xml:space="preserve">
+    <value>Please select at least 2 orders for merging</value>
+  </data>
+  <data name="PendingGenerateOrder" xml:space="preserve">
+    <value>Pending Generate Order</value>
+  </data>
+  <data name="PendingPaymentOrder" xml:space="preserve">
+    <value>Pending Payment Order</value>
+  </data>
+  <data name="PendingPurchaseApproveOrder" xml:space="preserve">
+    <value>Pending Purchase Approve Order</value>
+  </data>
+  <data name="POOrderNo" xml:space="preserve">
+    <value>Order No</value>
+  </data>
+  <data name="ReceivedOrder" xml:space="preserve">
+    <value>Received Order</value>
+  </data>
+  <data name="OrderDetailTitle" xml:space="preserve">
+    <value>Orders Detail</value>
+  </data>
+  <data name="ReceivedOrderDetailTitle" xml:space="preserve">
+    <value>Receipts Detail</value>
+  </data>
+  <data name="PORequestedQuantity" xml:space="preserve">
+    <value>Requested Quantity</value>
+  </data>
+  <data name="PODeleteOrder" xml:space="preserve">
+    <value>Are you sure you want to delete this order?</value>
+  </data>
+  <data name="PODeleteOrderMsg" xml:space="preserve">
+    <value>Order has been deleted successfully</value>
+  </data>
+  <data name="ItemReturnedMsg" xml:space="preserve">
+    <value>Item has been returned</value>
+  </data>
+  <data name="ReturnItems" xml:space="preserve">
+    <value>Return Items</value>
+  </data>
+  <data name="ReturnPerson" xml:space="preserve">
+    <value>Return Person</value>
+  </data>
+  <data name="POPendingApprovalTitle" xml:space="preserve">
+    <value>Pending Approval</value>
+  </data>
+  <data name="PONewRate" xml:space="preserve">
+    <value>New Rate</value>
+  </data>
+  <data name="POOldRate" xml:space="preserve">
+    <value>Old Rate</value>
+  </data>
+  <data name="POQuantityReceived" xml:space="preserve">
+    <value>Qty Received</value>
+  </data>
+  <data name="POQuantiyOrder" xml:space="preserve">
+    <value>Qty Ordered</value>
+  </data>
+  <data name="Explanation" xml:space="preserve">
+    <value>Explanation</value>
+  </data>
+  <data name="ConfirmPaymentStatus" xml:space="preserve">
+    <value>Are you sure, You want to process the payment of this order?</value>
+  </data>
+  <data name="Orderpaymentprocess" xml:space="preserve">
+    <value>Order payment has been processed</value>
+  </data>
+  <data name="PaymentProcess" xml:space="preserve">
+    <value>Process</value>
+  </data>
+  <data name="IssuanceRecordNumber" xml:space="preserve">
+    <value>Record Number</value>
+  </data>
+  <data name="IssuanceReturn" xml:space="preserve">
+    <value>Issuance No</value>
+  </data>
+  <data name="ItemPacking" xml:space="preserve">
+    <value>Packing</value>
+  </data>
+  <data name="IssuanceCountNo" xml:space="preserve">
+    <value>Issuance No</value>
+  </data>
+  <data name="IssuanceReceiptNo" xml:space="preserve">
+    <value>Receipt No</value>
+  </data>
+  <data name="ConfirmPendingOrderListMsg" xml:space="preserve">
+    <value>Are you sure, You want to forward this order for purchase approval?</value>
+  </data>
+  <data name="PendingOrderApproveListPurchaseMsg" xml:space="preserve">
+    <value>The Order has been approved For Purchase.</value>
+  </data>
+  <data name="POReceiptNo" xml:space="preserve">
+    <value>Receipt No</value>
+  </data>
+  <data name="POReceivedItemTotal" xml:space="preserve">
+    <value>Item Total</value>
+  </data>
+  <data name="DeptResponseName" xml:space="preserve">
+    <value>Response Name</value>
+  </data>
+  <data name="ItemSellingPrice" xml:space="preserve">
+    <value>Price</value>
+  </data>
+  <data name="IssuanceReceivedItemReport" xml:space="preserve">
+    <value>Issuance Received Item Report</value>
+  </data>
+  <data name="Currency" xml:space="preserve">
+    <value>Currency</value>
+  </data>
+  <data name="Approval" xml:space="preserve">
+    <value>Approval</value>
+  </data>
+  <data name="ItemIssuanceProcess" xml:space="preserve">
+    <value>Issuance Process</value>
+  </data>
+  <data name="ItemProvider" xml:space="preserve">
+    <value>Item Provider</value>
+  </data>
+  <data name="IssuanceReceivedItemMasg" xml:space="preserve">
+    <value>Record Not Found</value>
+  </data>
+  <data name="BothRbtn" xml:space="preserve">
+    <value>Issuance/ Received /Return Report</value>
+  </data>
+  <data name="IssuanceRbtn" xml:space="preserve">
+    <value>Issuance Report</value>
+  </data>
+  <data name="ReceivedRbtn" xml:space="preserve">
+    <value>Received report</value>
+  </data>
+  <data name="DepTitleMsgExist" xml:space="preserve">
+    <value>Department Name Is Already Exist.</value>
+  </data>
+  <data name="ProTitleMsgExist" xml:space="preserve">
+    <value>Project Name Is Alredy Exists.</value>
+  </data>
+  <data name="DataExport" xml:space="preserve">
+    <value>Export</value>
+  </data>
+  <data name="DataImport" xml:space="preserve">
+    <value>Import</value>
+  </data>
+  <data name="ItemPointPurchase" xml:space="preserve">
+    <value>Point purchase</value>
+  </data>
+  <data name="IssuanceReturnrbtn" xml:space="preserve">
+    <value>Issuance / Return Report</value>
+  </data>
+  <data name="Returnrbtn" xml:space="preserve">
+    <value>Return Report</value>
+  </data>
+  <data name="EmpGrant" xml:space="preserve">
+    <value>Grant</value>
+  </data>
+  <data name="POAdvPayment" xml:space="preserve">
+    <value>Advance Payment Amount</value>
+  </data>
+  <data name="ItemLocationLine" xml:space="preserve">
+    <value>Line</value>
+  </data>
+  <data name="ItemLocationRack" xml:space="preserve">
+    <value>Rack</value>
+  </data>
+  <data name="ItemLocationRoom" xml:space="preserve">
+    <value>Room</value>
+  </data>
+  <data name="ItemLocationStore" xml:space="preserve">
+    <value>Location In Store</value>
+  </data>
+  <data name="Borrowed" xml:space="preserve">
+    <value>Credit</value>
+  </data>
+  <data name="AddServicesType" xml:space="preserve">
+    <value>Add Services Type</value>
+  </data>
+  <data name="ServicesTypeAddMsg" xml:space="preserve">
+    <value>Services Type has been added successfully</value>
+  </data>
+  <data name="ServicesTypeUpdateMsg" xml:space="preserve">
+    <value>Services Type has been updated successfully</value>
+  </data>
+  <data name="UpdateServicesType" xml:space="preserve">
+    <value>Update Services Type</value>
+  </data>
+  <data name="ServicesTypeList" xml:space="preserve">
+    <value>Services Type List</value>
+  </data>
+  <data name="ServicesCode" xml:space="preserve">
+    <value>Services Code</value>
+  </data>
+  <data name="ServicesTypeCode" xml:space="preserve">
+    <value>Services Type Code</value>
+  </data>
+  <data name="ServicesTypeDeleteConfirm" xml:space="preserve">
+    <value>Are you sure, You want to delete the selected Services Type</value>
+  </data>
+  <data name="ServicesTypeTittle" xml:space="preserve">
+    <value>Services Type Name</value>
+  </data>
+  <data name="ItemLocationStoreDetail" xml:space="preserve">
+    <value>Location Store In Detail</value>
+  </data>
+  <data name="SupplierGoods" xml:space="preserve">
+    <value>Goods</value>
+  </data>
+  <data name="SupplierServices" xml:space="preserve">
+    <value>Services</value>
+  </data>
+  <data name="TotalItemQty" xml:space="preserve">
+    <value>Total Item Qty</value>
+  </data>
+  <data name="TotalPriceItemWise" xml:space="preserve">
+    <value>Total Price Item Wise</value>
+  </data>
+  <data name="Remaining" xml:space="preserve">
+    <value>Remaining</value>
+  </data>
+  <data name="TotalRate" xml:space="preserve">
+    <value>Total Price</value>
+  </data>
+  <data name="ItemStockMsg" xml:space="preserve">
+    <value>This item is currently not available in stock.</value>
+  </data>
+  <data name="ServiceCharges" xml:space="preserve">
+    <value>Service Charges</value>
+  </data>
+  <data name="ItemMainStore" xml:space="preserve">
+    <value>Main Store</value>
+  </data>
+  <data name="ItemSubStore" xml:space="preserve">
+    <value>Sub Store</value>
+  </data>
+  <data name="NoRecordFound" xml:space="preserve">
+    <value>No Record Found</value>
+  </data>
+  <data name="IssuanceStockDate" xml:space="preserve">
+    <value>Stock issue date</value>
+  </data>
+  <data name="AddAsset" xml:space="preserve">
+    <value>Add Asset</value>
+  </data>
+  <data name="AssetAddMsg" xml:space="preserve">
+    <value>Asset has been added successfully</value>
+  </data>
+  <data name="AssetUpdateMsg" xml:space="preserve">
+    <value>Asset has been updated successfully</value>
+  </data>
+  <data name="UpdateAsset" xml:space="preserve">
+    <value>Update Asset</value>
+  </data>
+  <data name="AssetAssignEmployee" xml:space="preserve">
+    <value>Assign to Employee</value>
+  </data>
+  <data name="AssetCode" xml:space="preserve">
+    <value>Asset Code</value>
+  </data>
+  <data name="AssetLocation" xml:space="preserve">
+    <value>Location</value>
+  </data>
+  <data name="AssetName" xml:space="preserve">
+    <value>Asset Name</value>
+  </data>
+  <data name="AssetTypeList" xml:space="preserve">
+    <value>Asset List</value>
+  </data>
+  <data name="AssetDeleteConfirm" xml:space="preserve">
+    <value>Are you sure, You want to delete the selected Asset</value>
+  </data>
+  <data name="Repair" xml:space="preserve">
+    <value>Repair</value>
+  </data>
+  <data name="InHouse" xml:space="preserve">
+    <value>In House</value>
+  </data>
+  <data name="Outside" xml:space="preserve">
+    <value>OutSide</value>
+  </data>
+  <data name="OrderProcess" xml:space="preserve">
+    <value>Order Process</value>
+  </data>
+  <data name="POPaid" xml:space="preserve">
+    <value>Paid</value>
+  </data>
+  <data name="POPending" xml:space="preserve">
+    <value>Pending</value>
+  </data>
+  <data name="ReceiveItems" xml:space="preserve">
+    <value>Receive Items</value>
+  </data>
+  <data name="PoItemReceiveDate" xml:space="preserve">
+    <value>Receive Date</value>
+  </data>
+  <data name="PoItemReceiveEmployee" xml:space="preserve">
+    <value>Employee</value>
+  </data>
+  <data name="PoItemReceiveNumber" xml:space="preserve">
+    <value>Receive Number</value>
+  </data>
+  <data name="PoItemReceiveQty" xml:space="preserve">
+    <value>Receive Qty</value>
+  </data>
+  <data name="POPhysicalVerificationTitle" xml:space="preserve">
+    <value>Physical Verification</value>
+  </data>
+  <data name="ItemsReceiptAdjustment" xml:space="preserve">
+    <value>Items Receipt Adjustment</value>
+  </data>
+  <data name="AdjAddMsg" xml:space="preserve">
+    <value>Adjustment has been Updated successfully</value>
+  </data>
+  <data name="POObservation" xml:space="preserve">
+    <value>Observation</value>
+  </data>
+  <data name="IssuanceIReceiptAddTitle" xml:space="preserve">
+    <value>Collective Issuance Against Receipt</value>
+  </data>
+  <data name="ItemProvidedQuantity" xml:space="preserve">
+    <value>Provided Quantity</value>
+  </data>
+  <data name="ItemReceivedQuantity" xml:space="preserve">
+    <value>Received Quantity</value>
+  </data>
+  <data name="IssuanceIReceiptAddMsg" xml:space="preserve">
+    <value>Complete recovery has been made</value>
+  </data>
+  <data name="StockStatusReportHd" xml:space="preserve">
+    <value>Stock Status Report</value>
+  </data>
+  <data name="IssuanceSerialNo" xml:space="preserve">
+    <value>Serial No</value>
+  </data>
+  <data name="IssuanceDiscount" xml:space="preserve">
+    <value>Discounts</value>
+  </data>
+  <data name="TotalItemQtyPO" xml:space="preserve">
+    <value>Total Item Qty PO</value>
+  </data>
+  <data name="HistoricReceiptsReportHd" xml:space="preserve">
+    <value>Historic Receipts Report</value>
+  </data>
+  <data name="HistoricReceiptsMsg" xml:space="preserve">
+    <value>Record Not Found</value>
+  </data>
+  <data name="IssuanceAmountReceived" xml:space="preserve">
+    <value>Amount Received</value>
+  </data>
+  <data name="PaymentLoanAddTitle" xml:space="preserve">
+    <value>Payment of Loan</value>
+  </data>
+  <data name="PaymentBalanceAmount" xml:space="preserve">
+    <value>Balance Amount</value>
+  </data>
+  <data name="PaymentCountNo" xml:space="preserve">
+    <value>Payment No</value>
+  </data>
+  <data name="PaymentPaidAmount" xml:space="preserve">
+    <value>Already Paid Amount</value>
+  </data>
+  <data name="PaymentPayerName" xml:space="preserve">
+    <value>Payer Name</value>
+  </data>
+  <data name="PaymentReceivedAmount" xml:space="preserve">
+    <value>Current Received Amount</value>
+  </data>
+  <data name="PaymentReceivedDate" xml:space="preserve">
+    <value>Payment Received Date</value>
+  </data>
+  <data name="PaymentTotalIssuance" xml:space="preserve">
+    <value>Total Issuance Value</value>
+  </data>
+  <data name="PaymentTotalReceived" xml:space="preserve">
+    <value>Total Received Amount</value>
+  </data>
+  <data name="PaymentAddMsg" xml:space="preserve">
+    <value>Payment Loan has been added successfully</value>
+  </data>
+  <data name="PaymentUpdateMsg" xml:space="preserve">
+    <value>Payment has been updated successfully</value>
+  </data>
+  <data name="IssuanceRate" xml:space="preserve">
+    <value>Issuance Rate</value>
+  </data>
+  <data name="IssuanceReturnAddTitle" xml:space="preserve">
+    <value>Issuance Return</value>
+  </data>
+  <data name="IssuanceReturnDate" xml:space="preserve">
+    <value>Issuance Return Date</value>
+  </data>
+  <data name="IssuanceReturnQuantity" xml:space="preserve">
+    <value>Return Quantity</value>
+  </data>
+  <data name="IssuanceReturnItemAddMsg" xml:space="preserve">
+    <value>Complete Return Item has been successfully</value>
+  </data>
+  <data name="RemainingAmount" xml:space="preserve">
+    <value>Remaining Amount</value>
+  </data>
+  <data name="IssunaceQtyLessGreater" xml:space="preserve">
+    <value>Received Amount Greater Then Outstandind Balance</value>
+  </data>
+  <data name="MergeOrderErrorMsg" xml:space="preserve">
+    <value>This order cannot be supplied because its supplier is separate.</value>
+  </data>
+  <data name="POLastOrderNum" xml:space="preserve">
+    <value>Last Order Number</value>
+  </data>
+  <data name="POQty" xml:space="preserve">
+    <value>Quantity</value>
+  </data>
+  <data name="POMaxQty" xml:space="preserve">
+    <value>Max Quantity</value>
+  </data>
+  <data name="POMinQty" xml:space="preserve">
+    <value>Min Quantity</value>
+  </data>
+  <data name="ReportIssuanceLoanStatus" xml:space="preserve">
+    <value>Issuance Loan Status Report</value>
+  </data>
+  <data name="BothLoanIssunace" xml:space="preserve">
+    <value>Loan And Issuance</value>
+  </data>
+  <data name="CompletePaymentLoan" xml:space="preserve">
+    <value>Complete Payment Loan</value>
+  </data>
+  <data name="OutstandingCredit" xml:space="preserve">
+    <value>Outstanding Credit</value>
+  </data>
+  <data name="GrandTotalReportEnd" xml:space="preserve">
+    <value>Grand Total at Report End (Receiver Level)</value>
+  </data>
+  <data name="LoanIssuanceProcess" xml:space="preserve">
+    <value>Loan Issuance Process</value>
+  </data>
+  <data name="AddRequestItemOrder" xml:space="preserve">
+    <value>Add Item Request Order</value>
+  </data>
+  <data name="ItemRequirementDate" xml:space="preserve">
+    <value>Item Requirement Date</value>
+  </data>
+  <data name="ItemRequirementNo" xml:space="preserve">
+    <value>Item Requirement No</value>
+  </data>
+  <data name="ItemRequirementQuantity" xml:space="preserve">
+    <value>Item Requirement Quantity</value>
+  </data>
+  <data name="ConfirmItemReqOrderMsg" xml:space="preserve">
+    <value>Are you sure, You want to items requirement for this order ?</value>
+  </data>
+  <data name="LastItemReqOrderNum" xml:space="preserve">
+    <value>Last Item Req Number</value>
+  </data>
+  <data name="ResponseName" xml:space="preserve">
+    <value>Response Name</value>
+  </data>
+  <data name="IssuanceIReqOrderAddTitle" xml:space="preserve">
+    <value>Issuance  Requirement Order</value>
+  </data>
+  <data name="IssuanceItemReqAddMsg" xml:space="preserve">
+    <value>Add Issunace Requirement Order</value>
+  </data>
+  <data name="RequirementQuantity" xml:space="preserve">
+    <value>Requirement Quantity</value>
+  </data>
+  <data name="ItemFastMovingLbl" xml:space="preserve">
+    <value>Fast Moving Items</value>
+  </data>
+  <data name="StockOutItemlbl" xml:space="preserve">
+    <value>Stock Out Item</value>
+  </data>
+  <data name="ItemRequirementsList" xml:space="preserve">
+    <value>Item Requirements List</value>
+  </data>
+  <data name="AddExpenseHeadsType" xml:space="preserve">
+    <value>Add Expense Head Types</value>
+  </data>
+  <data name="ExpenseHeadCode" xml:space="preserve">
+    <value>Expense Head Code</value>
+  </data>
+  <data name="ExpenseHeadTittle" xml:space="preserve">
+    <value>Expense Head Name</value>
+  </data>
+  <data name="ExpenseHeadType" xml:space="preserve">
+    <value>Expense Head Type</value>
+  </data>
+  <data name="ExpenseHeadUtilityNo" xml:space="preserve">
+    <value>Telephone/Meter No</value>
+  </data>
+  <data name="UpdateExpenseHeadsType" xml:space="preserve">
+    <value>Update Expense Head Types</value>
+  </data>
+  <data name="ExpenseHeadsTypeList" xml:space="preserve">
+    <value>Expense Heads Type List</value>
+  </data>
+  <data name="ExpenseHeadTypeDeleteConfirm" xml:space="preserve">
+    <value>Are you sure, You want to delete the selected Expense Head Type</value>
+  </data>
+  <data name="ExpenseHeadTypeAddMsg" xml:space="preserve">
+    <value>Expense Head Type has been added successfully</value>
+  </data>
+  <data name="ExpenseHeadTypeUpdateMsg" xml:space="preserve">
+    <value>Expense Head Type has been updated successfully</value>
+  </data>
+  <data name="ItemWiseComments" xml:space="preserve">
+    <value>Item Wise Comments</value>
+  </data>
+  <data name="Ordershortdescription" xml:space="preserve">
+    <value>Order Short Description</value>
+  </data>
+  <data name="String1" xml:space="preserve">
+    <value />
+  </data>
+  <data name="AddPaymentExpense" xml:space="preserve">
+    <value>Add Payment Expense</value>
+  </data>
+  <data name="DetailExpenseHeads" xml:space="preserve">
+    <value>Detail Of Expense</value>
+  </data>
+  <data name="HeadingExpenseType" xml:space="preserve">
+    <value>In terms Of Expense</value>
+  </data>
+  <data name="Amount" xml:space="preserve">
+    <value>Amount</value>
+  </data>
+  <data name="LastPaymentExpense" xml:space="preserve">
+    <value>Last Payment</value>
+  </data>
+  <data name="LastPaymentExpenseDate" xml:space="preserve">
+    <value>Last Payment Date</value>
+  </data>
+  <data name="ItemWiseDetail" xml:space="preserve">
+    <value>Item Description</value>
+  </data>
+  <data name="ConfirmExpensePaymentMsg" xml:space="preserve">
+    <value>Are you sure, You want to Confirm Expense Payment?</value>
+  </data>
+  <data name="MergingpaymentsTitle" xml:space="preserve">
+    <value>Merging Of payments</value>
+  </data>
+  <data name="RQIssuanceProcess" xml:space="preserve">
+    <value>Requirement Process</value>
+  </data>
+  <data name="Issued" xml:space="preserve">
+    <value>Forwarded</value>
+  </data>
+  <data name="ExpensesTitle" xml:space="preserve">
+    <value>Expenses</value>
+  </data>
+  <data name="ExpensesPaymentType" xml:space="preserve">
+    <value>Expense Payment Type</value>
+  </data>
+  <data name="POPaymentOrderStatusMsg" xml:space="preserve">
+    <value>Are you sure you want to approve this order for payment?</value>
+  </data>
+  <data name="POPaymentReceivedMsg" xml:space="preserve">
+    <value>The order has been approved for payment.</value>
+  </data>
+  <data name="PaymentForward" xml:space="preserve">
+    <value>Forward to payment</value>
+  </data>
+  <data name="PONewRateAmount" xml:space="preserve">
+    <value>New Price/Amount</value>
+  </data>
+  <data name="POOldRateAmount" xml:space="preserve">
+    <value>Old Price/Amount</value>
+  </data>
+  <data name="POCommission" xml:space="preserve">
+    <value>Commission</value>
+  </data>
+  <data name="POFare" xml:space="preserve">
+    <value>Fare</value>
+  </data>
+  <data name="POLabor" xml:space="preserve">
+    <value>Labor</value>
+  </data>
+  <data name="POMiscellaneous" xml:space="preserve">
+    <value>Miscellaneous</value>
+  </data>
+  <data name="POOrderTotal" xml:space="preserve">
+    <value>Order Total</value>
+  </data>
+  <data name="ComprehensiveExpenseReport" xml:space="preserve">
+    <value>Comprehensive Expense Report</value>
+  </data>
+  <data name="ApprovedRequests" xml:space="preserve">
+    <value>Approved Requests</value>
+  </data>
+  <data name="RequestPurchaseExpenses" xml:space="preserve">
+    <value>Request For Purchase / Expenses</value>
+  </data>
+  <data name="ReqApprovedForFinanceTitle" xml:space="preserve">
+    <value>Request Approved For Finance</value>
+  </data>
+  <data name="PORemarks" xml:space="preserve">
+    <value>Remarks</value>
+  </data>
+  <data name="CurrentPrice" xml:space="preserve">
+    <value>Current Price</value>
+  </data>
+  <data name="CurrentStock" xml:space="preserve">
+    <value>Current Stock</value>
+  </data>
+  <data name="PreviousItemIssuance" xml:space="preserve">
+    <value>Previous Item Issuance</value>
+  </data>
+  <data name="PreviousItemReceipt" xml:space="preserve">
+    <value>Previous Item Receipt</value>
+  </data>
+  <data name="POExpression" xml:space="preserve">
+    <value>Expression</value>
+  </data>
+  <data name="POHoldNow" xml:space="preserve">
+    <value>Put It On Hold Now</value>
+  </data>
+  <data name="POReview" xml:space="preserve">
+    <value>For Review</value>
+  </data>
+  <data name="POTalkInDetail" xml:space="preserve">
+    <value>Come And Talk In Detail</value>
+  </data>
+  <data name="InventoryManagement" xml:space="preserve">
+    <value>Inventory Management System</value>
+  </data>
+  <data name="SchoolManagement" xml:space="preserve">
+    <value>School Management System</value>
+  </data>
+  <data name="abc" xml:space="preserve">
+    <value>abc1</value>
+  </data>
+  <data name="ReportPaymentLoanTransaction" xml:space="preserve">
+    <value>Loan Payment Transaction</value>
+  </data>
+  <data name="SupplierReports" xml:space="preserve">
+    <value>Supplier Reports</value>
+  </data>
+  <data name="JamiaLocation" xml:space="preserve">
+    <value>Jamia Location</value>
+  </data>
+  <data name="Consumable" xml:space="preserve">
+    <value>Consumable</value>
+  </data>
+  <data name="NonConsumable" xml:space="preserve">
+    <value>Non-Consumable</value>
+  </data>
+  <data name="ReturnDate" xml:space="preserve">
+    <value>Return Date</value>
+  </data>
+  <data name="SystemCode" xml:space="preserve">
+    <value>System code</value>
+  </data>
+  <data name="POAllOrder" xml:space="preserve">
+    <value>All Order</value>
+  </data>
+  <data name="PODeletedOrder" xml:space="preserve">
+    <value>Deleted Order</value>
+  </data>
+  <data name="PORejectedOrder" xml:space="preserve">
+    <value>Rejected Order</value>
+  </data>
+  <data name="RequestPurchaseNo" xml:space="preserve">
+    <value>Request Purchase No</value>
+  </data>
+  <data name="Store" xml:space="preserve">
+    <value>Store</value>
+  </data>
+  <data name="AssetType" xml:space="preserve">
+    <value>Asset Type</value>
+  </data>
+  <data name="BadCondition" xml:space="preserve">
+    <value>Bad Condition</value>
+  </data>
+  <data name="CurrentState" xml:space="preserve">
+    <value>Current State</value>
+  </data>
+  <data name="MachineType" xml:space="preserve">
+    <value>Machine Type</value>
+  </data>
+  <data name="PurchaseDate" xml:space="preserve">
+    <value>Purchase Of Date</value>
+  </data>
+  <data name="PurchasePrice" xml:space="preserve">
+    <value>Purchase Price</value>
+  </data>
+  <data name="RepairStatus" xml:space="preserve">
+    <value>Repair Status</value>
+  </data>
+  <data name="WorkingCondition" xml:space="preserve">
+    <value>Working Condition</value>
+  </data>
+  <data name="AmountAndUnitPriceUpdateMsg" xml:space="preserve">
+    <value>The Amount Received And Unit Price have been updated</value>
+  </data>
+  <data name="Admin" xml:space="preserve">
+    <value>Admin</value>
+  </data>
+  <data name="Book" xml:space="preserve">
+    <value>Mother of the book</value>
+  </data>
+  <data name="Evening" xml:space="preserve">
+    <value>Evening</value>
+  </data>
+  <data name="MilkCode" xml:space="preserve">
+    <value>Milk Code</value>
+  </data>
+  <data name="MilkSaleAddMsg" xml:space="preserve">
+    <value>Milk Sale/Consumption have been added successfully</value>
+  </data>
+  <data name="MilksaleConsumptionTitle" xml:space="preserve">
+    <value>Add milk sale/consumption</value>
+  </data>
+  <data name="MilkSaleList" xml:space="preserve">
+    <value>List of Sales/Consumption of Milk</value>
+  </data>
+  <data name="MilkSaleupdate" xml:space="preserve">
+    <value>Update Milk Sale/Consumption</value>
+  </data>
+  <data name="MilkSaleUpdateMsg" xml:space="preserve">
+    <value>Milk Sale/Consumption have been updated successfully</value>
+  </data>
+  <data name="Morning" xml:space="preserve">
+    <value>Morning</value>
+  </data>
+  <data name="Other" xml:space="preserve">
+    <value>Other</value>
+  </data>
+  <data name="Staff" xml:space="preserve">
+    <value>Staff</value>
+  </data>
+  <data name="TeaYogurt" xml:space="preserve">
+    <value>Yogurt / Tea</value>
+  </data>
+  <data name="Time" xml:space="preserve">
+    <value>Time</value>
+  </data>
+  <data name="Date" xml:space="preserve">
+    <value>Date</value>
+  </data>
+  <data name="MilkSaleMonthlyReport" xml:space="preserve">
+    <value>Milk Sale Consumption Monthly Report</value>
+  </data>
+  <data name="MilkSaleMonthlyStaffReport" xml:space="preserve">
+    <value>Milk Sale Consumption Monthly Report for Staff</value>
+  </data>
+  <data name="InvoiceNo" xml:space="preserve">
+    <value>Invoice No</value>
+  </data>
+  <data name="Speciality" xml:space="preserve">
+    <value>Speciality</value>
+  </data>
+  <data name="AfterGenerateOrder" xml:space="preserve">
+    <value>After Generate Order</value>
+  </data>
+  <data name="IsGenerateOrder" xml:space="preserve">
+    <value>Is Generate Order</value>
+  </data>
+  <data name="PreviousExpensesDetail" xml:space="preserve">
+    <value>Previous Expenses Detail</value>
+  </data>
+  <data name="AccountChartListTitle" xml:space="preserve">
+    <value>Account Chart List</value>
+  </data>
+  <data name="AccountChartTitle" xml:space="preserve">
+    <value>Add Account Chart detail</value>
+  </data>
+  <data name="Group" xml:space="preserve">
+    <value>Group</value>
+  </data>
+  <data name="Level" xml:space="preserve">
+    <value>Level</value>
+  </data>
+  <data name="Code" xml:space="preserve">
+    <value>Code</value>
+  </data>
+  <data name="ChartOfAccountAddMsg" xml:space="preserve">
+    <value>Chart Of Account has been added successfully</value>
+  </data>
+  <data name="ChartOfAccountUpdateMsg" xml:space="preserve">
+    <value>Chart Of Account has been updated successfully</value>
+  </data>
+  <data name="AccountChartUpdate" xml:space="preserve">
+    <value>Update Account Chart detail</value>
+  </data>
+  <data name="EventName" xml:space="preserve">
+    <value>Event Name</value>
+  </data>
+  <data name="AddEventTypes" xml:space="preserve">
+    <value>Add Event Types</value>
+  </data>
+  <data name="EventDate" xml:space="preserve">
+    <value>Event Date</value>
+  </data>
+  <data name="EventsTypeAddMsg" xml:space="preserve">
+    <value>Events Type has been added successfully</value>
+  </data>
+  <data name="EventsTypeUpdateMsg" xml:space="preserve">
+    <value>Events Type has been updated successfully</value>
+  </data>
+  <data name="EventList" xml:space="preserve">
+    <value>Events List</value>
+  </data>
+  <data name="EventsTypeDeleteConfirm" xml:space="preserve">
+    <value>Are you sure, You want to delete the selected Events Type</value>
+  </data>
+  <data name="SalesPriceMsg" xml:space="preserve">
+    <value>Would you like to see the price in the sales report?</value>
+  </data>
+  <data name="UsefulTimePeriod" xml:space="preserve">
+    <value>Asset Useful Time Period</value>
+  </data>
+  <data name="AddTransferAsset" xml:space="preserve">
+    <value>Add Transfer Of Asset</value>
+  </data>
+  <data name="ApprovalAdmin" xml:space="preserve">
+    <value>Approval Admin</value>
+  </data>
+  <data name="ApprovalEditor" xml:space="preserve">
+    <value>Approval Editor</value>
+  </data>
+  <data name="CurrentDepartment" xml:space="preserve">
+    <value>Current Department</value>
+  </data>
+  <data name="CurrentLocation" xml:space="preserve">
+    <value>Current Location</value>
+  </data>
+  <data name="Duration" xml:space="preserve">
+    <value>Duration</value>
+  </data>
+  <data name="NatureOfTransfer" xml:space="preserve">
+    <value>Nature Of Transfer</value>
+  </data>
+  <data name="NewDepartment" xml:space="preserve">
+    <value>New Department</value>
+  </data>
+  <data name="Permanent" xml:space="preserve">
+    <value>Permanent</value>
+  </data>
+  <data name="Temporary" xml:space="preserve">
+    <value>Temporary</value>
+  </data>
+  <data name="TransferProcedure" xml:space="preserve">
+    <value>TransferProcedure</value>
+  </data>
+  <data name="NewAssetlocation" xml:space="preserve">
+    <value>New Asset Location</value>
+  </data>
+  <data name="Reason" xml:space="preserve">
+    <value>Reason</value>
+  </data>
+  <data name="AssetTransferList" xml:space="preserve">
+    <value>Asset Transfer List</value>
+  </data>
+  <data name="AssetTransferAddMsg" xml:space="preserve">
+    <value>Assets have been successfully transferred</value>
+  </data>
+  <data name="AssetTransferUpdateMsg" xml:space="preserve">
+    <value>Asset transfers have been successfully updated</value>
+  </data>
+  <data name="UpdateTransferAssets" xml:space="preserve">
+    <value>Update Transfer Of Assets</value>
+  </data>
+  <data name="AddAssetType" xml:space="preserve">
+    <value>Add Asset Type</value>
+  </data>
+  <data name="AssetTypeCode" xml:space="preserve">
+    <value>Asset Type Code</value>
+  </data>
+  <data name="AssetTypeDescription" xml:space="preserve">
+    <value>Asset Type Description</value>
+  </data>
+  <data name="AssetTypeOfList" xml:space="preserve">
+    <value>Asset Type Of List</value>
+  </data>
+  <data name="AddAssetTypes" xml:space="preserve">
+    <value>Asset Types Successfully Added</value>
+  </data>
+  <data name="UpdateAssetTypes" xml:space="preserve">
+    <value>Asset Types Have Been Successfully Updated</value>
+  </data>
+  <data name="UpdateAssetType" xml:space="preserve">
+    <value>Update Asset Type</value>
+  </data>
+  <data name="AddAssetRepairDetailsTitle" xml:space="preserve">
+    <value>Add Asset Repair Details</value>
+  </data>
+  <data name="DetailsRepairs" xml:space="preserve">
+    <value>Details Of Repairs</value>
+  </data>
+  <data name="MoneySpent" xml:space="preserve">
+    <value>Money Spent</value>
+  </data>
+  <data name="RecoveryDate" xml:space="preserve">
+    <value>Recovery Date</value>
+  </data>
+  <data name="AssetRepairList" xml:space="preserve">
+    <value>Asset Repair List</value>
+  </data>
+  <data name="DepartureDate" xml:space="preserve">
+    <value>Departure Date</value>
+  </data>
+  <data name="RepairDate" xml:space="preserve">
+    <value>Date of Repair</value>
+  </data>
+  <data name="RepairNumber" xml:space="preserve">
+    <value>Repair Number</value>
+  </data>
+  <data name="AssetRepairUpdatedMasg" xml:space="preserve">
+    <value>Asset Repair Details Have Been Successfully updated</value>
+  </data>
+  <data name="AssetRepairDetailsConfirmMsg" xml:space="preserve">
+    <value>Are you sure you want to Add the asset repair details?</value>
+  </data>
+  <data name="JamiaReceivedBy" xml:space="preserve">
+    <value>Jamia Received By</value>
+  </data>
+  <data name="AddRequirementsAssetTitle" xml:space="preserve">
+    <value>Add Requirements Asset Title</value>
+  </data>
+  <data name="AssetRequirementsList" xml:space="preserve">
+    <value>Asset Requirements List</value>
+  </data>
+  <data name="ConfirmAssetReqOrderMsg" xml:space="preserve">
+    <value>Are you sure, You want to Asset requirement for this order ?</value>
+  </data>
+  <data name="AssetQuantityMsg" xml:space="preserve">
+    <value>Asset Quanity has been updated</value>
+  </data>
+  <data name="IssuanceQtyExceedsMsg" xml:space="preserve">
+    <value>The Quantity Supplied Exceeds The Quantity Required</value>
+  </data>
+  <data name="Advise" xml:space="preserve">
+    <value>Advise</value>
+  </data>
+  <data name="AssetShortDescription" xml:space="preserve">
+    <value>Asset Short Description</value>
+  </data>
+  <data name="RequirementsDetail" xml:space="preserve">
+    <value>Requirements Details</value>
+  </data>
+  <data name="NumberOfAssets" xml:space="preserve">
+    <value>Number Of Assets</value>
+  </data>
+  <data name="AssetCodeSelectPrint" xml:space="preserve">
+    <value>Are you sure you want to print the selected asset code?</value>
+  </data>
+  <data name="FinanceDiscount" xml:space="preserve">
+    <value>Finance Discount</value>
+  </data>
+  <data name="ConstructionDepartment" xml:space="preserve">
+    <value>Construction Department</value>
+  </data>
+  <data name="AddGatePassTitile" xml:space="preserve">
+    <value>Add Gate Pass Entry Record</value>
+  </data>
+  <data name="GatePassNo" xml:space="preserve">
+    <value>Gate Pass No</value>
+  </data>
+  <data name="Buyer" xml:space="preserve">
+    <value>Buyer</value>
+  </data>
+  <data name="Driver" xml:space="preserve">
+    <value>Driver</value>
+  </data>
+  <data name="Vehicle" xml:space="preserve">
+    <value>Vehicle</value>
+  </data>
+  <data name="VehicleEntryTime" xml:space="preserve">
+    <value>Vehicle Entry Time</value>
+  </data>
+  <data name="VehicleLeaveTime" xml:space="preserve">
+    <value>Vehicle Leave Time</value>
+  </data>
+  <data name="VehicleNo" xml:space="preserve">
+    <value>Vehicle Number</value>
+  </data>
+  <data name="GatePassEntryList" xml:space="preserve">
+    <value>Gate Pass Entry List</value>
+  </data>
+  <data name="ConfirmGatePassOrderAddMsg" xml:space="preserve">
+    <value>Are You Sure You Want To Add Gate Pass Record?</value>
+  </data>
+  <data name="AccountNo" xml:space="preserve">
+    <value>Account Number</value>
+  </data>
+  <data name="PaymentsAmount" xml:space="preserve">
+    <value>Payments OF Amount</value>
+  </data>
+  <data name="AddPaymentsMsg" xml:space="preserve">
+    <value>Payment Has Been Added Successfully</value>
+  </data>
+  <data name="TotalAmountInvoice" xml:space="preserve">
+    <value>Total Amount Invoice</value>
+  </data>
+  <data name="TotalAmountPaid" xml:space="preserve">
+    <value>Total Amount Paid</value>
+  </data>
+  <data name="InvoiceAmountMsg" xml:space="preserve">
+    <value>The Amount Is Greater Than The Total Amount Of The Invoice</value>
+  </data>
+  <data name="Quality" xml:space="preserve">
+    <value>Quality</value>
+  </data>
+  <data name="AccountGroupCode" xml:space="preserve">
+    <value>Account Group Code</value>
+  </data>
+  <data name="AccountSubGroupCode" xml:space="preserve">
+    <value>Account Sub Group Code</value>
+  </data>
+  <data name="AccountTypeCode" xml:space="preserve">
+    <value>Account Type Code</value>
+  </data>
+  <data name="IndividualAccountCode" xml:space="preserve">
+    <value>Individual Account Code</value>
+  </data>
+  <data name="Class" xml:space="preserve">
+    <value>Class</value>
+  </data>
+  <data name="GroupClass" xml:space="preserve">
+    <value>Group Class</value>
+  </data>
+  <data name="ItemGrade" xml:space="preserve">
+    <value>Item Grade</value>
+  </data>
+  <data name="ItemSerialNo" xml:space="preserve">
+    <value>Item Serial No</value>
+  </data>
+  <data name="Category" xml:space="preserve">
+    <value>Category</value>
+  </data>
+  <data name="ItemBarCode" xml:space="preserve">
+    <value>Item Bar Code</value>
+  </data>
+  <data name="ConfirmEmployeerStatus" xml:space="preserve">
+    <value>Are you sure, You want to change status the selected employe(s)?</value>
+  </data>
+  <data name="EmployeerStausMsg" xml:space="preserve">
+    <value>Employee status has been changed successfully.</value>
+  </data>
+</root>

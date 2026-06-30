@@ -1,0 +1,399 @@
+﻿
+
+@{
+
+    var Title = "";
+    var RtlClass = "";
+    if (Session["Lang"].ToString() == "ur-PK")
+    {
+        RtlClass = "k-rtl";
+    }
+    var Display = "";
+    var Query = TempData["ViewMode"] == null ? "" : TempData["ViewMode"].ToString();
+    Entity.User user_ = (Entity.User)Session[REPPortal.Properties.Resources.AdminSessionUsers];
+    var UserID = user_.UserID;
+    if (Query == "1")
+    {
+        Display = "none";
+        Title = ViewBag.Title;
+
+    }
+    else
+    {
+        Display = "inline-block";
+        Title = RHome.POPaymentApprovedTitle;
+    }
+    ViewBag.Title = Title;
+}
+
+@*<h2>@RHome.POPendingListTitle</h2>*@
+<div class="row page-title">
+    <div class="position-float-right col-md-6  col-lg-6 col-sm-12">        <h2 class="pageheading">@Title</h2></div>
+    <div class="col-md-3  col-lg-3 col-sm-3" style="text-align: center;">
+        <label>@RHome.ExpensesPaymentType</label>
+        @Html.DropDownList("UpdateOrderTypes", new SelectList(ViewBag.OrderTypes, "Value", "Text"), "---Select---", new { @id = "_OrderList", @class = "input__field input__field--yoshiko selectuser3 addselect notChanged kendo-dropdown-custom", autocomplete = "off", @onchange = "return GetOrderTypesList(this);" })
+
+    </div>
+</div>
+<div class="row">
+    <div class="col-md-12 tableprntdiv data-tables">
+        <div class="@RtlClass">
+            <div id="PaymentOrdergrid"></div>
+        </div>
+
+        @*<div id="NoResultonFilter" style="display:none"><h1>No Records Founds</h1></div>*@
+    </div>
+
+</div>
+
+<div id="ConfirmAlertOrder" class="modal fade" role="dialog" data-backdrop="static" data-keyboard="false">
+    <div class="modal-dialog">
+        <div class="modal-content  ">
+            <div class="modal-body">
+                <button type="button" class="close" data-dismiss="modal">
+                    <span aria-hidden="true">&times;</span><span class="sr-only">Close</span>
+                </button>
+                <div class="row">
+                    <div class="col-md-12">
+                        <div class="popuptext" id="divAlertMessage">
+
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-sm-6 ">
+                        <div class="btn-margin">
+                            <button id="btnYes" type="button" data-dismiss="modal" class="modalok" onclick="">@RHome.Yes</button>
+                        </div>
+                    </div>
+                    <div class="col-sm-6 ">
+                        <div class="btn-margin">
+                            <button id="btnNo" type="button" data-dismiss="modal" class="exportbtn">@RHome.No</button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </div>
+</div>
+
+<div id="CustomOrderAlert" class="modal fade" role="dialog" data-backdrop="static" data-keyboard="false">
+    <div class="modal-dialog">
+
+        <div class="modal-content">
+            <div class="modal-body">
+                <button type="button" class="close" data-dismiss="modal">
+                    <span aria-hidden="true">&times;</span><span class="sr-only">Close</span>
+                </button>
+                <div class="row">
+                    <div class="col-sm-12">
+                        <div id="divAlertMessage"></div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="btn-margin">
+                        <button id="btnOk" label="button" onclick="" class="modalok ">ok</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@* Update Quantity Modal *@
+<div id="UpdateQuantity" class="modal fade" role="dialog" data-backdrop="static" data-keyboard="false">
+    <div class="modal-dialog">
+
+        <div class="modal-content">
+            <div class="modal-body">
+                <button type="button" class="close with-close-btn" data-dismiss="modal">
+                    <span aria-hidden="true">&times;</span><span class="sr-only">Close</span>
+                </button>
+                <div class="row">
+                    <div class="col-sm-12" style=" text-align: center;">
+                        <label>@RHome.POQuantity:</label>
+                        <input type="hidden" id="ItemId" />
+                        <input type="text" id="UpateQuanity" class="form-controll" />
+                        <input type="hidden" id="Update_type" />
+
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="btn-margin">
+                        <button id="btnOk" label="button" onclick="UpdateQuantity();" class="modalok ">@RHome.Update</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@* Update Charges Modal *@
+<div id="UpdateCharges" class="modal fade" role="dialog" data-backdrop="static" data-keyboard="false">
+    <div class="modal-dialog">
+
+        <div class="modal-content">
+            <div class="modal-body">
+                <button type="button" class="close with-close-btn" data-dismiss="modal">
+                    <span aria-hidden="true">&times;</span><span class="sr-only">Close</span>
+                </button>
+                <div class="row updatequantity">
+                    <div class="col-sm-10">
+                        <div class="row ">
+                            <div class="col-md-2 position-float-right"><label>@RHome.POFare</label></div>
+                            <div class="col-md-8 position-float-right">
+                                <input type="text" maxlength="10" id="FarePrice" class="form-controll" readonly="readonly" />
+                            </div>
+                        </div>
+                        <div class="row ">
+                            <div class="col-md-2 position-float-right "><label>@RHome.POLabor</label></div>
+                            <div class="col-md-8 position-float-right">
+                                <input type="text" maxlength="10" id="LaborPrice" class="form-controll" readonly="readonly" />
+
+                            </div>
+                        </div>
+
+                        <div class="row ">
+                            <div class="col-md-2 position-float-right "><label>@RHome.POCommission</label></div>
+                            <div class="col-md-8 position-float-right">
+                                <input type="text" maxlength="10" id="CommissionPrice" class="form-controll" readonly="readonly" />
+
+                            </div>
+                        </div>
+                        <div class="row ">
+                            <div class="col-md-2 position-float-right "><label>@RHome.POMiscellaneous</label></div>
+                            <div class="col-md-8 position-float-right">
+                                <input type="text" maxlength="10" id="MiscellaneousPrice" class="form-controll" readonly="readonly" />
+
+                            </div>
+                        </div>
+                        <div class="row ">
+                            <div class="col-md-2 position-float-right "><label>@RHome.IssuanceDiscount</label></div>
+                            <div class="col-md-8 position-float-right">
+                                <input type="text" maxlength="10" id="Discount" class="form-controll" readonly="readonly" />
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                @*<div class="row">
+                        <div class="btn-margin">
+                            <button id="btnOk" label="button" onclick="updateChargesagainstPONum();" class="modalok ">@RHome.Update</button>
+                        </div>
+                    </div>*@
+            </div>
+        </div>
+    </div>
+</div>
+
+@* Update Charges Modal *@
+<div id="UpdateFinancialDiscount" class="modal fade" role="dialog" data-backdrop="static" data-keyboard="false">
+    <div class="modal-dialog">
+
+        <div class="modal-content">
+            <div class="modal-body">
+                <button type="button" class="close with-close-btn" data-dismiss="modal">
+                    <span aria-hidden="true">&times;</span><span class="sr-only">Close</span>
+                </button>
+                <div class="row updatequantity">
+                    <div class="col-sm-10">
+                        <div>
+                            <div class="col-md-5 position-float-right" style="margin-right: -50px;"><label>@RHome.FinanceDiscount</label></div>
+                            <div class="col-md-5 position-float-right">
+                                <input type="text" maxlength="10" id="FinanceDiscount" class="form-controll" />
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div id="div_Discount" style="display:none" class="btn-margin">
+                        <button id="btnOk" label="button" onclick="UpdateFinancialDiscount();" class="modalok ">@RHome.Update</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+@* Update Charges Modal *@
+<div id="UpdateInvTotal" class="modal fade" role="dialog" data-backdrop="static" data-keyboard="false">
+    <div class="modal-dialog" style="width:75%;">
+
+        <div class="modal-content">
+            <div class="modal-body">
+                <button type="button" class="close with-close-btn" data-dismiss="modal">
+                    <span aria-hidden="true">&times;</span><span class="sr-only">Close</span>
+                </button>
+                <div class="row updatequantity">
+                    <div class="col-md-12">
+                        <div class="row ">
+                            <div class="position-float-right" style="width:130px;position:relative; bottom:8px"><label>@RHome.InvoiceNo</label></div>
+                            <div class="position-float-right" style="width: 184px;">
+                                <input type="text" id="InvoiceNo" class="form-controll" style="width: 181Px;" readonly="readonly" />
+                            </div>
+                            <div class="position-float-right" style="width: 155px; position: relative; bottom: 8px"><label>انوائس کی تاریخ</label></div>
+                            <div class="position-float-right" style="width: 126px;">
+                                <input type="text" id="InvDate" class="form-controll" style="width: 120Px;" readonly="readonly" />
+
+                            </div>
+                            <div class="position-float-right" style="width: 135px; position: relative; bottom: 8px"><label>@RHome.SupplierTitle</label></div>
+                            <div class="position-float-right" style="width: 130px;">
+                                <input type="text" id="SupplierName" class="form-controll" style="width: 120Px;" readonly="readonly" />
+
+                            </div>
+                            <div class="position-float-right" style="width: 135px; position: relative; bottom: 8px"><label>@RHome.TotalAmountInvoice</label></div>
+                            <div class="position-float-right" style="width: 130px;">
+                                <input type="text" id="TotalAmount" class="form-controll" style="width: 120Px;"  readonly="readonly" />
+
+                            </div>
+
+                        </div>
+                        <div class="row ">
+                            <div class="position-float-right" style="width: 130px; position: relative; bottom: 8px"><label>@RHome.PORemarks</label></div>
+                            <div class="position-float-right" style="width: 730px;">
+                                <input type="text" id="Remarks" class="form-controll" style="width: 720Px;" />
+                            </div>
+                            <div class="position-float-right" style="width: 135px; position: relative; bottom: 8px"><label>@RHome.Amount</label></div>
+                            <div class="position-float-right" style="width: 130px;">
+                                <input type="text" id="Amount" class="form-controll" style="width: 120Px;" maxlength="10" />
+
+                            </div>
+
+                        </div>
+                        <div class="row ">
+
+                        </div>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col-md-12 tableprntdiv data-tables @RtlClass" style="padding-left: 10px;">
+                        <div class="row page-title" style="height: 60px;">
+                            <div class="position-float-right col-md-4  col-lg-4 col-sm-4">
+                                <h2 class="pageheading">@RHome.PaymentsAmount</h2>
+                            </div>
+                            <div class="position-float-right col-md-6  col-lg-4 col-sm-4" style="position: relative;right: 430px; bottom:5px;">
+                                <h2 class="pageheading">@RHome.TotalAmountPaid</h2>
+                                <div class="col-md-8 position-float-left">
+                                    <h2 id="lbl_TotalAmount" style="text-align: right;" />
+                                </div>
+                            </div>
+                            <div class="col-md-4 textright position-float-left" style="display:@Display">
+                                <span class="addicon webprductsicon tickicon webprductsiconenroll" onclick="UpdateAmountsByInvoice();" title="@RHome.Save" data-View="Disbale"><img src="~/Images/plus-symbol.svg"></span>
+
+                            </div>
+                        </div>
+                       
+                        <div id="InvTotalViewdetailgrid">
+                        </div>
+                        <div id="NoResultonFilter" style="display:none"><h1>No Records Founds</h1></div>
+                    </div>
+                </div>               
+            </div>
+        </div>
+    </div>
+</div>
+
+
+
+<script type="text/x-kendo-template" id="PaymentTemplete">
+    <div class="@RtlClass">
+        <div class="PaymentItemgrid inner-grid"></div>
+    </div>
+
+
+</script>
+<script type="text/x-kendo-template" id="PaymentItemTemplate">
+    <tr class="pointer table">
+        <td class="td-urdu-direction" align="center" valign="middle" title="#:Name#">#:Name#</td>
+        <td class="td-urdu-direction" align="center" valign="middle" title="#:ItemWiseComment#">#:ItemWiseComment#</td>
+        <td align="center" valign="middle"  title="#:RequestQuantity#">#:RequestQuantity#</td>
+        <td align="center" valign="middle"  title="#:ApprovedQuantity#">#:ApprovedQuantity#</td>
+        <td align="center" valign="middle"  title="#:Rate#">#:Rate#</td>
+        <td align="center" valign="middle"  title="#:ItemTotal#">#:ItemTotal#</td>
+
+        <input class="PurchaseDetailId" type="hidden" />
+
+    </tr>
+
+</script>
+
+
+<script type="text/x-kendo-template" id="InvoiceTotalviewTemplate">
+    <tr class="pointer table ">
+
+        <td class="td-urdu-direction" align="center" valign="middle" style="position: relative;left: 5px;" title="#:InvoiceNumber#">#:InvoiceNumber#</td>
+        <td class="td-urdu-direction" align="center" valign="middle" style="position: relative;left: 10px;" title="#:PaymentsAmountDate#">#:kendo.toString(kendo.parseDate(PaymentsAmountDate), "dd/MM/yyyy")#</td>
+        <td class="td-urdu-direction" align="center" valign="middle" style="position: relative;left: 10px;" title="#:PaymentCurrentAmount#">#:PaymentCurrentAmount#</td>
+        <td class="td-urdu-direction" align="center" valign="middle" style="position: relative;left: 10px;" title="#:PaymentAmountRemarks#">#:PaymentAmountRemarks#</td>
+
+    </tr>
+
+</script>
+
+<script type="text/x-kendo-template" id="PaymentMasterRowTemp">
+    <div class="orders1 inner-grid"></div>
+</script>
+
+<script>
+
+    var POQuantity = '@RHome.POQuantity';
+    var POTotal = '@RHome.POTotal';
+    var PORate = '@RHome.PORate';
+    var PORequestNo = '@RHome.PORequestNo';
+    var POItem = '@RHome.POItemTitle';
+    var POOrderDate = '@RHome.POOrderDate';
+    var Action = '@RHome.Action';
+    var POItemName = '@RHome.POItemName';
+    var PORecevied = '@RHome.PORecevied';
+    var POReject = '@RHome.POReject'
+    var POStatusConfirmMsg = '@RHome.POStatusConfirmMsg'
+    var POOrderConfirmMsg = '@RHome.POOrderConfirmMsg'
+    var PORequestedBy = '@RHome.PORequestedBy'
+    var POApprovedBy = '@RHome.POApprovedBy'
+    var POApproveQuantity = '@RHome.POApproveQuantity'
+    var POReceivedBy = '@RHome.POReceivedBy'
+    var POApprovedDate = '@RHome.POApprovedDate'
+    var POReceivedDate = '@RHome.POReceivedDate'
+    var POPaymentTitle = '@RHome.POPaymentTitle'
+    var POReceiveQuantity = '@RHome.POQuantityReceived'
+    var POPaymentConfirm = '@RHome.POPaymentConfirm'
+    var PrintTitle = '@RHome.Print'
+    var POOrderNo = '@RHome.POOrderNo'
+    var ViewMode = '@RHome.PaymentProcess'
+    var Orderpaymentprocess = "@RHome.Orderpaymentprocess"
+    var ConfirmPaymentStatus = "@RHome.ConfirmPaymentStatus"
+    var Status = "@RHome.Status";
+    var POReceivedItemTotal = '@RHome.POReceivedItemTotal';
+    var POAdvPaymentAmount = '@RHome.POAdvPayment'
+    var ReportApproved = '@RHome.ReportApproved'
+    var IssuanceReceived = '@RHome.IssuanceReceived'
+    var TotalRate = '@RHome.TotalRate'
+    var UnitPrice = '@RHome.UnitPrice'
+    var Remaining = '@RHome.Remaining'
+    var NoRecordFound = '@RHome.NoRecordFound';
+    var ItemWiseDetail = '@RHome.ItemWiseDetail';
+    var SupplierTitle = '@RHome.SupplierTitle';
+    var Pending = '@RHome.POPending';
+    var DeptTitle = '@RHome.DeptTitle';
+    var SectinName = '@RHome.SectionTitle'
+    var Fare = '@RHome.POFare';
+    var Labor = '@RHome.POLabor';
+    var Commission = '@RHome.POCommission';
+    var Misc = '@RHome.POMiscellaneous'
+    var OrderTotal = '@RHome.POOrderTotal'
+    var TotalDiscount = '@RHome.IssuanceDiscount'
+    var InvoiceNumber = '@RHome.InvoiceNo'
+    var InvoiceDate = 'ادائیگی کی تاریخ'
+    var _UserID = @UserID;
+    var FinanceDiscount = '@RHome.FinanceDiscount'
+    var View = '@RHome.View'
+    var Edit = '@RHome.Edit'
+    var Amount = '@RHome.Amount'
+    var PORemarks = '@RHome.PORemarks'
+    var InvoiceAmountMsg = '@RHome.InvoiceAmountMsg'
+
+</script>
+<script src="~/Scripts/PuchaseOrder/PaymentApprovedOrder.js"></script>
+
+
+
